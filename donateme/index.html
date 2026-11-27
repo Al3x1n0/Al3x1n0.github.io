@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Offrimi una birra — Al3x1n0</title>
+  <meta name="description" content="Supporta lo sviluppo open source di Alexino" />
+  <style>
+    :root {
+      --bg: #f5f7fa;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+      --accent: #0f766e;
+      --accent-hover: #0d625b;
+      --paypal: #0070ba;
+      --paypal-hover: #005ea6;
+      --badge-bg: #ecfdf5;
+      --badge-text: #065f46;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1117;
+        --card: #111827;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --border: #1f2937;
+        --accent: #14b8a6;
+        --accent-hover: #2dd4bf;
+        --paypal: #0079c1;
+        --paypal-hover: #1488cc;
+        --badge-bg: #064e3b;
+        --badge-text: #a7f3d0;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 520px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+    }
+
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .lang-switch button {
+      background: transparent;
+      color: var(--muted);
+      border: none;
+      padding: 5px 10px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .lang-switch button.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .icon-wrap {
+      width: 56px;
+      height: 56px;
+      border-radius: 12px;
+      background: rgba(15, 118, 110, 0.12);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+      font-size: 28px;
+    }
+
+    h1 {
+      font-size: 1.6rem;
+      line-height: 1.25;
+      margin-bottom: 12px;
+    }
+
+    p {
+      color: var(--muted);
+      font-size: 0.98rem;
+      margin-bottom: 14px;
+    }
+
+    .note {
+      font-size: 0.88rem;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: rgba(127, 127, 127, 0.05);
+      margin: 18px 0 24px;
+    }
+
+    .btn-paypal {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 14px 20px;
+      border-radius: 10px;
+      background: var(--paypal);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: background 0.15s ease;
+    }
+
+    .btn-paypal:hover {
+      background: var(--paypal-hover);
+    }
+
+    .links {
+      margin-top: 22px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.88rem;
+    }
+
+    .links a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .links a:hover {
+      text-decoration: underline;
+    }
+
+    [data-lang] {
+      display: none;
+    }
+
+    body[data-current-lang="it"] [data-lang="it"],
+    body[data-current-lang="en"] [data-lang="en"] {
+      display: block;
+    }
+  </style>
+</head>
+<body data-current-lang="it">
+  <main class="card">
+    <div class="top-bar">
+      <span class="badge">Open Source</span>
+      <div class="lang-switch" aria-label="Language">
+        <button type="button" data-set-lang="it" class="active">IT</button>
+        <button type="button" data-set-lang="en">EN</button>
+      </div>
+    </div>
+
+    <div class="icon-wrap" aria-hidden="true">🍺</div>
+
+    <section data-lang="it">
+      <h1>Offrimi una birra</h1>
+      <p>
+        Ciao! Sviluppo e mantengo <strong>KeePassMobile</strong> nel tempo libero,
+        senza pubblicità, senza tracker e senza funzioni a pagamento.
+      </p>
+      <p>
+        Se l'app ti è utile e ti fa piacere sostenere il progetto, puoi offrire una
+        birra virtuale tramite PayPal.
+      </p>
+      <div class="note">
+        Il contributo è completamente facoltativo, tutte le funzionalità dell'app
+        sono e resteranno gratuite per tutti.
+      </div>
+      <a
+        class="btn-paypal"
+        href="https://paypal.me/alexdev479"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Dona con PayPal
+      </a>
+    </section>
+
+    <section data-lang="en">
+      <h1>Buy me a beer</h1>
+      <p>
+        Hi! I build and maintain <strong>KeePassMobile</strong> in my spare time,
+        with no ads, no trackers, and no paid features.
+      </p>
+      <p>
+        If you find the app useful and would like to support the project, you can
+        buy me a virtual beer via PayPal.
+      </p>
+      <div class="note">
+        Contributions are completely optional, every feature in the app is and
+        will remain free for everyone.
+      </div>
+      <!-- REPLACE THE PAYPAL LINK BELOW -->
+      <a
+        class="btn-paypal"
+        href="https://www.paypal.me/INSERISCI_IL_TUO_LINK"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Donate via PayPal
+      </a>
+    </section>
+
+    <div class="links">
+      <a href="https://github.com/Al3x1n0/KeePassMobile" target="_blank" rel="noopener noreferrer">
+        GitHub — KeePassMobile
+      </a>
+      <a href="/keepassmobile/privacy">Privacy Policy</a>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      var initial = navigator.language && navigator.language.toLowerCase().startsWith("it") ? "it" : "en";
+      function setLang(lang) {
+        document.body.setAttribute("data-current-lang", lang);
+        document.documentElement.lang = lang;
+        document.querySelectorAll("[data-set-lang]").forEach(function (btn) {
+          btn.classList.toggle("active", btn.getAttribute("data-set-lang") === lang);
+        });
+      }
+      document.querySelectorAll("[data-set-lang]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          setLang(btn.getAttribute("data-set-lang"));
+        });
+      });
+      setLang(initial);
+    })();
+  </script>
+</body>
+</html>
