@@ -130,197 +130,321 @@
     </div>
 
     <article data-lang="it">
-      <p class="meta">Ultimo aggiornamento: 27 novembre 2026. Sviluppatore: Alex.</p>
-
-      <h2>Dati e finalità</h2>
-      <p>
-        KeePassMobile è un gestore di password per database KeePass (<code>.kdbx</code>).
-        Non richiede un account presso lo sviluppatore. Lo sviluppatore non gestisce server
-        centrali, non riceve i database o le password e non ha accesso ai loro contenuti.
-        L'app non include telemetria, analytics, pubblicità, tracking o servizi remoti di
-        segnalazione degli arresti anomali. Non vende dati personali.
-      </p>
-      <p>
-        I database sono conservati cifrati su disco; i contenuti vengono decifrati in memoria
-        durante l'uso. I file chiave sono quelli scelti dall'utente. Le preferenze, i riferimenti
-        ai file recenti e le impronte dei server attendibili restano sul dispositivo. Se
-        abilitata, la cache remota conserva copie cifrate dei database per l'uso offline e
-        modifiche in attesa di sincronizzazione. Le credenziali WebDAV/SFTP vengono conservate
-        nell'archivio sicuro del sistema solo scegliendo di ricordarle; altrimenti restano
-        nella sessione. La chiave derivata per lo sblocco biometrico è protetta dall'archivio
-        sicuro del sistema. Se abilitata, la cronologia delle password copiate conserva
-        soltanto gli identificatori delle voci, non copie delle password, localmente
-        nell'archivio sicuro del sistema e può essere cancellata dall'app.
+      <p class="meta">
+        Ultimo aggiornamento: 27 novembre 2026 &middot; Titolare e sviluppatore: <strong>Alex Mollica</strong>.
       </p>
 
-      <h2>Rete e condivisione su richiesta</h2>
+      <h2>1. Dati, architettura locale e ambito</h2>
       <p>
-        Il permesso Android <code>INTERNET</code> serve alle operazioni sui server WebDAV
-        (HTTPS) e SFTP configurati dall'utente: esplorazione, apertura, salvataggio e
-        sincronizzazione dei file. Queste operazioni possono avvenire nel corso di apertura
-        e salvataggio, senza richiedere ogni volta il comando &laquo;Sincronizza ora&raquo;.
-        Database e file chiave remoti vengono scambiati direttamente con il server scelto;
-        il server riceve anche i dati di connessione necessari, come indirizzo IP e credenziali
-        di autenticazione. La conservazione sul server dipende dal servizio scelto dall'utente.
+        KeePassMobile è un gestore di password offline-first e open source per database KeePass
+        (<code>.kdbx</code>), attualmente distribuito per Android. Non richiede un account presso
+        lo sviluppatore. Lo sviluppatore non gestisce server centrali, non riceve i database o le
+        password e non ha accesso ai loro contenuti. L'app non include telemetria, analytics,
+        pubblicità, tracking o servizi remoti di segnalazione degli arresti anomali e non vende
+        dati personali.
       </p>
       <p>
-        L'app non contatta servizi di telemetria o pubblicità. Su richiesta può aprire nel
-        browser esterno gli URL delle voci e il repository GitHub: tali siti e il browser
-        applicano le proprie politiche. I file selezionati tramite il sistema possono essere
-        forniti da un provider di archiviazione scelto dall'utente. La compilazione automatica
-        Android, se abilitata, consegna le credenziali selezionate all'app o al sito
-        destinatario attraverso il sistema operativo. La copia negli appunti e l'esportazione
-        di allegati sono azioni dell'utente; gli allegati esportati possono restare fuori dal
-        database cifrato.
+        I database sono conservati cifrati su disco; i contenuti vengono decifrati in memoria solo
+        durante l'uso. I file chiave sono selezionati dall'utente. Preferenze, riferimenti ai file
+        recenti e impronte dei server attendibili restano sul dispositivo. Se abilitata, la cache
+        remota conserva copie cifrate dei database per l'uso offline e le modifiche in attesa di
+        sincronizzazione.
+      </p>
+      <p>
+        Le credenziali WebDAV/SFTP vengono salvate nell'archivio sicuro del sistema operativo
+        (Android Keystore / iOS Keychain locale al dispositivo) solo se l'utente sceglie di
+        ricordarle; altrimenti restano solo in sessione. La chiave derivata per lo sblocco
+        biometrico è protetta dall'archivio sicuro del sistema. Se abilitata, la cronologia delle
+        password copiate conserva soltanto fino a 15 identificatori (UUID) delle voci nell'archivio
+        sicuro locale, mai le password in chiaro; tali identificatori vengono risolti nelle voci
+        solo a database sbloccato e possono essere cancellati dall'app.
       </p>
 
-      <h2>Fotocamera, biometria e altri permessi</h2>
+      <h2>2. Backup automatici di sistema</h2>
+      <p>
+        Su Android il backup automatico nel cloud e il trasferimento automatico tra dispositivi
+        dei dati privati dell'app (preferenze, cache cifrata, riferimenti ai recenti e archivio
+        sicuro) sono esplicitamente disabilitati (<code>allowBackup="false"</code> e regole di
+        esclusione su tutte le aree dati). Eventuali copie esterne, file esportati o database su
+        server remoti restano sotto il controllo esclusivo dell'utente.
+      </p>
+
+      <h2>3. Rete, appunti e condivisione su richiesta</h2>
       <ul>
         <li>
-          <code>CAMERA</code>: esclusivamente scansione locale dei QR code dei segreti TOTP.
-          Le immagini della fotocamera sono elaborate in memoria; nessuna foto o registrazione
-          video viene salvata o inviata all'esterno. Il segreto riconosciuto può essere
-          salvato dall'utente nella voce del database. Il microfono non è usato.
+          <strong>Connessioni di rete (<code>INTERNET</code>):</strong> utilizzate esclusivamente
+          per le operazioni sui server <strong>WebDAV (solo HTTPS)</strong> e <strong>SFTP</strong>
+          configurati dall'utente (esplorazione, apertura, salvataggio e sincronizzazione, anche
+          automaticamente all'apertura e al salvataggio). L'app non scarica favicon, non interroga
+          servizi di verifica password compromesse e non effettua controlli automatici di
+          aggiornamento. Il server scelto dall'utente riceve i dati tecnici di connessione
+          necessari (es. indirizzo IP e credenziali di autenticazione).
         </li>
         <li>
-          <code>USE_BIOMETRIC</code> e funzionalità biometriche del sistema: autenticazione
-          locale per proteggere la chiave di sblocco tramite Android Keystore o iOS Keychain.
-          L'app riceve l'esito dell'autenticazione, non i dati biometrici; questi restano
-          gestiti dal sistema sul dispositivo e non vengono inviati dallo sviluppatore.
+          <strong>Appunti di sistema (Clipboard):</strong> la copia di password o altri campi è
+          avviata manualmente dall'utente. Su Android i dati copiati sono marcati come sensibili
+          (<code>EXTRA_IS_SENSITIVE</code>) e su iOS limitati al dispositivo locale
+          (<code>localOnly</code>); la pulizia automatica viene programmata dal sistema dopo
+          l'intervallo configurato dall'utente e al blocco del database. Finché il dato rimane
+          negli appunti, altre app o la tastiera di sistema potrebbero comunque accedervi secondo le
+          regole del sistema operativo.
         </li>
         <li>
-          <code>ACCESS_NETWORK_STATE</code> su Android: verifica dello stato della connessione
-          da parte dei componenti di rete.
+          <strong>Esportazione di allegati e copie:</strong> l'app non crea file temporanei
+          decifrati in cache per aprire allegati con app esterne. L'esportazione di un allegato
+          avviene solo su azione esplicita dell'utente verso una destinazione scelta tramite il
+          sistema operativo e produce una copia in chiaro fuori dal database cifrato.
         </li>
         <li>
-          <code>POST_NOTIFICATIONS</code> su Android: notifica locale del database aperto e
-          relative azioni di blocco, senza contenuti delle voci.
-        </li>
-        <li>
-          <code>HIDE_OVERLAY_WINDOWS</code> su Android: protezione delle schermate da finestre
-          sovrapposte di altre app. Il servizio Autofill usa l'autorizzazione di sistema
-          <code>BIND_AUTOFILL_SERVICE</code> e deve essere abilitato dall'utente.
+          <strong>Browser esterno, provider file e Autofill:</strong> su tap dell'utente, l'app
+          può aprire nel browser esterno gli URL delle voci, il repository GitHub e questa
+          informativa. I file selezionati possono provenire da provider di archiviazione scelti
+          dall'utente. La compilazione automatica Android (<code>BIND_AUTOFILL_SERVICE</code>), se
+          abilitata dall'utente nelle impostazioni di sistema, consegna le credenziali selezionate
+          all'app o al sito destinatario tramite il sistema operativo.
         </li>
       </ul>
 
-      <h2>Conservazione e cancellazione</h2>
+      <h2>4. Fotocamera, biometria, schermo e altri permessi</h2>
+      <ul>
+        <li>
+          <code>CAMERA</code>: esclusivamente scansione locale in memoria dei QR code dei segreti
+          TOTP. Nessuna foto o registrazione video viene salvata o inviata all'esterno. Il microfono
+          non è utilizzato.
+        </li>
+        <li>
+          <code>USE_BIOMETRIC</code> e autenticazione biometrica di sistema: utilizzata solo per
+          proteggere localmente la chiave di sblocco tramite Android Keystore (o iOS Keychain). I
+          dati biometrici sono gestiti dal sistema operativo sul dispositivo, non lasciano mai il
+          dispositivo e non vengono raccolti, ricevuti né trasmessi dallo sviluppatore.
+        </li>
+        <li>
+          <strong>Protezione da screenshot e anteprime:</strong> nelle build di rilascio standard
+          l'app applica il blocco di sistema (<code>FLAG_SECURE</code> su Android e copertura dello
+          schermo su iOS) per impedire screenshot, registrazioni e anteprima dei contenuti nel
+          selettore delle app recenti.
+        </li>
+        <li>
+          <code>HIDE_OVERLAY_WINDOWS</code> su Android: protegge le schermate da finestre
+          sovrapposte (tapjacking) di altre app.
+        </li>
+        <li>
+          <code>ACCESS_NETWORK_STATE</code> su Android: verifica dello stato della connessione da
+          parte dei componenti di rete.
+        </li>
+        <li>
+          <code>POST_NOTIFICATIONS</code> su Android: notifica locale del database aperto e azioni
+          rapide di blocco, senza alcun contenuto delle voci.
+        </li>
+      </ul>
+
+      <h2>5. Conservazione, cancellazione e supporto</h2>
       <p>
-        I dati privati dell'app restano sul dispositivo fino alla rimozione o alla
-        disinstallazione. È possibile disattivare lo sblocco biometrico, rimuovere i recenti e
-        gestire la cache dalle funzioni dell'app. Rimuovere un database ordinario dai recenti
-        non cancella il file originale né le copie remote; il database demo privato viene
-        invece eliminato alla rimozione. Per eliminare definitivamente database, file chiave,
-        allegati esportati o backup esterni, usare anche il gestore file o il server
-        interessato. La disinstallazione rimuove lo spazio privato Android, ma non i file
-        esterni, le copie remote o eventuali elementi che il sistema conserva nel Keychain
-        iOS. Lo sviluppatore non può cancellare file sui dispositivi o sui server degli utenti.
+        I dati privati dell'app restano sul dispositivo fino alla rimozione o alla disinstallazione.
+        Dalle funzioni dell'app è possibile disattivare lo sblocco biometrico, rimuovere i recenti,
+        cancellare la cronologia delle password copiate e svuotare la cache remota. Rimuovere un
+        database ordinario dai recenti non cancella il file originale né le copie remote; il
+        database demo privato viene invece eliminato alla rimozione. La disinstallazione rimuove
+        lo spazio privato Android, ma non file esterni o copie sui server remoti.
+      </p>
+      <p>
+        Le richieste inviate via email a <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>
+        sono conservate solo per il tempo necessario a gestire e riscontrare la richiesta, salvo
+        obblighi di legge o richiesta di cancellazione dell'interessato. Le segnalazioni aperte su
+        GitHub restano visibili sul repository pubblico fino a eventuale rimozione secondo le regole
+        della piattaforma.
       </p>
 
-      <h2>Contatti</h2>
+      <h2>6. Minori</h2>
       <p>
-        Per richieste sulla privacy:
-        <a href="https://github.com/Al3x1n0/KeePassMobile" target="_blank" rel="noopener noreferrer">repository pubblico</a>,
-        <a href="https://github.com/Al3x1n0/KeePassMobile/issues" target="_blank" rel="noopener noreferrer">Issue tracker</a>
-        oppure <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>.
-        Le issue sono pubbliche: non inserirvi password, database, segreti TOTP o altri dati
-        riservati. I dati inviati volontariamente tramite GitHub o email sono trattati dal
-        servizio utilizzato per consentire la risposta alla richiesta.
+        L'app non è rivolta a minori di 14 anni (o all'età minima prevista dalla normativa
+        applicabile) e lo sviluppatore non raccoglie consapevolmente dati personali di minori.
+      </p>
+
+      <h2>7. Titolare, base giuridica, fornitori terzi e diritti (GDPR)</h2>
+      <p>
+        <strong>Titolare del trattamento:</strong> Alex Mollica &mdash; email:
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> &mdash; repository:
+        <a href="https://github.com/Al3x1n0/KeePassMobile" target="_blank" rel="noopener noreferrer">https://github.com/Al3x1n0/KeePassMobile</a>.
+      </p>
+      <p>
+        <strong>Base giuridica e fornitori terzi:</strong> i dati eventualmente inviati
+        volontariamente dall'utente tramite email o segnalazioni su GitHub sono trattati al solo
+        scopo di fornire assistenza tecnica o rispondere a richieste sulla privacy (art. 6, par. 1,
+        lett. b e f del Regolamento UE 2016/679). Le comunicazioni si appoggiano a
+        <strong>Google LLC (Gmail)</strong> e <strong>GitHub, Inc.</strong>, che possono trattare
+        dati anche al di fuori dello Spazio Economico Europeo secondo le rispettive informative sulla
+        privacy e garanzie applicabili. Le issue su GitHub sono pubbliche: non inserirvi password,
+        database, segreti TOTP o dati riservati.
+      </p>
+      <p>
+        <strong>Diritti dell'interessato:</strong> limitatamente ai dati inviati tramite canali di
+        supporto, puoi esercitare i diritti previsti dagli artt. 15&ndash;22 GDPR (accesso,
+        rettifica, cancellazione, limitazione, opposizione) scrivendo a
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>, nonché proporre reclamo
+        all'autorità di controllo competente (in Italia, il Garante per la protezione dei dati
+        personali).
+      </p>
+
+      <h2>8. Aggiornamenti dell'informativa</h2>
+      <p>
+        Eventuali modifiche a questa informativa saranno pubblicate su questa pagina e nel
+        repository pubblico, aggiornando la data di «Ultimo aggiornamento» in intestazione.
       </p>
     </article>
 
     <article data-lang="en">
-      <p class="meta">Last updated: November 27, 2026. Developer: Alex.</p>
-
-      <h2>Data and purposes</h2>
-      <p>
-        KeePassMobile is a password manager for KeePass databases (<code>.kdbx</code>). It
-        does not require an account with the developer. The developer operates no central
-        servers, receives no databases or passwords and has no access to their contents. The
-        app includes no telemetry, analytics, advertising, tracking or remote crash reporting
-        services. It does not sell personal data.
-      </p>
-      <p>
-        Databases are stored encrypted on disk; their contents are decrypted in memory during
-        use. Key files are selected by the user. Preferences, recent file references and
-        trusted server fingerprints stay on the device. If enabled, the remote cache stores
-        encrypted database copies for offline use and changes awaiting synchronization.
-        WebDAV/SFTP credentials are kept in the operating system's secure storage only when
-        the user chooses to remember them; otherwise they remain in the session. The derived
-        key for biometric unlocking is protected by the operating system's secure storage. If
-        enabled, copied password history stores only entry identifiers, not password copies,
-        locally in the operating system's secure storage and can be cleared in the app.
+      <p class="meta">
+        Last updated: November 27, 2026 &middot; Data Controller &amp; Developer: <strong>Alex Mollica</strong>.
       </p>
 
-      <h2>Network access and sharing at your request</h2>
+      <h2>1. Data, local-first architecture and scope</h2>
       <p>
-        The Android <code>INTERNET</code> permission supports operations on user-configured
-        WebDAV (HTTPS) and SFTP servers: browsing, opening, saving and synchronizing files.
-        These operations may occur during opening and saving without requiring the &ldquo;Sync
-        now&rdquo; command each time. Remote databases and key files are exchanged directly
-        with the selected server; that server also receives necessary connection data, such as
-        IP address and authentication credentials. Server-side retention depends on the service
-        selected by the user.
+        KeePassMobile is an offline-first, open-source password manager for KeePass databases
+        (<code>.kdbx</code>), currently distributed for Android. It requires no developer account.
+        The developer operates no central servers, receives no databases or passwords and has no
+        access to their contents. The app includes no telemetry, analytics, advertising, tracking or
+        remote crash reporting services and does not sell personal data.
       </p>
       <p>
-        The app does not contact telemetry or advertising services. At your request, it can open
-        entry URLs and the GitHub repository in an external browser: those websites and the
-        browser apply their own policies. Files selected through the operating system may be
-        supplied by a storage provider chosen by the user. Android Autofill, if enabled,
-        delivers selected credentials to the receiving app or website through the operating
-        system. Copying to the clipboard and exporting attachments are user actions; exported
-        attachments may remain outside the encrypted database.
+        Databases are stored encrypted on disk; contents are decrypted in memory only during use.
+        Key files are selected by the user. Preferences, recent file references and trusted server
+        fingerprints stay on the device. If enabled, the remote cache stores encrypted database
+        copies for offline use and changes awaiting synchronization.
+      </p>
+      <p>
+        WebDAV/SFTP credentials are kept in the operating system's secure storage (Android Keystore
+        / local iOS Keychain) only when the user chooses to remember them; otherwise they remain in
+        the session only. The derived key for biometric unlocking is protected by the operating
+        system's secure storage. If enabled, copied password history stores up to 15 entry
+        identifiers (UUIDs) in local secure storage, never plaintext passwords; these identifiers
+        are resolved into entries only while the database is unlocked and can be cleared in the app.
       </p>
 
-      <h2>Camera, biometrics and other permissions</h2>
+      <h2>2. Automatic system backups</h2>
+      <p>
+        On Android, automatic cloud backup and device-to-device transfer of private app data
+        (preferences, encrypted cache, recent references and secure storage) are explicitly disabled
+        (<code>allowBackup="false"</code> and exclusion rules across all data domains). Any
+        external copies, exported files or databases stored on remote servers remain solely under
+        the user's control.
+      </p>
+
+      <h2>3. Network access, clipboard and sharing at your request</h2>
       <ul>
         <li>
-          <code>CAMERA</code>: solely local scanning of QR codes containing TOTP secrets. Camera
-          images are processed in memory; no photos or video recordings are saved or
-          transmitted externally. The recognized secret can be saved by the user in a database
-          entry. The microphone is not used.
+          <strong>Network connections (<code>INTERNET</code>):</strong> used exclusively for
+          operations on user-configured <strong>WebDAV (HTTPS only)</strong> and <strong>SFTP</strong>
+          servers (browsing, opening, saving and synchronizing, including automatically during
+          opening and saving). The app does not download favicons, query compromised-password
+          services or perform automatic update checks. Your chosen server receives necessary
+          connection data (such as IP address and authentication credentials).
         </li>
         <li>
-          <code>USE_BIOMETRIC</code> and system biometric features: local authentication to
-          protect the unlock key through Android Keystore or iOS Keychain. The app receives
-          the authentication result, not biometric data; the operating system manages that data
-          on the device and the developer does not transmit it.
+          <strong>System clipboard:</strong> copying passwords or other fields is triggered
+          manually by the user. Copied values are marked as sensitive on Android
+          (<code>EXTRA_IS_SENSITIVE</code>) and restricted to the local device on iOS
+          (<code>localOnly</code>); automatic clearing is scheduled by the operating system after
+          your configured interval and when the database is locked. While data remains in the
+          clipboard, other apps or the system keyboard may access it according to OS rules.
         </li>
         <li>
-          Android <code>ACCESS_NETWORK_STATE</code>: connection status checks by networking
-          components.
+          <strong>Attachment export and copies:</strong> the app does not create temporary decrypted
+          files in cache to open attachments with external viewer apps. Attachments are exported only
+          when explicitly saved by the user to a chosen OS destination, creating a plaintext copy
+          outside the encrypted database.
         </li>
         <li>
-          Android <code>POST_NOTIFICATIONS</code>: a local notification for an open database and
-          locking actions, without entry contents.
-        </li>
-        <li>
-          Android <code>HIDE_OVERLAY_WINDOWS</code>: protects screens against overlays from
-          other apps. The Autofill service uses the system
-          <code>BIND_AUTOFILL_SERVICE</code> authorization and must be enabled by the user.
+          <strong>External browser, storage providers and Autofill:</strong> at your tap, the app
+          can open entry URLs, the GitHub repository and this privacy policy in an external browser.
+          Selected files may be supplied by a storage provider chosen by the user. Android Autofill
+          (<code>BIND_AUTOFILL_SERVICE</code>), if enabled by the user in system settings, delivers
+          selected credentials to the receiving app or website through the operating system.
         </li>
       </ul>
 
-      <h2>Retention and deletion</h2>
+      <h2>4. Camera, biometrics, screen protection and other permissions</h2>
+      <ul>
+        <li>
+          <code>CAMERA</code>: solely local in-memory scanning of QR codes containing TOTP secrets.
+          No photos or video recordings are saved or transmitted externally. The microphone is not
+          used.
+        </li>
+        <li>
+          <code>USE_BIOMETRIC</code> and system biometric authentication: used solely to protect the
+          unlock key locally via Android Keystore (or iOS Keychain). Biometric data is managed by
+          the operating system on the device, never leaves the device and is neither collected,
+          received nor transmitted by the developer.
+        </li>
+        <li>
+          <strong>Screenshot and recent-apps preview protection:</strong> in standard release
+          builds, the app applies system screen protection (<code>FLAG_SECURE</code> on Android and
+          screen cover on iOS) to block screenshots, screen recordings and previews of app content
+          in the recent-apps switcher.
+        </li>
+        <li>
+          <code>HIDE_OVERLAY_WINDOWS</code> on Android: protects screens against untrusted overlays
+          (tapjacking) from other apps.
+        </li>
+        <li>
+          <code>ACCESS_NETWORK_STATE</code> on Android: connection status checks by networking
+          components.
+        </li>
+        <li>
+          <code>POST_NOTIFICATIONS</code> on Android: a local notification for an open database and
+          quick lock actions, without entry contents.
+        </li>
+      </ul>
+
+      <h2>5. Retention, deletion and support communications</h2>
       <p>
-        Private app data stays on the device until removal or uninstallation. App features
-        allow you to disable biometric unlocking, remove recent files and manage the cache.
-        Removing an ordinary database from recents does not delete its original file or remote
-        copies; the private demo database is deleted when removed. To permanently delete
-        databases, key files, exported attachments or external backups, also use the relevant
-        file manager or server. Uninstallation removes Android private app storage, but does
-        not remove external files, remote copies or items the system may retain in iOS
-        Keychain. The developer cannot delete files on users' devices or servers.
+        Private app data stays on the device until removal or uninstallation. App features allow you
+        to disable biometric unlocking, remove recent files, clear copied password history and clear
+        the remote cache. Removing an ordinary database from recents does not delete its original
+        file or remote copies; the private demo database is deleted when removed. Uninstallation
+        removes Android private app storage, but does not remove external files or copies on remote
+        servers.
+      </p>
+      <p>
+        Support requests sent by email to <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>
+        are retained only as long as necessary to handle and reply to your inquiry, unless legal
+        obligations require otherwise or deletion is requested. Issues opened on GitHub remain
+        visible on the public repository until removed under the platform's rules.
       </p>
 
-      <h2>Contact</h2>
+      <h2>6. Children's privacy</h2>
       <p>
-        For privacy requests:
-        <a href="https://github.com/Al3x1n0/KeePassMobile" target="_blank" rel="noopener noreferrer">public repository</a>,
-        <a href="https://github.com/Al3x1n0/KeePassMobile/issues" target="_blank" rel="noopener noreferrer">Issue tracker</a>
-        or <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>.
-        Issues are public: do not include passwords, databases, TOTP secrets or other
-        confidential data. Information voluntarily sent through GitHub or email is handled by
-        the service used to allow a response to your request.
+        The app is not directed at children under 14 (or the applicable minimum age under local law),
+        and the developer does not knowingly collect personal data from children.
+      </p>
+
+      <h2>7. Data Controller, legal basis, third-party processors and GDPR rights</h2>
+      <p>
+        <strong>Data Controller:</strong> Alex Mollica &mdash; email:
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> &mdash; repository:
+        <a href="https://github.com/Al3x1n0/KeePassMobile" target="_blank" rel="noopener noreferrer">https://github.com/Al3x1n0/KeePassMobile</a>.
+      </p>
+      <p>
+        <strong>Legal basis and third-party providers:</strong> information voluntarily sent by email
+        or GitHub issues is processed solely to provide technical support or respond to privacy
+        inquiries (Art. 6(1)(b) and (f) GDPR). Communications rely on <strong>Google LLC
+        (Gmail)</strong> and <strong>GitHub, Inc.</strong>, which may process data outside the
+        European Economic Area under their respective privacy policies and applicable safeguards.
+        GitHub issues are public: do not include passwords, databases, TOTP secrets or confidential
+        data.
+      </p>
+      <p>
+        <strong>Your rights:</strong> for data sent through support channels, you may exercise your
+        rights under Arts. 15&ndash;22 GDPR (access, rectification, erasure, restriction, objection)
+        by writing to <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>, and you have
+        the right to lodge a complaint with a competent supervisory authority (in Italy, the Garante
+        per la protezione dei dati personali).
+      </p>
+
+      <h2>8. Changes to this policy</h2>
+      <p>
+        Updates to this privacy policy will be published on this page and in the public repository,
+        with the &ldquo;Last updated&rdquo; date revised accordingly.
       </p>
     </article>
   </main>
