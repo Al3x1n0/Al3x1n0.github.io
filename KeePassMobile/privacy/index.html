@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>KeePassMobile — Privacy Policy</title>
+  <title>KeePassMobile — Informativa sulla privacy</title>
   <meta name="description" content="KeePassMobile Privacy Policy / Informativa sulla privacy" />
   <style>
     * {
@@ -120,7 +120,8 @@
 </head>
 <body data-current-lang="it">
   <main>
-    <h1>KeePassMobile — Privacy Policy / Informativa sulla privacy</h1>
+    <h1 data-lang="it">KeePassMobile — Informativa sulla privacy</h1>
+    <h1 data-lang="en">KeePassMobile — Privacy Policy</h1>
 
     <div class="lang-bar">
       <button type="button" data-set-lang="it" class="active">Italiano</button>
@@ -330,6 +331,9 @@
       function setLang(lang) {
         document.body.setAttribute("data-current-lang", lang);
         document.documentElement.lang = lang;
+        document.title = lang === "it"
+          ? "KeePassMobile — Informativa sulla privacy"
+          : "KeePassMobile — Privacy Policy";
         document.querySelectorAll("[data-set-lang]").forEach(function (btn) {
           btn.classList.toggle("active", btn.getAttribute("data-set-lang") === lang);
         });
