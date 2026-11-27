@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Offrimi una birra — Al3x1n0</title>
-  <meta name="description" content="Supporta lo sviluppo open source di Alexino" />
+  <title>Dona per i token AI — Al3x1n0</title>
+  <meta name="description" content="Supporta lo sviluppo open source di KeePassMobile contribuendo ai token AI." />
   <style>
     :root {
       --bg: #f5f7fa;
@@ -13,7 +13,7 @@
       --muted: #4b5563;
       --border: #e5e7eb;
       --accent: #0f766e;
-      --accent-hover: #0d625b;
+      --accent-soft: rgba(15, 118, 110, 0.12);
       --paypal: #0070ba;
       --paypal-hover: #005ea6;
       --badge-bg: #ecfdf5;
@@ -28,7 +28,7 @@
         --muted: #9ca3af;
         --border: #1f2937;
         --accent: #14b8a6;
-        --accent-hover: #2dd4bf;
+        --accent-soft: rgba(20, 184, 166, 0.14);
         --paypal: #0079c1;
         --paypal-hover: #1488cc;
         --badge-bg: #064e3b;
@@ -104,16 +104,15 @@
     }
 
     .icon-wrap {
-      width: 56px;
-      height: 56px;
-      border-radius: 12px;
-      background: rgba(15, 118, 110, 0.12);
+      width: 60px;
+      height: 60px;
+      border-radius: 14px;
+      background: var(--accent-soft);
       color: var(--accent);
       display: flex;
       align-items: center;
       justify-content: center;
       margin-bottom: 18px;
-      font-size: 28px;
     }
 
     h1 {
@@ -191,28 +190,36 @@
 <body data-current-lang="it">
   <main class="card">
     <div class="top-bar">
-      <span class="badge">Open Source</span>
+      <span class="badge">Open Source · AI-assisted</span>
       <div class="lang-switch" aria-label="Language">
         <button type="button" data-set-lang="it" class="active">IT</button>
         <button type="button" data-set-lang="en">EN</button>
       </div>
     </div>
 
-    <div class="icon-wrap" aria-hidden="true">🍺</div>
+    <div class="icon-wrap" aria-hidden="true">
+      <!-- Icona Token + AI Sparkle -->
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="11" cy="13" r="8" />
+        <path d="M11 8.5l1.1 2.9 2.9 1.1-2.9 1.1L11 16.5l-1.1-2.9-2.9-1.1 2.9-1.1z" fill="currentColor" stroke="none" />
+        <path d="M19 3l.7 1.8L21.5 5.5l-1.8.7L19 8l-.7-1.8-1.8-.7 1.8-.7z" fill="currentColor" stroke="none" />
+      </svg>
+    </div>
 
     <section data-lang="it">
-      <h1>Offrimi una birra</h1>
+      <h1>Ricarica i token AI</h1>
       <p>
-        Ciao! Sviluppo e mantengo <strong>KeePassMobile</strong> nel tempo libero,
-        senza pubblicità, senza tracker e senza funzioni a pagamento.
+        Ciao! Sviluppo e mantengo <strong>KeePassMobile</strong> nel tempo libero
+        insieme a qualche modello AI piuttosto affamato di token — niente
+        pubblicità, niente tracker e nessuna funzione bloccata.
       </p>
       <p>
-        Se l'app ti è utile e ti fa piacere sostenere il progetto, puoi offrire una
-        birra virtuale tramite PayPal.
+        Se l'app ti torna utile e vuoi dare una mano con le bollette delle API, puoi offrire
+        un po' di token AI tramite PayPal.
       </p>
       <div class="note">
-        Il contributo è completamente facoltativo, tutte le funzionalità dell'app
-        sono e resteranno gratuite per tutti.
+        Il contributo è del tutto facoltativo, tutte le funzionalità dell'app sono
+        e resteranno gratuite e open source per tutti.
       </div>
       <a
         class="btn-paypal"
@@ -220,32 +227,32 @@
         target="_blank"
         rel="noopener noreferrer"
       >
-        Dona con PayPal
+        Offri token AI con PayPal
       </a>
     </section>
 
     <section data-lang="en">
-      <h1>Buy me a beer</h1>
+      <h1>Fuel the AI tokens</h1>
       <p>
-        Hi! I build and maintain <strong>KeePassMobile</strong> in my spare time,
-        with no ads, no trackers, and no paid features.
+        Hi! I build and maintain <strong>KeePassMobile</strong> in my spare time
+        alongside some fairly token-hungry AI models — with no ads, no trackers,
+        and no paywalled features.
       </p>
       <p>
-        If you find the app useful and would like to support the project, you can
-        buy me a virtual beer via PayPal.
+        If you find the app useful and want to help cover the API bills, you can sponsor a few AI
+        tokens via PayPal.
       </p>
       <div class="note">
         Contributions are completely optional, every feature in the app is and
-        will remain free for everyone.
+        will remain free and open source for everyone.
       </div>
-      <!-- REPLACE THE PAYPAL LINK BELOW -->
       <a
         class="btn-paypal"
-        href="https://www.paypal.me/INSERISCI_IL_TUO_LINK"
+        href="https://paypal.me/alexdev479"
         target="_blank"
         rel="noopener noreferrer"
       >
-        Donate via PayPal
+        Donate for AI tokens via PayPal
       </a>
     </section>
 
@@ -253,7 +260,6 @@
       <a href="https://github.com/Al3x1n0/KeePassMobile" target="_blank" rel="noopener noreferrer">
         GitHub — KeePassMobile
       </a>
-      <a href="/keepassmobile/privacy">Privacy Policy</a>
     </div>
   </main>
 
