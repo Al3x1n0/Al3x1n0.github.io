@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>KeePassMobile — Informativa sulla privacy</title>
+  <title>KeePassMobile — Privacy Policy</title>
   <meta name="description" content="KeePassMobile Privacy Policy / Informativa sulla privacy" />
   <style>
     * {
@@ -42,6 +42,17 @@
       padding-bottom: 18px;
       margin-bottom: 24px;
       border-bottom: 1px solid #d8dee4;
+    }
+
+    .lang-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+    }
+
+    [dir="rtl"] ul {
+      padding-left: 0;
+      padding-right: 22px;
     }
 
     .lang-bar button {
@@ -112,21 +123,78 @@
       display: none;
     }
 
+    body[data-current-lang="id"] [data-lang="id"],
+    body[data-current-lang="de"] [data-lang="de"],
+    body[data-current-lang="en"] [data-lang="en"],
+    body[data-current-lang="es"] [data-lang="es"],
+    body[data-current-lang="fr"] [data-lang="fr"],
     body[data-current-lang="it"] [data-lang="it"],
-    body[data-current-lang="en"] [data-lang="en"] {
+    body[data-current-lang="pl"] [data-lang="pl"],
+    body[data-current-lang="pt"] [data-lang="pt"],
+    body[data-current-lang="tr"] [data-lang="tr"],
+    body[data-current-lang="vi"] [data-lang="vi"],
+    body[data-current-lang="ru"] [data-lang="ru"],
+    body[data-current-lang="ur"] [data-lang="ur"],
+    body[data-current-lang="ar"] [data-lang="ar"],
+    body[data-current-lang="fa"] [data-lang="fa"],
+    body[data-current-lang="mr"] [data-lang="mr"],
+    body[data-current-lang="hi"] [data-lang="hi"],
+    body[data-current-lang="bn"] [data-lang="bn"],
+    body[data-current-lang="zh"] [data-lang="zh"],
+    body[data-current-lang="zh-Hant"] [data-lang="zh-Hant"],
+    body[data-current-lang="ja"] [data-lang="ja"],
+    body[data-current-lang="ko"] [data-lang="ko"] {
       display: block;
     }
   </style>
 </head>
-<body data-current-lang="it">
+<body data-current-lang="en">
   <main>
     <h1 data-lang="it">KeePassMobile — Informativa sulla privacy</h1>
     <h1 data-lang="en">KeePassMobile — Privacy Policy</h1>
 
-    <div class="lang-bar">
-      <button type="button" data-set-lang="it" class="active">Italiano</button>
-      &nbsp;&middot;&nbsp;
-      <button type="button" data-set-lang="en">English</button>
+    <h1 data-lang="id" lang="id" dir="ltr">KeePassMobile — Kebijakan Privasi</h1>
+    <h1 data-lang="de" lang="de" dir="ltr">KeePassMobile – Datenschutzrichtlinie</h1>
+    <h1 data-lang="es" lang="es" dir="ltr">KeePassMobile — Política de privacidad</h1>
+    <h1 data-lang="fr" lang="fr" dir="ltr">KeePassMobile — Politique de confidentialité</h1>
+    <h1 data-lang="pl" lang="pl" dir="ltr">KeePassMobile — Polityka prywatności</h1>
+    <h1 data-lang="pt" lang="pt" dir="ltr">KeePassMobile – Política de Privacidade</h1>
+    <h1 data-lang="tr" lang="tr" dir="ltr">KeePassMobile — Gizlilik Politikası</h1>
+    <h1 data-lang="vi" lang="vi" dir="ltr">KeePassMobile — Chính sách quyền riêng tư</h1>
+    <h1 data-lang="ru" lang="ru" dir="ltr">KeePassMobile — Политика конфиденциальности</h1>
+    <h1 data-lang="ur" lang="ur" dir="rtl">KeePassMobile - رازداری کی پالیسی</h1>
+    <h1 data-lang="ar" lang="ar" dir="rtl">KeePassMobile — سياسة الخصوصية</h1>
+    <h1 data-lang="fa" lang="fa" dir="rtl">KeePassMobile - سیاست حفظ حریم خصوصی</h1>
+    <h1 data-lang="mr" lang="mr" dir="ltr">KeePassMobile — गोपनीयता धोरण</h1>
+    <h1 data-lang="hi" lang="hi" dir="ltr">KeePassMobile - गोपनीयता नीति</h1>
+    <h1 data-lang="bn" lang="bn" dir="ltr">KeePassMobile — গোপনীয়তা নীতি</h1>
+    <h1 data-lang="zh" lang="zh" dir="ltr">KeePassMobile — 隐私政策</h1>
+    <h1 data-lang="zh-Hant" lang="zh-Hant" dir="ltr">KeePassMobile — 隱私權政策</h1>
+    <h1 data-lang="ja" lang="ja" dir="ltr">KeePassMobile — プライバシー ポリシー</h1>
+    <h1 data-lang="ko" lang="ko" dir="ltr">KeePassMobile — 개인 정보 보호 정책</h1>
+
+    <div class="lang-bar" dir="ltr">
+      <button type="button" data-set-lang="id" lang="id" dir="auto" aria-pressed="false">Bahasa Indonesia</button>
+      <button type="button" data-set-lang="de" lang="de" dir="auto" aria-pressed="false">Deutsch</button>
+      <button type="button" data-set-lang="en" lang="en" dir="auto" aria-pressed="true" class="active">English</button>
+      <button type="button" data-set-lang="es" lang="es" dir="auto" aria-pressed="false">Español</button>
+      <button type="button" data-set-lang="fr" lang="fr" dir="auto" aria-pressed="false">Français</button>
+      <button type="button" data-set-lang="it" lang="it" dir="auto" aria-pressed="false">Italiano</button>
+      <button type="button" data-set-lang="pl" lang="pl" dir="auto" aria-pressed="false">Polski</button>
+      <button type="button" data-set-lang="pt" lang="pt" dir="auto" aria-pressed="false">Português</button>
+      <button type="button" data-set-lang="tr" lang="tr" dir="auto" aria-pressed="false">Türkçe</button>
+      <button type="button" data-set-lang="vi" lang="vi" dir="auto" aria-pressed="false">Tiếng Việt</button>
+      <button type="button" data-set-lang="ru" lang="ru" dir="auto" aria-pressed="false">Русский</button>
+      <button type="button" data-set-lang="ur" lang="ur" dir="auto" aria-pressed="false">اردو</button>
+      <button type="button" data-set-lang="ar" lang="ar" dir="auto" aria-pressed="false">العربية</button>
+      <button type="button" data-set-lang="fa" lang="fa" dir="auto" aria-pressed="false">فارسی</button>
+      <button type="button" data-set-lang="mr" lang="mr" dir="auto" aria-pressed="false">मराठी</button>
+      <button type="button" data-set-lang="hi" lang="hi" dir="auto" aria-pressed="false">हिन्दी</button>
+      <button type="button" data-set-lang="bn" lang="bn" dir="auto" aria-pressed="false">বাংলা</button>
+      <button type="button" data-set-lang="zh" lang="zh" dir="auto" aria-pressed="false">简体中文</button>
+      <button type="button" data-set-lang="zh-Hant" lang="zh-Hant" dir="auto" aria-pressed="false">繁體中文</button>
+      <button type="button" data-set-lang="ja" lang="ja" dir="auto" aria-pressed="false">日本語</button>
+      <button type="button" data-set-lang="ko" lang="ko" dir="auto" aria-pressed="false">한국어</button>
     </div>
 
     <article data-lang="it">
@@ -447,19 +515,2984 @@
         with the &ldquo;Last updated&rdquo; date revised accordingly.
       </p>
     </article>
+    <article data-lang="id" lang="id" dir="ltr">
+<p class="meta">
+        Pembaruan terakhir: 27 November 2026 · Pemilik dan pengembang: <strong>Alex Mollica</strong>.
+      </p>
+<h2>1. Data, arsitektur lokal, dan cakupan</h2>
+<p>
+        KeePassMobile adalah pengelola kata sandi sumber terbuka dan offline pertama untuk basis data KeePass
+        (<code>.kdbx</code>), saat ini didistribusikan untuk Android. Tidak memerlukan akun di
+        pengembang. Pengembang tidak mengelola server pusat, tidak menerima database atau data
+        kata sandi dan tidak memiliki akses ke isinya. Aplikasi ini tidak menyertakan telemetri, analitik,
+        periklanan, pelacakan, atau layanan pelaporan kerusakan jarak jauh dan tidak menjual
+        data pribadi.
+      </p>
+<p>
+        Basis data disimpan terenkripsi pada disk; isinya didekripsi hanya di memori
+        selama digunakan. File kunci dipilih oleh pengguna. Preferensi, referensi file
+        Sidik jari terbaru dan dari server tepercaya tetap ada di perangkat. Jika diaktifkan, cache
+        Remote memelihara salinan database terenkripsi untuk penggunaan offline dan modifikasi yang tertunda
+        sinkronisasi.
+      </p>
+<p>
+        Kredensial WebDAV/SFTP disimpan di penyimpanan aman sistem operasi
+        (Android Keystore / iOS Keychain lokal untuk perangkat) hanya jika pengguna memilihnya
+        ingat mereka; jika tidak, mereka hanya akan tetap bersidang. Kunci turunan untuk membuka kunci
+        biometrik dilindungi oleh arsip aman sistem. Jika diaktifkan, riwayat
+        Kata sandi yang disalin hanya menyimpan hingga 15 pengidentifikasi (UUID) entri dalam arsip
+        kata sandi lokal yang aman dan tidak pernah berupa teks biasa; pengidentifikasi ini diselesaikan ke dalam entri
+        hanya ketika database tidak terkunci dan dapat dihapus dari aplikasi.
+      </p>
+<h2>2. Pencadangan sistem otomatis</h2>
+<p>
+        Di Android, pencadangan otomatis ke cloud dan transfer otomatis antar perangkat
+        data pribadi aplikasi (preferensi, cache terenkripsi, referensi dan arsip terkini
+        aman) dinonaktifkan secara eksplisit (<code>allowBackup="false"</code> dan aturan
+        pengecualian pada semua area data). Salinan eksternal apa pun, file atau database yang diekspor
+        Server jarak jauh tetap berada di bawah kendali eksklusif pengguna.
+      </p>
+<h2>3. Jaringan, catatan, dan berbagi sesuai permintaan</h2>
+<ul>
+<li>
+          <strong>Koneksi jaringan (<code>INTERNET</code>):</strong> digunakan secara eksklusif
+          untuk pengoperasian di server <strong>WebDAV (khusus HTTPS)</strong> dan <strong>SFTP</strong>
+          dikonfigurasi oleh pengguna (penjelajahan, pembukaan, penyimpanan, dan sinkronisasi juga
+          secara otomatis saat membuka dan menyimpan). Aplikasi ini tidak mengunduh favicon, tidak melakukan kueri
+          layanan verifikasi kata sandi dikompromikan dan tidak melakukan pemeriksaan otomatis
+          memperbarui. Server yang dipilih oleh pengguna menerima data koneksi teknis
+          diperlukan (misalnya alamat IP dan kredensial otentikasi).
+        </li>
+<li>
+          <strong>Papan klip sistem (Papan Klip):</strong> menyalin kata sandi atau bidang lainnya
+          dimulai secara manual oleh pengguna. Di Android, data yang disalin ditandai sebagai sensitif
+          (<code>EXTRA_IS_SENSITIVE</code>) dan di iOS terbatas pada perangkat lokal
+          (<code>localOnly</code>); pembersihan otomatis dijadwalkan oleh sistem setelahnya
+          interval yang dikonfigurasi pengguna dan kunci database. Selama datanya masih ada
+          di clipboard, aplikasi lain atau keyboard sistem masih dapat mengaksesnya sesuai dengan
+          aturan sistem operasi.
+        </li>
+<li>
+          <strong>Ekspor lampiran dan salinan:</strong> Aplikasi tidak membuat file sementara
+          didekripsi dalam cache untuk membuka lampiran dengan aplikasi eksternal. Mengekspor lampiran
+          hanya terjadi pada tindakan eksplisit oleh pengguna terhadap tujuan yang dipilih melalui
+          sistem operasi dan menghasilkan salinan teks biasa dari database terenkripsi.
+        </li>
+<li>
+          <strong>Browser eksternal, penyedia file, dan IsiOtomatis:</strong> saat pengguna mengetuk, aplikasi akan muncul
+          dapat membuka URL entri, repositori GitHub dan ini di browser eksternal
+          informasi. File yang dipilih dapat berasal dari penyedia penyimpanan yang dipilih
+          oleh pengguna. IsiOtomatis Android (<code>BIND_AUTOFILL_SERVICE</code>), jika
+          diaktifkan oleh pengguna dalam pengaturan sistem, memberikan kredensial yang dipilih
+          ke aplikasi atau situs penerima melalui sistem operasi.
+        </li>
+</ul>
+<h2>4. Kamera, biometrik, layar, dan izin lainnya</h2>
+<ul>
+<li>
+          <code>CAMERA</code>: pemindaian lokal eksklusif untuk mengenang kode QR rahasia
+          TOTP. Tidak ada foto atau rekaman video yang disimpan atau dikirim secara eksternal. Mikrofon
+          itu tidak digunakan.
+        </li>
+<li>
+          <code>USE_BIOMETRIC</code> dan autentikasi biometrik sistem: hanya digunakan untuk
+          lindungi kunci buka kunci secara lokal melalui Android Keystore (atau iOS Keychain). saya
+          Data biometrik dikelola oleh sistem operasi pada perangkat, tidak pernah keluar
+          perangkat dan tidak dikumpulkan, diterima atau dikirimkan oleh pengembang.
+        </li>
+<li>
+          <strong>Perlindungan tangkapan layar dan pratinjau:</strong> dalam versi rilis standar
+          aplikasi menerapkan kunci sistem (<code>FLAG_SECURE</code> di Android dan cakupannya
+          layar di iOS) untuk mencegah tangkapan layar, rekaman, dan pratinjau konten di
+          pemilih aplikasi terkini.
+        </li>
+<li>
+          <code>HIDE_OVERLAY_WINDOWS</code> di Android: melindungi layar dari jendela
+          overlay (menyadap) aplikasi lain.
+        </li>
+<li>
+          <code>ACCESS_NETWORK_STATE</code> di Android: Periksa status koneksi dari
+          bagian dari komponen jaringan.
+        </li>
+<li>
+          <code>POST_NOTIFICATIONS</code> di Android: Pemberitahuan dan tindakan database terbuka lokal
+          kunci cepat, tanpa konten entri apa pun.
+        </li>
+</ul>
+<h2>5. Penyimpanan, penghapusan, dan dukungan</h2>
+<p>
+        Data aplikasi pribadi tetap ada di perangkat Anda hingga dihapus atau dicopot pemasangannya.
+        Dari fungsi aplikasi Anda dapat menonaktifkan pembukaan kunci biometrik, menghapus yang terbaru,
+        hapus riwayat kata sandi yang disalin dan hapus cache jarak jauh. Hapus a
+        database biasa dari yang terbaru tidak menghapus file asli atau salinan yang dihapus; itu
+        database demo pribadi malah dihapus saat dihapus. Menghapus instalasi akan menghapus
+        Ruang pribadi Android, tetapi bukan file eksternal atau salinan di server jarak jauh.
+      </p>
+<p>
+        Permintaan dikirim melalui email ke <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>
+        disimpan hanya selama waktu yang diperlukan untuk mengelola dan menanggapi permintaan, kecuali
+        kewajiban hukum atau permintaan pembatalan dari pihak yang berkepentingan. Laporan terbuka
+        GitHub tetap terlihat di repositori publik hingga dihapus sesuai aturan
+        dari platform.
+      </p>
+<h2>6. Kecil</h2>
+<p>
+        Aplikasi ini tidak ditujukan untuk anak-anak di bawah usia 14 tahun (atau usia minimum yang disyaratkan oleh undang-undang
+        berlaku) dan pengembang tidak dengan sengaja mengumpulkan data pribadi dari anak di bawah umur.
+      </p>
+<h2>7. Pemilik, dasar hukum, pemasok pihak ketiga, dan hak (GDPR)</h2>
+<p>
+        <strong>Pengontrol data:</strong> Alex Mollica — email:
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> — repositori:
+        <a href="https://github.com/Al3x1n0/KeePassMobile" target="_blank" rel="noopener noreferrer">https://github.com/Al3x1n0/KeePassMobile</a>.
+      </p>
+<p>
+        <strong>Dasar hukum dan pemasok pihak ketiga:</strong> data apa pun yang dikirim
+        secara sukarela oleh pengguna melalui email atau laporan di GitHub hanya diproses
+        tujuan memberikan bantuan teknis atau menanggapi permintaan privasi (pasal 6, ayat 1,
+        menyala. b dan f Peraturan UE 2016/679). Komunikasi bergantung pada
+        <strong>Google LLC (Gmail)</strong> dan <strong>GitHub, Inc.</strong>, yang mungkin memproses
+        data juga di luar Wilayah Ekonomi Eropa menurut informasi masing-masing
+        privasi dan jaminan yang berlaku. Masalah di GitHub bersifat publik: jangan masukkan kata sandi,
+        database, rahasia TOTP atau data sensitif.
+      </p>
+<p>
+        <strong>Hak pihak yang berkepentingan:</strong> terbatas pada data yang dikirim melalui saluran
+        dukungan, Anda dapat menggunakan hak yang diberikan oleh artikel. 15–22 GDPR (akses,
+        perbaikan, pembatalan, pembatasan, penolakan) dengan menulis kepada
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>, serta mengajukan keluhan
+        kepada otoritas pengawas yang kompeten (di Italia, Penjamin Perlindungan Data
+        pribadi).
+      </p>
+<h2>8. Pembaruan informasi</h2>
+<p>
+        Setiap perubahan pada informasi ini akan dipublikasikan di halaman ini dan di
+        repositori publik, memperbarui tanggal «Terakhir diperbarui» di header.
+      </p>
+    </article>
+
+    <article data-lang="de" lang="de" dir="ltr">
+<p class="meta">
+        Letzte Aktualisierung: 27. November 2026 · Eigentümer und Entwickler: <strong>Alex Mollica</strong>.
+      </p>
+<h2>1. Daten, lokale Architektur und Umfang</h2>
+<p>
+        KeePassMobile ist ein Offline-Open-Source-Passwortmanager für KeePass-Datenbanken
+        (<code>.kdbx</code>), derzeit für Android vertrieben. Erfordert kein Konto bei
+        der Entwickler. Der Entwickler verwaltet keine zentralen Server, empfängt keine Datenbanken oder Daten
+        Passwort und hat keinen Zugriff auf deren Inhalte. Die App beinhaltet keine Telemetrie, Analyse,
+        Werbe-, Nachverfolgungs- oder Remote-Crash-Reporting-Dienste und wird nicht verkauft
+        Persönliche Daten.
+      </p>
+<p>
+        Datenbanken werden verschlüsselt auf der Festplatte gespeichert; Der Inhalt wird nur im Speicher entschlüsselt
+        während des Gebrauchs. Schlüsseldateien werden vom Benutzer ausgewählt. Einstellungen, Dateiverweise
+        Aktuelle und Fingerabdrücke von vertrauenswürdigen Servern bleiben auf dem Gerät. Wenn aktiviert, der Cache
+        Remote verwaltet verschlüsselte Kopien von Datenbanken für die Offline-Nutzung und ausstehende Änderungen
+        Synchronisation.
+      </p>
+<p>
+        WebDAV/SFTP-Anmeldeinformationen werden im sicheren Speicher des Betriebssystems gespeichert
+        (Android Keystore / iOS-Schlüsselbund lokal auf dem Gerät) nur, wenn der Benutzer dies wünscht
+        erinnere dich an sie; andernfalls bleiben sie einfach in der Sitzung. Der abgeleitete Schlüssel zum Entsperren
+        Die biometrischen Daten werden durch das sichere Archiv des Systems geschützt. Wenn aktiviert, wird der Verlauf von
+        Bei kopierten Passwörtern bleiben nur bis zu 15 Identifikatoren (UUIDs) der Einträge im Archiv erhalten
+        lokal sichere, niemals Klartext-Passwörter; Diese Bezeichner werden in die Einträge aufgelöst
+        erst wenn die Datenbank entsperrt ist und aus der App gelöscht werden kann.
+      </p>
+<h2>2. Automatische Systemsicherungen</h2>
+<p>
+        Auf Android automatische Sicherung in die Cloud und automatische Übertragung zwischen Geräten
+        der privaten Daten der App (Einstellungen, verschlüsselter Cache, aktuelle Referenzen und Archiv).
+        sicher) sind explizit deaktiviert (<code>allowBackup="false"</code> und Regeln
+        Ausschluss aller Datenbereiche). Alle externen Kopien, exportierten Dateien oder Datenbanken auf
+        Remote-Server bleiben unter der ausschließlichen Kontrolle des Benutzers.
+      </p>
+<h2>3. Netzwerken, Notizen machen und bei Bedarf teilen</h2>
+<ul>
+<li>
+          <strong>Netzwerkverbindungen (<code>INTERNET</code>):</strong> werden ausschließlich verwendet
+          für Operationen auf <strong>WebDAV (nur HTTPS)</strong>- und <strong>SFTP</strong>-Servern
+          vom Benutzer konfiguriert werden (auch Durchsuchen, Öffnen, Speichern und Synchronisieren).
+          automatisch beim Öffnen und Speichern). Die App lädt keine Favicons herunter, sie führt keine Abfragen durch
+          kompromittierte Passwortüberprüfungsdienste und führt keine automatischen Überprüfungen durch
+          aktualisieren. Der vom Nutzer gewählte Server erhält die technischen Verbindungsdaten
+          erforderlich (z. B. IP-Adresse und Authentifizierungsdaten).
+        </li>
+<li>
+          <strong>System-Zwischenablage (Zwischenablage):</strong> Das Kopieren von Passwörtern oder anderen Feldern ist möglich
+          manuell vom Benutzer gestartet werden. Auf Android werden kopierte Daten als vertraulich markiert
+          (<code>EXTRA_IS_SENSITIVE</code>) und unter iOS auf das lokale Gerät beschränkt
+          (<code>localOnly</code>); Die automatische Reinigung wird anschließend vom System geplant
+          das vom Benutzer konfigurierte Intervall und die Datenbanksperre. Solange die Daten bestehen bleiben
+          In der Zwischenablage können andere Apps oder die Systemtastatur dementsprechend weiterhin darauf zugreifen
+          Betriebssystemregeln.
+        </li>
+<li>
+          <strong>Export von Anhängen und Kopien:</strong> Die App erstellt keine temporären Dateien
+          im Cache entschlüsselt, um Anhänge mit externen Apps zu öffnen. Exportieren eines Anhangs
+          erfolgt nur bei ausdrücklicher Aktion des Benutzers gegenüber einem über das ausgewählten Ziel
+          Betriebssystem und erstellt eine Klartextkopie aus der verschlüsselten Datenbank.
+        </li>
+<li>
+          <strong>Externer Browser, Dateianbieter und automatisches Ausfüllen:</strong> Beim Tippen des Benutzers wird die App geöffnet
+          kann die URLs der Einträge, das GitHub-Repository und dieses im externen Browser öffnen
+          Informationen. Die ausgewählten Dateien können von ausgewählten Speicheranbietern stammen
+          durch den Benutzer. Android-Autofill (<code>BIND_AUTOFILL_SERVICE</code>), wenn
+          Wird vom Benutzer in den Systemeinstellungen aktiviert, werden die ausgewählten Anmeldeinformationen übermittelt
+          über das Betriebssystem an die Empfänger-App oder -Site gesendet.
+        </li>
+</ul>
+<h2>4. Kamera, Biometrie, Bildschirm und andere Berechtigungen</h2>
+<ul>
+<li>
+          <code>CAMERA</code>: ausschließlich lokaler Scan zur Speicherung der QR-Codes der Geheimnisse
+          TOTP. Es werden keine Fotos oder Videoaufnahmen gespeichert oder extern versendet. Das Mikrofon
+          es wird nicht verwendet.
+        </li>
+<li>
+          <code>USE_BIOMETRIC</code> und biometrische Systemauthentifizierung: wird nur verwendet für
+          Schützen Sie den Entsperrschlüssel lokal über den Android Keystore (oder den iOS-Schlüsselbund). Ich
+          Biometrische Daten werden vom Betriebssystem auf dem Gerät verwaltet und verlassen das Gerät nie
+          Gerät und wird vom Entwickler nicht erfasst, empfangen oder übermittelt.
+        </li>
+<li>
+          <strong>Screenshot- und Vorschauschutz:</strong> in Standard-Release-Builds
+          Die App wendet eine Systemsperre an (<code>FLAG_SECURE</code> auf Android und deckt die ab
+          Bildschirm auf iOS), um Screenshots, Aufzeichnungen und die Vorschau von Inhalten im zu verhindern
+          Auswahl der letzten Apps.
+        </li>
+<li>
+          <code>HIDE_OVERLAY_WINDOWS</code> auf Android: Schützt Bildschirme vor Windows
+          Überlagerung (Tapjacking) anderer Apps.
+        </li>
+<li>
+          <code>ACCESS_NETWORK_STATE</code> auf Android: Überprüfen Sie den Verbindungsstatus von
+          Teil der Netzwerkkomponenten.
+        </li>
+<li>
+          <code>POST_NOTIFICATIONS</code> auf Android: Lokale Benachrichtigung und Aktionen zum Öffnen einer Datenbank
+          Schnellsperre, ohne Inhalt der Einträge.
+        </li>
+</ul>
+<h2>5. Speicherung, Löschung und Support</h2>
+<p>
+        Private App-Daten bleiben auf Ihrem Gerät, bis sie entfernt oder deinstalliert werden.
+        Über die App-Funktionen können Sie die biometrische Entsperrung deaktivieren, die letzten entfernen,
+        Löschen Sie den Verlauf kopierter Passwörter und leeren Sie den Remote-Cache. Entfernen Sie a
+        Eine gewöhnliche Datenbank aus der letzten Datenbank löscht weder die Originaldatei noch Remote-Kopien. die
+        Stattdessen wird die private Demodatenbank beim Entfernen gelöscht. Durch die Deinstallation wird entfernt
+        Privater Android-Speicherplatz, jedoch keine externen Dateien oder Kopien auf Remote-Servern.
+      </p>
+<p>
+        Anfragen werden per E-Mail an <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> gesendet
+        werden nur so lange aufbewahrt, wie es für die Bearbeitung und Beantwortung der Anfrage erforderlich ist, außer
+        rechtliche Verpflichtungen oder Löschungsantrag des Interessenten. Berichte geöffnet am
+        GitHub bleibt im öffentlichen Repository sichtbar, bis es gemäß den Regeln entfernt wird
+        der Plattform.
+      </p>
+<h2>6. Moll</h2>
+<p>
+        Die App richtet sich nicht an Kinder unter 14 Jahren (oder dem gesetzlich vorgeschriebenen Mindestalter).
+        anwendbar) und der Entwickler sammelt wissentlich keine personenbezogenen Daten von Minderjährigen.
+      </p>
+<h2>7. Eigentümer, Rechtsgrundlage, Drittanbieter und Rechte (DSGVO)</h2>
+<p>
+        <strong>Datenverantwortlicher:</strong> Alex Mollica – E-Mail:
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> – Repository:
+        <a href="https://github.com/Al3x1n0/KeePassMobile" target="_blank" rel="noopener noreferrer">https://github.com/Al3x1n0/KeePassMobile</a>.
+      </p>
+<p>
+        <strong>Rechtsgrundlage und Drittanbieter:</strong> alle übermittelten Daten
+        Freiwillig vom Nutzer per E-Mail oder Meldungen auf GitHub übermittelte Daten werden ausschließlich verarbeitet
+        Zweck der Bereitstellung technischer Hilfe oder der Beantwortung von Datenschutzanfragen (Art. 6, Abs. 1,
+        lit. b und f der EU-Verordnung 2016/679). Kommunikation ist darauf angewiesen
+        <strong>Google LLC (Gmail)</strong> und <strong>GitHub, Inc.</strong>, die ggf. verarbeiten
+        Daten auch außerhalb des Europäischen Wirtschaftsraums gemäß den jeweiligen Angaben auf
+        Datenschutz und geltende Garantien. Probleme auf GitHub sind öffentlich: Geben Sie keine Passwörter ein,
+        Datenbanken, TOTP-Geheimnisse oder sensible Daten.
+      </p>
+<p>
+        <strong>Rechte des Interessenten:</strong> beschränkt auf die über Kanäle gesendeten Daten
+        Support können Sie die in den Artikeln vorgesehenen Rechte ausüben. 15–22 DSGVO (Zugriff,
+        Berichtigung, Löschung, Einschränkung, Widerspruch) schriftlich an
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> sowie eine Beschwerde einreichen
+        an die zuständige Aufsichtsbehörde (in Italien der Datenschutzgarant).
+        persönlich).
+      </p>
+<h2>8. Informationsaktualisierungen</h2>
+<p>
+        Alle Änderungen dieser Informationen werden auf dieser Seite und in veröffentlicht
+        öffentliches Repository, wobei das Datum „Letzte Aktualisierung“ im Header aktualisiert wird.
+      </p>
+    </article>
+
+    <article data-lang="es" lang="es" dir="ltr">
+<p class="meta">
+        Última actualización: 27 de noviembre de 2026 · Propietario y desarrollador: <strong>Alex Mollica</strong>.
+      </p>
+<h2>1. Datos, arquitectura local y alcance</h2>
+<p>
+        KeePassMobile es un administrador de contraseñas de código abierto y sin conexión para bases de datos KeePass
+        (<code>.kdbx</code>), actualmente distribuido para Android. No requiere una cuenta en
+        el desarrollador. El desarrollador no gestiona servidores centrales, no recibe bases de datos ni datos
+        contraseña y no tiene acceso a sus contenidos. La aplicación no incluye telemetría, análisis,
+        servicios de publicidad, seguimiento o informes remotos de fallos y no vende
+        datos personales.
+      </p>
+<p>
+        Las bases de datos se almacenan cifradas en el disco; el contenido se descifra solo en la memoria
+        durante el uso. Los archivos clave son seleccionados por el usuario. Preferencias, referencias de archivos
+        Las huellas digitales recientes y de servidores confiables permanecen en el dispositivo. Si está habilitado, el caché
+        Remote mantiene copias cifradas de bases de datos para uso fuera de línea y modificaciones pendientes
+        sincronización.
+      </p>
+<p>
+        Las credenciales WebDAV/SFTP se guardan en el almacenamiento seguro del sistema operativo.
+        (Almacén de claves de Android/Llavero de iOS local en el dispositivo) solo si el usuario elige
+        recuérdalos; de lo contrario, simplemente permanecen en sesión. La clave derivada para desbloquear
+        La biometría está protegida por el archivo seguro del sistema. Si está habilitado, el historial de
+        Las contraseñas copiadas solo conservan hasta 15 identificadores (UUID) de entradas en el archivo
+        contraseñas locales seguras, nunca en texto plano; Estos identificadores se resuelven en las entradas.
+        solo cuando la base de datos está desbloqueada y se puede eliminar de la aplicación.
+      </p>
+<h2>2. Copias de seguridad automáticas del sistema</h2>
+<p>
+        En Android, copia de seguridad automática en la nube y transferencia automática entre dispositivos
+        de los datos privados de la aplicación (preferencias, caché cifrado, referencias recientes y archivo
+        seguro) están explícitamente deshabilitados (<code>allowBackup="false"</code> y las reglas
+        exclusión en todas las áreas de datos). Cualquier copia externa, archivos exportados o bases de datos en
+        Los servidores remotos quedan bajo el control exclusivo del usuario.
+      </p>
+<h2>3. Red, notas y uso compartido bajo demanda</h2>
+<ul>
+<li>
+          <strong>Conexiones de red (<code>INTERNET</code>):</strong> utilizadas exclusivamente
+          para operaciones en servidores <strong>WebDAV (solo HTTPS)</strong> y <strong>SFTP</strong>
+          configurado por el usuario (navegar, abrir, guardar y sincronizar también)
+          automáticamente al abrir y guardar). La aplicación no descarga favicons, no consulta
+          servicios de verificación de contraseñas comprometidos y no realiza comprobaciones automáticas
+          actualizar. El servidor elegido por el usuario recibe los datos técnicos de conexión
+          necesario (por ejemplo, dirección IP y credenciales de autenticación).
+        </li>
+<li>
+          <strong>Portapapeles del sistema (Portapapeles):</strong> copiar contraseñas u otros campos es
+          iniciado manualmente por el usuario. En Android, los datos copiados se marcan como confidenciales
+          (<code>EXTRA_IS_SENSITIVE</code>) y en iOS limitado al dispositivo local
+          (<code>localOnly</code>); El sistema programa la limpieza automática posteriormente.
+          el intervalo configurado por el usuario y el bloqueo de la base de datos. Mientras los datos permanezcan
+          en el portapapeles, otras aplicaciones o el teclado del sistema aún pueden acceder a él según el
+          reglas del sistema operativo.
+        </li>
+<li>
+          <strong>Exportación de archivos adjuntos y copias:</strong> La aplicación no crea archivos temporales
+          descifrado en caché para abrir archivos adjuntos con aplicaciones externas. Exportar un archivo adjunto
+          ocurre sólo tras una acción explícita por parte del usuario hacia un destino elegido a través del
+          sistema operativo y produce una copia en texto plano de la base de datos cifrada.
+        </li>
+<li>
+          <strong>Navegador externo, proveedor de archivos y Autocompletar:</strong> al tocar el usuario, la aplicación
+          Puede abrir las URL de las entradas, el repositorio de GitHub y esto en el navegador externo.
+          información. Los archivos seleccionados pueden provenir de proveedores de almacenamiento elegidos.
+          por el usuario. Autocompletar de Android (<code>BIND_AUTOFILL_SERVICE</code>), si
+          habilitado por el usuario en la configuración del sistema, entrega las credenciales seleccionadas
+          a la aplicación o sitio del destinatario a través del sistema operativo.
+        </li>
+</ul>
+<h2>4. Cámara, biometría, pantalla y otros permisos</h2>
+<ul>
+<li>
+          <code>CAMERA</code>: escaneo exclusivamente local en memoria de los códigos QR de los secretos
+          TOTP. No se guardan ni envían fotos ni grabaciones de vídeo externamente. el micrófono
+          no se usa.
+        </li>
+<li>
+          <code>USE_BIOMETRIC</code> y autenticación biométrica del sistema: se usa solo para
+          proteja la clave de desbloqueo localmente a través del almacén de claves de Android (o llavero de iOS). yo
+          Los datos biométricos son gestionados por el sistema operativo del dispositivo, nunca salen del
+          dispositivo y no es recopilado, recibido ni transmitido por el desarrollador.
+        </li>
+<li>
+          <strong>Protección de captura de pantalla y vista previa:</strong> en versiones estándar
+          la aplicación aplica el bloqueo del sistema (<code>FLAG_SECURE</code> en Android y cobertura del
+          pantalla en iOS) para evitar capturas de pantalla, grabaciones y vistas previas de contenido en el
+          Selector de aplicaciones recientes.
+        </li>
+<li>
+          <code>HIDE_OVERLAY_WINDOWS</code> en Android: protege las pantallas de Windows
+          superposición (tapjacking) de otras aplicaciones.
+        </li>
+<li>
+          <code>ACCESS_NETWORK_STATE</code> en Android: verifique el estado de la conexión desde
+          parte de los componentes de la red.
+        </li>
+<li>
+          <code>POST_NOTIFICATIONS</code> en Android: notificaciones y acciones de base de datos abierta local
+          bloqueo rápido, sin ningún contenido de las entradas.
+        </li>
+</ul>
+<h2>5. Almacenamiento, eliminación y soporte</h2>
+<p>
+        Los datos privados de la aplicación permanecen en su dispositivo hasta que se eliminen o desinstalen.
+        Desde las funciones de la app podrás desactivar el desbloqueo biométrico, eliminar los recientes,
+        borre el historial de contraseñas copiadas y borre el caché remoto. Quitar un
+        la base de datos ordinaria de la reciente no elimina el archivo original ni las copias remotas; el
+        En cambio, la base de datos de demostración privada se elimina al eliminarla. La desinstalación elimina
+        Espacio privado de Android, pero no archivos externos ni copias en servidores remotos.
+      </p>
+<p>
+        Solicitudes enviadas por correo electrónico a <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>
+        se conservan únicamente durante el tiempo necesario para gestionar y responder a la solicitud, excepto
+        obligaciones legales o solicitud de cancelación del interesado. Informes abiertos el
+        GitHub permanece visible en el repositorio público hasta que se elimine de acuerdo con las reglas
+        de la plataforma.
+      </p>
+<h2>6. Menor</h2>
+<p>
+        La aplicación no está dirigida a niños menores de 14 años (o la edad mínima requerida por la ley)
+        aplicable) y el desarrollador no recopila intencionadamente datos personales de menores.
+      </p>
+<h2>7. Titular, base jurídica, terceros proveedores y derechos (GDPR)</h2>
+<p>
+        <strong>Responsable del tratamiento:</strong> Alex Mollica — correo electrónico:
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> — repositorio:
+        <a href="https://github.com/Al3x1n0/KeePassMobile" target="_blank" rel="noopener noreferrer">https://github.com/Al3x1n0/KeePassMobile</a>.
+      </p>
+<p>
+        <strong>Base jurídica y terceros proveedores:</strong> cualquier dato enviado
+        voluntariamente por el usuario a través de correo electrónico o informes en GitHub se procesan únicamente
+        finalidad de prestar asistencia técnica o responder a solicitudes de privacidad (art. 6, par. 1,
+        iluminado. b y f del Reglamento UE 2016/679). Las comunicaciones dependen de
+        <strong>Google LLC (Gmail)</strong> y <strong>GitHub, Inc.</strong>, que pueden procesar
+        datos también fuera del Espacio Económico Europeo según la información respectiva sobre
+        privacidad y garantías aplicables. Los problemas en GitHub son públicos: no ingrese contraseñas,
+        bases de datos, secretos TOTP o datos sensibles.
+      </p>
+<p>
+        <strong>Derechos del interesado:</strong> limitados a los datos enviados a través de canales
+        soporte, podrá ejercer los derechos previstos en los artículos. 15–22 RGPD (acceso,
+        rectificación, cancelación, limitación, oposición) mediante escrito dirigido a
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>, así como presentar una queja
+        a la autoridad de control competente (en Italia, el Garante de Protección de Datos
+        personales).
+      </p>
+<h2>8. Actualizaciones de información</h2>
+<p>
+        Cualquier cambio en esta información se publicará en esta página y en
+        repositorio público, actualizando la fecha de «Última actualización» en el encabezado.
+      </p>
+    </article>
+
+    <article data-lang="fr" lang="fr" dir="ltr">
+<p class="meta">
+        Dernière mise à jour : 27 novembre 2026 · Propriétaire et développeur : <strong>Alex Mollica</strong>.
+      </p>
+<h2>1. Données, architecture locale et portée</h2>
+<p>
+        KeePassMobile est un gestionnaire de mots de passe open source hors ligne pour les bases de données KeePass
+        (<code>.kdbx</code>), actuellement distribué pour Android. Ne nécessite pas de compte sur
+        le développeur. Le développeur ne gère pas les serveurs centraux, ne reçoit pas de bases de données ni de données
+        mot de passe et n’a pas accès à leur contenu. L'application n'inclut pas la télémétrie, l'analyse,
+        services de publicité, de suivi ou de rapport d'accident à distance et ne vend pas
+        données personnelles.
+      </p>
+<p>
+        Les bases de données sont stockées cryptées sur disque ; le contenu est décrypté en mémoire uniquement
+        pendant l'utilisation. Les fichiers clés sont sélectionnés par l'utilisateur. Préférences, références de fichiers
+        Les empreintes digitales récentes et des serveurs de confiance restent sur l'appareil. Si activé, le cache
+        Remote conserve des copies cryptées des bases de données pour une utilisation hors ligne et des modifications en attente
+        synchronisation.
+      </p>
+<p>
+        Les informations d'identification WebDAV/SFTP sont enregistrées dans le stockage sécurisé du système d'exploitation
+        (Android Keystore / iOS Trousseau local sur l'appareil) uniquement si l'utilisateur choisit de
+        rappelez-vous-en; sinon, ils restent simplement en session. La clé dérivée pour le déverrouillage
+        la biométrie est protégée par les archives sécurisées du système. Si activé, l'historique de
+        Les mots de passe copiés ne conservent que jusqu'à 15 identifiants (UUID) d'entrées dans l'archive
+        mots de passe locaux sécurisés, jamais en clair ; ces identifiants sont résolus dans les entrées
+        uniquement lorsque la base de données est déverrouillée et peut être supprimée de l'application.
+      </p>
+<h2>2. Sauvegardes automatiques du système</h2>
+<p>
+        Sur Android, sauvegarde automatique vers le cloud et transfert automatique entre appareils
+        des données privées de l'application (préférences, cache chiffré, références récentes et archives
+        safe) sont explicitement désactivés (<code>allowBackup="false"</code> et les règles
+        exclusion sur toutes les zones de données). Toutes les copies externes, fichiers exportés ou bases de données sur
+        Les serveurs distants restent sous le contrôle exclusif de l'utilisateur.
+      </p>
+<h2>3. Réseau, notes et partage à la demande</h2>
+<ul>
+<li>
+          <strong>Connexions réseau (<code>INTERNET</code>) :</strong> utilisées exclusivement
+          pour les opérations sur les serveurs <strong>WebDAV (HTTPS uniquement)</strong> et <strong>SFTP</strong>
+          configuré par l'utilisateur (navigation, ouverture, sauvegarde et synchronisation également)
+          automatiquement lors de l'ouverture et de l'enregistrement). L'application ne télécharge pas les favicons, elle n'interroge pas
+          services de vérification de mot de passe compromis et n'effectue pas de vérifications automatiques
+          mise à jour. Le serveur choisi par l'utilisateur reçoit les données techniques de connexion
+          nécessaire (par exemple, adresse IP et informations d'authentification).
+        </li>
+<li>
+          <strong>Presse-papiers système (Clipboard) :</strong> la copie de mots de passe ou d'autres champs est
+          démarré manuellement par l'utilisateur. Sur Android, les données copiées sont marquées comme sensibles
+          (<code>EXTRA_IS_SENSITIVE</code>) et sur iOS limité à l'appareil local
+          (<code>localOnly</code>); le nettoyage automatique est ensuite programmé par le système
+          l'intervalle configuré par l'utilisateur et le verrouillage de la base de données. Tant que les données restent
+          dans le presse-papiers, d'autres applications ou le clavier système peuvent toujours y accéder en fonction du
+          règles du système d'exploitation.
+        </li>
+<li>
+          <strong>Export de pièces jointes et de copies :</strong> L'application ne crée pas de fichiers temporaires
+          déchiffré dans le cache pour ouvrir les pièces jointes avec des applications externes. Exporter une pièce jointe
+          ne se produit que lors d'une action explicite de l'utilisateur vers une destination choisie via le
+          système d'exploitation et produit une copie en texte brut de la base de données cryptée.
+        </li>
+<li>
+          <strong>Navigateur externe, fournisseur de fichiers et saisie automatique</strong> : lorsque l'utilisateur appuie dessus, l'application
+          peut ouvrir les URL des entrées, le dépôt GitHub et cela dans le navigateur externe
+          informations. Les fichiers sélectionnés peuvent provenir de fournisseurs de stockage choisis
+          par l'utilisateur. Remplissage automatique Android (<code>BIND_AUTOFILL_SERVICE</code>), si
+          activé par l'utilisateur dans les paramètres système, délivre les informations d'identification sélectionnées
+          à l'application ou au site destinataire via le système d'exploitation.
+        </li>
+</ul>
+<h2>4. Caméra, biométrie, écran et autres autorisations</h2>
+<ul>
+<li>
+          <code>CAMERA</code> : scan exclusivement local en mémoire des QR codes secrets
+          TOTP. Aucune photo ou enregistrement vidéo n’est enregistré ou envoyé en externe. Le micro
+          il n'est pas utilisé.
+        </li>
+<li>
+          <code>USE_BIOMETRIC</code> et authentification biométrique du système : utilisé uniquement pour
+          protégez la clé de déverrouillage localement via Android Keystore (ou iOS Trousseau). Je
+          Les données biométriques sont gérées par le système d'exploitation de l'appareil, elles ne quittent jamais
+          appareil et n’est pas collecté, reçu ou transmis par le développeur.
+        </li>
+<li>
+          <strong>Protection contre les captures d'écran et les aperçus</strong> : dans les versions standards
+          l'application applique le verrouillage du système (<code>FLAG_SECURE</code> sur Android et couverture du
+          écran sur iOS) pour empêcher les captures d'écran, les enregistrements et la prévisualisation du contenu dans le
+          sélecteur d'applications récentes.
+        </li>
+<li>
+          <code>HIDE_OVERLAY_WINDOWS</code> sur Android : protège les écrans des fenêtres
+          superposer (tapjacker) d’autres applications.
+        </li>
+<li>
+          <code>ACCESS_NETWORK_STATE</code> sur Android : vérifiez l'état de la connexion depuis
+          partie des composants du réseau.
+        </li>
+<li>
+          <code>POST_NOTIFICATIONS</code> sur Android : notification et actions de base de données ouverte locale
+          verrouillage rapide, sans aucun contenu des entrées.
+        </li>
+</ul>
+<h2>5. Stockage, suppression et support</h2>
+<p>
+        Les données des applications privées restent sur votre appareil jusqu'à ce qu'elles soient supprimées ou désinstallées.
+        Depuis les fonctions de l'application, vous pouvez désactiver le déverrouillage biométrique, supprimer les récents,
+        effacez l'historique des mots de passe copiés et videz le cache distant. Supprimer un
+        la base de données ordinaire récente ne supprime pas le fichier original ni les copies distantes ; le
+        La base de données de démonstration privée est supprimée lors de la suppression. La désinstallation supprime
+        Espace privé Android, mais pas de fichiers externes ni de copies sur des serveurs distants.
+      </p>
+<p>
+        Demandes envoyées par e-mail à <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>
+        ne sont conservées que pendant la durée nécessaire à la gestion et à la réponse à la demande, sauf
+        obligations légales ou demande d’annulation de l’intéressé. Rapports ouverts le
+        GitHub reste visible sur le référentiel public jusqu'à sa suppression conformément aux règles
+        de la plateforme.
+      </p>
+<h2>6. Mineur</h2>
+<p>
+        L'application n'est pas destinée aux enfants de moins de 14 ans (ou l'âge minimum requis par la loi).
+        applicable) et le développeur ne collecte pas sciemment de données personnelles auprès de mineurs.
+      </p>
+<h2>7. Propriétaire, base juridique, fournisseurs tiers et droits (RGPD)</h2>
+<p>
+        <strong>Titulaire des données :</strong> Alex Mollica — e-mail :
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> — référentiel :
+        <a href="https://github.com/Al3x1n0/KeePassMobile" target="_blank" rel="noopener noreferrer">https://github.com/Al3x1n0/KeePassMobile</a>.
+      </p>
+<p>
+        <strong>Base juridique et fournisseurs tiers :</strong> toutes les données envoyées
+        volontairement par l'utilisateur par e-mail ou les rapports sur GitHub sont traités uniquement
+        dans le but de fournir une assistance technique ou de répondre à des demandes en matière de confidentialité (art. 6, par. 1,
+        allumé. b et f du Règlement UE 2016/679). Les communications reposent sur
+        <strong>Google LLC (Gmail)</strong> et <strong>GitHub, Inc.</strong>, qui peuvent traiter
+        données également en dehors de l’Espace économique européen selon les informations respectives sur
+        confidentialité et garanties applicables. Les problèmes sur GitHub sont publics : ne saisissez pas de mots de passe,
+        bases de données, secrets TOTP ou données sensibles.
+      </p>
+<p>
+        <strong>Droits de l'intéressé :</strong> limités aux données envoyées via les canaux
+        support, vous pouvez exercer les droits prévus par les articles. 15 à 22 RGPD (accès,
+        rectification, annulation, limitation, opposition) en écrivant à
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>, ainsi que déposer une plainte
+        à l'autorité de contrôle compétente (en Italie, le Garant de la Protection des Données)
+        personnel).
+      </p>
+<h2>8. Mises à jour des informations</h2>
+<p>
+        Toute modification de ces informations sera publiée sur cette page et dans
+        référentiel public, mettant à jour la date de « Dernière mise à jour » dans l'en-tête.
+      </p>
+    </article>
+
+    <article data-lang="pl" lang="pl" dir="ltr">
+<p class="meta">
+        Ostatnia aktualizacja: 27 listopada 2026 · Właściciel i programista: <strong>Alex Mollica</strong>.
+      </p>
+<h2>1. Dane, lokalna architektura i zakres</h2>
+<p>
+        KeePassMobile to menedżer haseł typu open source działający w trybie offline dla baz danych KeePass
+        (<code>.kdbx</code>), obecnie dystrybuowany dla systemu Android. Nie wymaga konta w
+        deweloper. Deweloper nie zarządza serwerami centralnymi, nie otrzymuje baz danych ani danych
+        hasła i nie ma dostępu do ich zawartości. Aplikacja nie obejmuje telemetrii, analiz,
+        usługi reklamowe, śledzące lub zdalne zgłaszanie awarii i nie sprzedaje
+        dane osobowe.
+      </p>
+<p>
+        Bazy danych są przechowywane w postaci zaszyfrowanej na dysku; zawartość jest odszyfrowywana tylko w pamięci
+        podczas użytkowania. Pliki kluczy wybierane są przez użytkownika. Preferencje, odniesienia do plików
+        Najnowsze dane i odciski palców z zaufanych serwerów pozostają na urządzeniu. Jeśli jest włączona, pamięć podręczna
+        Zdalnie przechowuje zaszyfrowane kopie baz danych do użytku w trybie offline i oczekujących modyfikacji
+        synchronizacja.
+      </p>
+<p>
+        Poświadczenia WebDAV/SFTP są zapisywane w bezpiecznym magazynie systemu operacyjnego
+        (lokalny magazyn kluczy Androida/pęk kluczy iOS na urządzeniu) tylko wtedy, gdy użytkownik tak zdecyduje
+        pamiętaj o nich; w przeciwnym razie po prostu pozostają w sesji. Pochodny klucz do odblokowania
+        dane biometryczne są chronione przez bezpieczne archiwum systemu. Jeśli jest włączona, historia
+        Skopiowane hasła zachowują tylko do 15 identyfikatorów (UUID) wpisów w archiwum
+        lokalne bezpieczne hasła, nigdy w postaci zwykłego tekstu; identyfikatory te są rozkładane na wpisy
+        tylko wtedy, gdy baza danych jest odblokowana i można ją usunąć z aplikacji.
+      </p>
+<h2>2. Automatyczne kopie zapasowe systemu</h2>
+<p>
+        Na Androidzie automatyczne tworzenie kopii zapasowych w chmurze i automatyczne przesyłanie między urządzeniami
+        prywatnych danych aplikacji (preferencje, zaszyfrowana pamięć podręczna, najnowsze referencje i archiwum
+        bezpieczne) są jawnie wyłączone (<code>allowBackup="false"</code> i Rules
+        wykluczenie we wszystkich obszarach danych). Wszelkie kopie zewnętrzne, wyeksportowane pliki lub bazy danych na
+        Serwery zdalne pozostają pod wyłączną kontrolą użytkownika.
+      </p>
+<h2>3. Sieć, notatki i udostępnianie na żądanie</h2>
+<ul>
+<li>
+          <strong>Połączenia sieciowe (<code>INTERNET</code>):</strong> używane wyłącznie
+          do operacji na serwerach <strong>WebDAV (tylko HTTPS)</strong> i <strong>SFTP</strong>
+          skonfigurowane przez użytkownika (przeglądanie, otwieranie, zapisywanie i synchronizowanie).
+          automatycznie podczas otwierania i zapisywania). Aplikacja nie pobiera faviconów, nie wysyła zapytań
+          naruszył usługi weryfikacji haseł i nie przeprowadza automatycznych kontroli
+          aktualizacja. Wybrany przez użytkownika serwer otrzymuje dane techniczne połączenia
+          konieczne (np. adres IP i dane uwierzytelniające).
+        </li>
+<li>
+          <strong>Schowek systemowy (Schowek):</strong> kopiowanie haseł lub innych pól jest
+          uruchamiane ręcznie przez użytkownika. W systemie Android skopiowane dane są oznaczane jako poufne
+          (<code>EXTRA_IS_SENSITIVE</code>) i na iOS ograniczone do urządzenia lokalnego
+          (<code>localOnly</code>); Następnie system planuje automatyczne czyszczenie
+          interwał skonfigurowany przez użytkownika i blokada bazy danych. O ile dane pozostaną
+          w schowku, inne aplikacje lub klawiatura systemowa mogą nadal mieć do niego dostęp, zgodnie z
+          zasady systemu operacyjnego.
+        </li>
+<li>
+          <strong>Eksport załączników i kopii:</strong> aplikacja nie tworzy plików tymczasowych
+          odszyfrowane w pamięci podręcznej, aby otwierać załączniki w aplikacjach zewnętrznych. Eksportowanie załącznika
+          następuje wyłącznie po wyraźnym działaniu użytkownika w kierunku miejsca docelowego wybranego za pośrednictwem
+          systemu operacyjnego i tworzy kopię w postaci zwykłego tekstu z zaszyfrowanej bazy danych.
+        </li>
+<li>
+          <strong>Zewnętrzna przeglądarka, dostawca plików i automatyczne wypełnianie:</strong> po kliknięciu przez użytkownika aplikacja
+          może otworzyć adresy URL wpisów, repozytorium GitHub i to w zewnętrznej przeglądarce
+          informacje. Wybrane pliki mogą pochodzić od wybranych dostawców pamięci masowej
+          przez użytkownika. Automatyczne uzupełnianie Androida (<code>BIND_AUTOFILL_SERVICE</code>), jeśli
+          włączone przez użytkownika w ustawieniach systemu, dostarcza wybrane dane uwierzytelniające
+          do aplikacji lub witryny odbiorcy za pośrednictwem systemu operacyjnego.
+        </li>
+</ul>
+<h2>4. Aparat, dane biometryczne, ekran i inne uprawnienia</h2>
+<ul>
+<li>
+          <code>CAMERA</code>: wyłącznie lokalne skanowanie w pamięci kodów QR sekretów
+          TOTP. Żadne zdjęcia ani nagrania wideo nie są zapisywane ani wysyłane na zewnątrz. Mikrofon
+          nie jest używany.
+        </li>
+<li>
+          <code>USE_BIOMETRIC</code> i uwierzytelnianie biometryczne systemu: używane tylko do
+          chroń klucz odblokowujący lokalnie za pomocą magazynu kluczy Android (lub pęku kluczy iOS). ja
+          Dane biometryczne są zarządzane przez system operacyjny na urządzeniu i nigdy ich nie opuszczają
+          urządzeniu i nie są gromadzone, odbierane ani przesyłane przez programistę.
+        </li>
+<li>
+          <strong>Ochrona zrzutów ekranu i podglądu:</strong> w standardowych wersjach
+          aplikacja stosuje blokadę systemu (<code>FLAG_SECURE</code> na Androidzie i zasięg
+          ekranie w systemie iOS), aby zapobiec wykonywaniu zrzutów ekranu, nagrywaniu i przeglądaniu treści w formacie
+          selektor ostatnich aplikacji.
+        </li>
+<li>
+          <code>HIDE_OVERLAY_WINDOWS</code> na Androidzie: chroni ekrany przed oknami
+          nakładanie (tapjacking) innych aplikacji.
+        </li>
+<li>
+          <code>ACCESS_NETWORK_STATE</code> na Androidzie: sprawdź stan połączenia z
+          część elementów sieci.
+        </li>
+<li>
+          <code>POST_NOTIFICATIONS</code> na Androidzie: powiadomienia i działania dotyczące lokalnej otwartej bazy danych
+          szybka blokada, bez zawartości wpisów.
+        </li>
+</ul>
+<h2>5. Przechowywanie, usuwanie i wsparcie</h2>
+<p>
+        Dane aplikacji prywatnej pozostają na Twoim urządzeniu do czasu ich usunięcia lub odinstalowania.
+        W funkcjach aplikacji możesz wyłączyć odblokowywanie biometryczne, usunąć najnowsze,
+        wyczyść historię skopiowanych haseł i wyczyść zdalną pamięć podręczną. Usuń
+        zwykła baza danych z ostatnich nie usuwa oryginalnego pliku ani zdalnych kopii; the
+        zamiast tego prywatna baza danych demonstracyjnych jest usuwana po usunięciu. Odinstalowanie usuwa
+        Prywatna przestrzeń Androida, ale nie zewnętrzne pliki ani kopie na zdalnych serwerach.
+      </p>
+<p>
+        Żądania wysyłane e-mailem na adres <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>
+        przechowywane są wyłącznie przez czas niezbędny do załatwienia i ustosunkowania się do żądania, z zastrzeżeniem:
+        zobowiązania prawne lub żądanie anulowania umowy przez zainteresowaną stronę. Raporty są otwarte w dniu
+        GitHub pozostaje widoczny w publicznym repozytorium do czasu usunięcia go zgodnie z zasadami
+        platformy.
+      </p>
+<h2>6. Drobne</h2>
+<p>
+        Aplikacja nie jest przeznaczona dla dzieci poniżej 14 roku życia (lub minimalnego wieku wymaganego przez prawo).
+        dotyczy), a deweloper nie zbiera świadomie danych osobowych od osób nieletnich.
+      </p>
+<h2>7. Właściciel, podstawa prawna, dostawcy zewnętrzni i prawa (RODO)</h2>
+<p>
+        <strong>Administrator danych:</strong> Alex Mollica — e-mail:
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> — repozytorium:
+        <a href="https://github.com/Al3x1n0/KeePassMobile" target="_blank" rel="noopener noreferrer">https://github.com/Al3x1n0/KeePassMobile</a>.
+      </p>
+<p>
+        <strong>Podstawa prawna i dostawcy zewnętrzni:</strong> wszelkie przesłane dane
+        przetwarzane są wyłącznie dobrowolnie przez użytkownika za pośrednictwem poczty elektronicznej lub raportów w serwisie GitHub
+        w celu zapewnienia pomocy technicznej lub odpowiedzi na wnioski dotyczące prywatności (art. 6 ust. 1,
+        świeci. b i f Rozporządzenia UE 2016/679). Komunikacja polega na
+        <strong>Google LLC (Gmail)</strong> i <strong>GitHub, Inc.</strong>, które mogą przetwarzać
+        dane także poza Europejskim Obszarem Gospodarczym zgodnie z odpowiednią informacją nt
+        prywatności i obowiązujących gwarancji. Problemy na GitHubie są publiczne: nie wpisuj haseł,
+        bazy danych, tajemnice TOTP lub dane wrażliwe.
+      </p>
+<p>
+        <strong>Prawa zainteresowanego:</strong> ograniczone do danych przesyłanych kanałami
+        wsparcia, możesz skorzystać z praw przewidzianych w artykułach. 15–22 RODO (dostęp,
+        sprostowanie, anulowanie, ograniczenie, sprzeciw) pisząc na adres
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>, a także złożyć reklamację
+        właściwemu organowi nadzorczemu (we Włoszech – Gwarantowi Ochrony Danych
+        osobiste).
+      </p>
+<h2>8. Aktualizacje informacji</h2>
+<p>
+        Wszelkie zmiany tych informacji będą publikowane na tej stronie oraz w
+        repozytorium publiczne, aktualizując datę «Ostatnia aktualizacja» w nagłówku.
+      </p>
+    </article>
+
+    <article data-lang="pt" lang="pt" dir="ltr">
+<p class="meta">
+        Última atualização: 27 de novembro de 2026 · Proprietário e desenvolvedor: <strong>Alex Mollica</strong>.
+      </p>
+<h2>1. Dados, arquitetura local e escopo</h2>
+<p>
+        KeePassMobile é um gerenciador de senhas de código aberto e offline para bancos de dados KeePass
+        (<code>.kdbx</code>), atualmente distribuído para Android. Não requer uma conta em
+        o desenvolvedor. O desenvolvedor não gerencia servidores centrais, não recebe bancos de dados ou dados
+        senha e não tem acesso ao seu conteúdo. O aplicativo não inclui telemetria, análise,
+        serviços de publicidade, rastreamento ou relatórios remotos de falhas e não vende
+        dados pessoais.
+      </p>
+<p>
+        Os bancos de dados são armazenados criptografados em disco; o conteúdo é descriptografado apenas na memória
+        durante o uso. Os arquivos principais são selecionados pelo usuário. Preferências, referências de arquivo
+        As impressões digitais recentes e de servidores confiáveis permanecem no dispositivo. Se ativado, o cache
+        Remote mantém cópias criptografadas de bancos de dados para uso offline e modificações pendentes
+        sincronização.
+      </p>
+<p>
+        As credenciais WebDAV/SFTP são salvas no armazenamento seguro do sistema operacional
+        (Android Keystore/iOS Keychain local para o dispositivo) somente se o usuário optar por
+        lembre-se deles; caso contrário, eles simplesmente permanecerão em sessão. A chave derivada para desbloquear
+        a biometria é protegida pelo arquivo seguro do sistema. Se ativado, o histórico de
+        As senhas copiadas retêm apenas até 15 identificadores (UUIDs) de entradas no arquivo
+        senhas locais seguras, nunca em texto simples; esses identificadores são resolvidos nas entradas
+        somente quando o banco de dados estiver desbloqueado e puder ser excluído do aplicativo.
+      </p>
+<h2>2. Backups automáticos do sistema</h2>
+<p>
+        No Android, backup automático para a nuvem e transferência automática entre dispositivos
+        dos dados privados do aplicativo (preferências, cache criptografado, referências recentes e arquivo
+        safe) estão explicitamente desativados (<code>allowBackup="false"</code> e regras
+        exclusão em todas as áreas de dados). Quaisquer cópias externas, arquivos exportados ou bancos de dados em
+        Os servidores remotos permanecem sob controle exclusivo do usuário.
+      </p>
+<h2>3. Rede, notas e compartilhamento sob demanda</h2>
+<ul>
+<li>
+          <strong>Conexões de rede (<code>INTERNET</code>):</strong> usadas exclusivamente
+          para operações em servidores <strong>WebDAV (somente HTTPS)</strong> e <strong>SFTP</strong>
+          configurado pelo usuário (navegar, abrir, salvar e sincronizar também
+          automaticamente ao abrir e salvar). O aplicativo não baixa favicons, não consulta
+          serviços de verificação de senha comprometidos e não realiza verificações automáticas
+          atualizar. O servidor escolhido pelo usuário recebe os dados técnicos de conexão
+          necessário (por exemplo, endereço IP e credenciais de autenticação).
+        </li>
+<li>
+          <strong>Área de transferência do sistema (Área de transferência):</strong> copiar senhas ou outros campos é
+          iniciado manualmente pelo usuário. No Android, os dados copiados são marcados como confidenciais
+          (<code>EXTRA_IS_SENSITIVE</code>) e no iOS limitado ao dispositivo local
+          (<code>localOnly</code>); a limpeza automática é agendada pelo sistema posteriormente
+          o intervalo configurado pelo usuário e o bloqueio do banco de dados. Enquanto os dados permanecerem
+          na área de transferência, outros aplicativos ou o teclado do sistema ainda poderão acessá-lo de acordo com o
+          regras do sistema operacional.
+        </li>
+<li>
+          <strong>Exportação de anexos e cópias:</strong> O aplicativo não cria arquivos temporários
+          descriptografado no cache para abrir anexos com aplicativos externos. Exportando um anexo
+          ocorre apenas mediante ação explícita do usuário em direção a um destino escolhido através do
+          sistema operacional e produz uma cópia em texto simples do banco de dados criptografado.
+        </li>
+<li>
+          <strong>Navegador externo, provedor de arquivos e preenchimento automático:</strong> ao toque do usuário, o aplicativo
+          pode abrir as URLs das entradas, o repositório GitHub e isso no navegador externo
+          informação. Os arquivos selecionados podem vir de provedores de armazenamento escolhidos
+          pelo usuário. Preenchimento automático do Android (<code>BIND_AUTOFILL_SERVICE</code>), se
+          habilitado pelo usuário nas configurações do sistema, entrega as credenciais selecionadas
+          para o aplicativo ou site destinatário por meio do sistema operacional.
+        </li>
+</ul>
+<h2>4. Câmera, biometria, tela e outras permissões</h2>
+<ul>
+<li>
+          <code>CAMERA</code>: varredura exclusivamente local na memória dos códigos QR dos segredos
+          TOTP. Nenhuma foto ou gravação de vídeo é salva ou enviada externamente. O microfone
+          não é usado.
+        </li>
+<li>
+          <code>USE_BIOMETRIC</code> e autenticação biométrica do sistema: usado apenas para
+          proteja a chave de desbloqueio localmente via Android Keystore (ou iOS Keychain). eu
+          Os dados biométricos são gerenciados pelo sistema operacional do dispositivo e nunca saem do
+          dispositivo e não é coletado, recebido ou transmitido pelo desenvolvedor.
+        </li>
+<li>
+          <strong>Proteção de captura de tela e visualização:</strong> em versões de versão padrão
+          o aplicativo aplica bloqueio de sistema (<code>FLAG_SECURE</code> no Android e cobertura do
+          tela no iOS) para evitar capturas de tela, gravações e visualização de conteúdo no
+          seletor de aplicativos recentes.
+        </li>
+<li>
+          <code>HIDE_OVERLAY_WINDOWS</code> no Android: protege telas de janelas
+          sobrepondo (tapjacking) outros aplicativos.
+        </li>
+<li>
+          <code>ACCESS_NETWORK_STATE</code> no Android: verifique o status da conexão de
+          parte dos componentes da rede.
+        </li>
+<li>
+          <code>POST_NOTIFICATIONS</code> no Android: notificação e ações locais de banco de dados aberto
+          bloqueio rápido, sem qualquer conteúdo das entradas.
+        </li>
+</ul>
+<h2>5. Armazenamento, exclusão e suporte</h2>
+<p>
+        Os dados privados do aplicativo permanecem no seu dispositivo até serem removidos ou desinstalados.
+        Nas funções do aplicativo você pode desativar o desbloqueio biométrico, remover os recentes,
+        limpe o histórico de senhas copiadas e limpe o cache remoto. Remover um
+        banco de dados comum recente não exclui o arquivo original ou cópias remotas; o
+        o banco de dados de demonstração privado é excluído após a remoção. Desinstalar remove
+        Espaço privado do Android, mas não arquivos externos ou cópias em servidores remotos.
+      </p>
+<p>
+        Solicitações enviadas por e-mail para <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>
+        são mantidos apenas pelo tempo necessário para gerenciar e responder à solicitação, exceto
+        obrigações legais ou pedido de cancelamento do interessado. Relatórios abertos em
+        O GitHub permanece visível no repositório público até ser removido de acordo com as regras
+        da plataforma.
+      </p>
+<h2>6. Menor</h2>
+<p>
+        O aplicativo não é destinado a menores de 14 anos (ou à idade mínima exigida por lei)
+        aplicável) e o desenvolvedor não coleta intencionalmente dados pessoais de menores.
+      </p>
+<h2>7. Proprietário, base jurídica, fornecedores terceiros e direitos (GDPR)</h2>
+<p>
+        <strong>Controlador de dados:</strong> Alex Mollica — e-mail:
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> — repositório:
+        <a href="https://github.com/Al3x1n0/KeePassMobile" target="_blank" rel="noopener noreferrer">https://github.com/Al3x1n0/KeePassMobile</a>.
+      </p>
+<p>
+        <strong>Base jurídica e fornecedores terceirizados:</strong> quaisquer dados enviados
+        voluntariamente pelo usuário via e-mail ou relatórios no GitHub são processados apenas
+        finalidade de prestar assistência técnica ou responder a solicitações de privacidade (art. 6º, § 1º,
+        aceso. b e f do Regulamento UE 2016/679). As comunicações dependem
+        <strong>Google LLC (Gmail)</strong> e <strong>GitHub, Inc.</strong>, que podem processar
+        dados também fora do Espaço Económico Europeu de acordo com a respectiva informação sobre
+        privacidade e garantias aplicáveis. Os problemas no GitHub são públicos: não insira senhas,
+        bancos de dados, segredos TOTP ou dados confidenciais.
+      </p>
+<p>
+        <strong>Direitos do interessado:</strong> limitados aos dados enviados via canais
+        suporte, você pode exercer os direitos previstos nos artigos. 15–22 do RGPD (acesso,
+        retificação, cancelamento, limitação, oposição) por escrito para
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>, bem como apresentar uma reclamação
+        à autoridade supervisora competente (na Itália, o Garantidor de Proteção de Dados
+        pessoal).
+      </p>
+<h2>8. Atualizações de informações</h2>
+<p>
+        Quaisquer alterações a esta informação serão publicadas nesta página e em
+        repositório público, atualizando a data «Última atualização» no cabeçalho.
+      </p>
+    </article>
+
+    <article data-lang="tr" lang="tr" dir="ltr">
+<p class="meta">
+        Son güncelleme: 27 Kasım 2026 · Sahip ve geliştirici: <strong>Alex Mollica</strong>.
+      </p>
+<h2>1. Veriler, yerel mimari ve kapsam</h2>
+<p>
+        KeePassMobile, KeePass veritabanları için öncelikle çevrimdışı, açık kaynaklı bir şifre yöneticisidir
+        (<code>.kdbx</code>), şu anda Android için dağıtılmaktadır. Şu adreste bir hesap gerektirmez:
+        geliştirici. Geliştirici merkezi sunucuları yönetmez, veritabanlarını veya verileri almaz
+        şifre ve içeriklerine erişime sahip değil. Uygulama telemetri, analitik içermez,
+        reklam, izleme veya uzaktan kilitlenme raporlama hizmetleri sunar ve satmaz
+        kişisel veriler.
+      </p>
+<p>
+        Veritabanları diskte şifrelenmiş olarak saklanır; içeriğin şifresi yalnızca bellekte çözülür
+        kullanım sırasında. Anahtar dosyalar kullanıcı tarafından seçilir. Tercihler, dosya referansları
+        En son kullanılanlar ve güvenilir sunuculardan gelen parmak izleri cihazda kalır. Etkinleştirilirse, önbellek
+        Remote, çevrimdışı kullanım ve bekleyen değişiklikler için veritabanlarının şifrelenmiş kopyalarını tutar
+        senkronizasyon.
+      </p>
+<p>
+        WebDAV/SFTP kimlik bilgileri işletim sisteminin güvenli deposuna kaydedilir
+        (Cihazda yerel Android Anahtar Deposu / iOS Anahtar Zinciri) yalnızca kullanıcı bunu seçerse
+        onları hatırla; aksi takdirde sadece oturumda kalırlar. Kilit açma için türetilmiş anahtar
+        biyometrik sistemin güvenli arşivi tarafından korunmaktadır. Etkinleştirilirse geçmişi
+        Kopyalanan şifreler arşivdeki girişlerin yalnızca 15'e kadar tanımlayıcısını (UUID) tutar
+        yerel güvenli, hiçbir zaman düz metin olmayan şifreler; bu tanımlayıcılar girişlere çözümlenir
+        yalnızca veritabanının kilidi açıldığında ve uygulamadan silinebildiğinde.
+      </p>
+<h2>2. Otomatik sistem yedeklemeleri</h2>
+<p>
+        Android'de buluta otomatik yedekleme ve cihazlar arasında otomatik aktarım
+        uygulamanın özel verilerinin (tercihler, şifrelenmiş önbellek, son referanslar ve arşiv)
+        güvenli) açıkça devre dışı bırakılır (<code>allowBackup="false"</code> ve kurallar
+        tüm veri alanlarının hariç tutulması). Herhangi bir harici kopya, dışa aktarılan dosya veya veri tabanı
+        Uzak sunucular kullanıcının özel kontrolü altında kalır.
+      </p>
+<h2>3. Ağ, notlar ve isteğe bağlı paylaşım</h2>
+<ul>
+<li>
+          <strong>Ağ bağlantıları (<code>INTERNET</code>):</strong> özel olarak kullanılır
+          <strong>WebDAV (yalnızca HTTPS)</strong> ve <strong>SFTP</strong> sunucularındaki işlemler için
+          kullanıcı tarafından yapılandırılır (tarama, açma, kaydetme ve senkronizasyon da vardır)
+          açarken ve kaydederken otomatik olarak). Uygulama favicons indirmiyor, sorgulama yapmıyor
+          güvenliği ihlal edilmiş şifre doğrulama hizmetleri ve otomatik kontroller gerçekleştirmiyor
+          güncelleme. Kullanıcı tarafından seçilen sunucu teknik bağlantı verilerini alır
+          gerekli (örn. IP adresi ve kimlik doğrulama bilgileri).
+        </li>
+<li>
+          <strong>Sistem panosu (Pano):</strong> şifreleri veya diğer alanları kopyalamak
+          kullanıcı tarafından manuel olarak başlatıldı. Android'de kopyalanan veriler hassas olarak işaretlenir
+          (<code>EXTRA_IS_SENSITIVE</code>) ve iOS'ta yerel cihazla sınırlıdır
+          (<code>localOnly</code>); otomatik temizleme daha sonra sistem tarafından programlanır
+          kullanıcı tarafından yapılandırılan aralık ve veritabanı kilidi. Veriler kaldığı sürece
+          panoda, diğer uygulamalar veya sistem klavyesi buna göre yine de erişebilir.
+          işletim sistemi kuralları.
+        </li>
+<li>
+          <strong>Eklerin ve kopyaların dışa aktarımı:</strong> Uygulama geçici dosyalar oluşturmaz
+          ekleri harici uygulamalarla açmak için önbellekte şifresi çözüldü. Bir eki dışa aktarma
+          yalnızca kullanıcı tarafından seçilen bir hedefe doğru açık bir eylemde bulunulduğunda gerçekleşir
+          işletim sistemi ve şifrelenmiş veritabanından düz metin bir kopya üretir.
+        </li>
+<li>
+          <strong>Harici tarayıcı, dosya sağlayıcı ve Otomatik Doldurma:</strong> kullanıcı dokunduğunda uygulama
+          girişlerin URL'lerini, GitHub deposunu ve bunu harici tarayıcıda açabilir
+          bilgi. Seçilen dosyalar seçilen depolama sağlayıcılarından gelebilir
+          kullanıcı tarafından. Android otomatik doldurma (<code>BIND_AUTOFILL_SERVICE</code>), eğer
+          kullanıcı tarafından sistem ayarlarında etkinleştirilir, seçilen kimlik bilgilerini iletir
+          işletim sistemi aracılığıyla alıcı uygulamasına veya sitesine.
+        </li>
+</ul>
+<h2>4. Kamera, biyometri, ekran ve diğer izinler</h2>
+<ul>
+<li>
+          <code>CAMERA</code>: sırların QR kodlarının anısına özel olarak yerel tarama
+          TOTP. Hiçbir fotoğraf veya video kaydı kaydedilmez veya harici olarak gönderilmez. Mikrofon
+          kullanılmaz.
+        </li>
+<li>
+          <code>USE_BIOMETRIC</code> ve sistem biyometrik kimlik doğrulaması: yalnızca şunun için kullanılır:
+          kilit açma anahtarını Android Anahtar Deposu (veya iOS Anahtar Zinciri) aracılığıyla yerel olarak koruyun. ben
+          Biyometrik veriler cihazdaki işletim sistemi tarafından yönetilir, hiçbir zaman cihazdan ayrılmaz.
+          cihaz tarafından toplanmaz, alınmaz veya iletilmez.
+        </li>
+<li>
+          <strong>Ekran görüntüsü ve önizleme koruması:</strong> standart sürüm sürümlerinde
+          uygulama sistem kilidi uygular (Android'de <code>FLAG_SECURE</code> ve kapsama alanı)
+          iOS'ta ekran) ekran görüntülerini, kayıtları ve içeriğin önizlemesini önlemek için
+          son uygulamalar seçici.
+        </li>
+<li>
+          Android'de <code>HIDE_OVERLAY_WINDOWS</code>: ekranları pencerelerden korur
+          diğer uygulamaların üzerine bindirme (dokunma).
+        </li>
+<li>
+          Android'de <code>ACCESS_NETWORK_STATE</code>: Bağlantı durumunu şuradan kontrol edin:
+          ağ bileşenlerinin bir parçasıdır.
+        </li>
+<li>
+          Android'de <code>POST_NOTIFICATIONS</code>: Yerel açık veritabanı bildirimi ve eylemleri
+          girişlerin içeriği olmadan hızlı kilitleme.
+        </li>
+</ul>
+<h2>5. Depolama, silme ve destek</h2>
+<p>
+        Özel uygulama verileri, kaldırılana veya kaldırılana kadar cihazınızda kalır.
+        Uygulama işlevlerinden biyometrik kilit açmayı devre dışı bırakabilir, son kullanılanları kaldırabilir,
+        kopyalanan şifrelerin geçmişini temizleyin ve uzak önbelleği temizleyin. Bir'i kaldır
+        en son sıradan veritabanı orijinal dosyayı veya uzak kopyaları silmez; the
+        özel demo veritabanı bunun yerine kaldırıldıktan sonra silinir. Kaldırma işlemi şunları kaldırır
+        Android özel alanı, ancak harici dosyalar veya uzak sunuculardaki kopyalar değil.
+      </p>
+<p>
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> adresine e-posta yoluyla gönderilen istekler
+        hariç olmak üzere, yalnızca talebi yönetmek ve yanıtlamak için gerekli olan süre boyunca tutulur.
+        İlgili tarafın yasal yükümlülükleri veya iptal talebi. Raporlar şu tarihte açılıyor:
+        GitHub, kurallara göre kaldırılana kadar genel depoda görünür durumda kalır
+        platformun.
+      </p>
+<h2>6. Küçük</h2>
+<p>
+        Uygulama, 14 yaşın (veya yasaların gerektirdiği minimum yaş sınırının) altındaki çocuklara yönelik değildir
+        uygulanabilir) ve geliştirici, reşit olmayan kişilerden bilerek kişisel veri toplamaz.
+      </p>
+<h2>7. Sahip, yasal dayanak, üçüncü taraf tedarikçiler ve haklar (GDPR)</h2>
+<p>
+        <strong>Veri denetleyicisi:</strong> Alex Mollica — e-posta:
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> — depo:
+        <a href="https://github.com/Al3x1n0/KeePassMobile" target="_blank" rel="noopener noreferrer">https://github.com/Al3x1n0/KeePassMobile</a>.
+      </p>
+<p>
+        <strong>Yasal dayanak ve üçüncü taraf tedarikçiler:</strong> gönderilen tüm veriler
+        Kullanıcının e-posta yoluyla gönüllü olarak veya GitHub'daki raporlar yalnızca işlenir
+        teknik yardım sağlamak veya gizlilikle ilgili taleplere yanıt vermek amacıyla (mad. 6, par. 1,
+        yaktı. AB Düzenlemesi 2016/679'un b ve f'si). İletişim dayanır
+        <strong>Google LLC (Gmail)</strong> ve <strong>GitHub, Inc.</strong>, işleyebilir
+        ilgili bilgilere göre Avrupa Ekonomik Alanı dışındaki veriler de
+        gizlilik ve geçerli garantiler. GitHub'daki sorunlar herkese açıktır: şifre girmeyin,
+        veritabanları, TOTP sırları veya hassas veriler.
+      </p>
+<p>
+        <strong>İlgili tarafın hakları:</strong> kanallar aracılığıyla gönderilen verilerle sınırlıdır
+        Destek, makalelerin sağladığı hakları kullanabilirsiniz. 15–22 GDPR (erişim,
+        düzeltme, iptal, sınırlama, itiraz) yazılı olarak
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> ve şikayette bulunun
+        yetkili denetim makamına (İtalya'da Veri Koruma Garantörü)
+        kişisel).
+      </p>
+<h2>8. Bilgi güncellemeleri</h2>
+<p>
+        Bu bilgilerde yapılacak herhangi bir değişiklik bu sayfada ve
+        başlıktaki "Son güncelleme" tarihini güncelleyen genel depo.
+      </p>
+    </article>
+
+    <article data-lang="vi" lang="vi" dir="ltr">
+<p class="meta">
+        Cập nhật lần cuối: ngày 27 tháng 11 năm 2026 · Chủ sở hữu và nhà phát triển: <strong>Alex Mollica</strong>.
+      </p>
+<h2>1. Dữ liệu, kiến trúc cục bộ và phạm vi</h2>
+<p>
+        KeePassMobile là trình quản lý mật khẩu nguồn mở, ngoại tuyến đầu tiên dành cho cơ sở dữ liệu KeePass
+        (<code>.kdbx</code>), hiện được phân phối cho Android. Không yêu cầu tài khoản tại
+        nhà phát triển. Nhà phát triển không quản lý máy chủ trung tâm, không nhận cơ sở dữ liệu, dữ liệu
+        mật khẩu và không có quyền truy cập vào nội dung của họ. Ứng dụng này không bao gồm đo từ xa, phân tích,
+        dịch vụ quảng cáo, theo dõi hoặc báo cáo sự cố từ xa và không bán
+        dữ liệu cá nhân.
+      </p>
+<p>
+        Cơ sở dữ liệu được lưu trữ mã hóa trên đĩa; nội dung chỉ được giải mã trong bộ nhớ
+        trong quá trình sử dụng. Các tập tin chính được người dùng lựa chọn. Tùy chọn, tài liệu tham khảo tập tin
+        Dấu vân tay và dấu vân tay gần đây từ các máy chủ đáng tin cậy vẫn còn trên thiết bị. Nếu được bật, bộ đệm
+        Remote duy trì các bản sao cơ sở dữ liệu được mã hóa để sử dụng ngoại tuyến và chờ sửa đổi
+        đồng bộ hóa.
+      </p>
+<p>
+        Thông tin xác thực WebDAV/SFTP được lưu trong bộ lưu trữ an toàn của hệ điều hành
+        (Kho khóa Android / Chuỗi khóa iOS cục bộ trên thiết bị) chỉ khi người dùng chọn
+        nhớ họ; nếu không thì họ chỉ ở lại trong phiên. Khóa dẫn xuất để mở khóa
+        sinh trắc học được bảo vệ bởi kho lưu trữ an toàn của hệ thống. Nếu được bật, lịch sử của
+        Mật khẩu được sao chép chỉ giữ lại tối đa 15 mã định danh (UUID) của các mục trong kho lưu trữ
+        mật khẩu an toàn cục bộ, không bao giờ ở dạng văn bản gốc; những mã định danh này được phân giải thành các mục
+        chỉ khi cơ sở dữ liệu được mở khóa và có thể xóa khỏi ứng dụng.
+      </p>
+<h2>2. Sao lưu hệ thống tự động</h2>
+<p>
+        Trên Android, tự động sao lưu lên đám mây và tự động chuyển giữa các thiết bị
+        dữ liệu riêng tư của ứng dụng (tùy chọn, bộ đệm được mã hóa, tài liệu tham khảo gần đây và kho lưu trữ
+        safe) bị vô hiệu hóa rõ ràng (<code>allowBackup="false"</code> và các quy tắc
+        loại trừ trên tất cả các vùng dữ liệu). Mọi bản sao bên ngoài, tệp được xuất hoặc cơ sở dữ liệu trên
+        Các máy chủ từ xa vẫn nằm dưới sự kiểm soát độc quyền của người dùng.
+      </p>
+<h2>3. Mạng, ghi chú và chia sẻ theo yêu cầu</h2>
+<ul>
+<li>
+          <strong>Kết nối mạng (<code>INTERNET</code>):</strong> được sử dụng riêng
+          dành cho các hoạt động trên máy chủ <strong>WebDAV (chỉ HTTPS)</strong> và <strong>SFTP</strong>
+          do người dùng định cấu hình (duyệt, mở, lưu và đồng bộ hóa
+          tự động khi mở và lưu). Ứng dụng không tải favicon, không truy vấn
+          dịch vụ xác minh mật khẩu bị xâm phạm và không thực hiện kiểm tra tự động
+          cập nhật. Máy chủ do người dùng chọn sẽ nhận dữ liệu kết nối kỹ thuật
+          cần thiết (ví dụ: địa chỉ IP và thông tin xác thực).
+        </li>
+<li>
+          <strong>Bảng tạm hệ thống (Clipboard):</strong> việc sao chép mật khẩu hoặc các trường khác là
+          người dùng bắt đầu theo cách thủ công. Trên Android, dữ liệu sao chép được đánh dấu là nhạy cảm
+          (<code>EXTRA_IS_SENSITIVE</code>) và trên iOS giới hạn ở thiết bị cục bộ
+          (<code>localOnly</code>); Hệ thống sẽ tự động lên lịch dọn dẹp sau đó
+          khoảng thời gian do người dùng định cấu hình và khóa cơ sở dữ liệu. Miễn là dữ liệu vẫn còn
+          trong bảng nhớ tạm, các ứng dụng khác hoặc bàn phím hệ thống vẫn có thể truy cập vào bảng nhớ đó theo
+          quy định của hệ điều hành.
+        </li>
+<li>
+          <strong>Xuất tệp đính kèm và bản sao:</strong> Ứng dụng không tạo tệp tạm thời
+          được giải mã trong bộ đệm để mở tệp đính kèm bằng ứng dụng bên ngoài. Xuất tệp đính kèm
+          chỉ xảy ra khi người dùng có hành động rõ ràng hướng tới đích được chọn thông qua
+          hệ điều hành và tạo ra một bản rõ từ cơ sở dữ liệu được mã hóa.
+        </li>
+<li>
+          <strong>Trình duyệt bên ngoài, nhà cung cấp tệp và Tự động điền:</strong> khi người dùng nhấn, ứng dụng
+          có thể mở URL của các mục, kho lưu trữ GitHub và URL này trong trình duyệt bên ngoài
+          thông tin. Các tệp đã chọn có thể đến từ các nhà cung cấp lưu trữ đã chọn
+          bởi người dùng. Tính năng tự động điền của Android (<code>BIND_AUTOFILL_SERVICE</code>), nếu
+          được người dùng kích hoạt trong cài đặt hệ thống, cung cấp thông tin xác thực đã chọn
+          đến ứng dụng hoặc trang web của người nhận thông qua hệ điều hành.
+        </li>
+</ul>
+<h2>4. Máy ảnh, sinh trắc học, màn hình và các quyền khác</h2>
+<ul>
+<li>
+          <code>CAMERA</code>: quét cục bộ độc quyền để ghi nhớ mã QR của bí mật
+          TOTP. Không có ảnh hoặc bản ghi video nào được lưu hoặc gửi ra bên ngoài. Micrô
+          nó không được sử dụng.
+        </li>
+<li>
+          <code>USE_BIOMETRIC</code> và xác thực sinh trắc học hệ thống: chỉ được sử dụng cho
+          bảo vệ khóa mở khóa cục bộ thông qua Kho khóa Android (hoặc Chuỗi khóa iOS). tôi
+          Dữ liệu sinh trắc học được quản lý bởi hệ điều hành trên thiết bị, nó không bao giờ rời khỏi
+          thiết bị và không được nhà phát triển thu thập, nhận hoặc truyền.
+        </li>
+<li>
+          <strong>Bảo vệ ảnh chụp màn hình và xem trước:</strong> trong bản phát hành tiêu chuẩn
+          ứng dụng áp dụng khóa hệ thống (<code>FLAG_SECURE</code> trên Android và phạm vi phủ sóng của
+          màn hình trên iOS) để ngăn ảnh chụp màn hình, bản ghi và xem trước nội dung trong
+          bộ chọn ứng dụng gần đây.
+        </li>
+<li>
+          <code>HIDE_OVERLAY_WINDOWS</code> trên Android: bảo vệ màn hình khỏi windows
+          chồng lấp (tapjacking) các ứng dụng khác.
+        </li>
+<li>
+          <code>ACCESS_NETWORK_STATE</code> trên Android: Kiểm tra trạng thái kết nối từ
+          một phần của các thành phần mạng.
+        </li>
+<li>
+          <code>POST_NOTIFICATIONS</code> trên Android: Thông báo và hành động cơ sở dữ liệu mở cục bộ
+          khóa nhanh, không có bất kỳ nội dung nào của các mục.
+        </li>
+</ul>
+<h2>5. Lưu trữ, xóa và hỗ trợ</h2>
+<p>
+        Dữ liệu ứng dụng riêng tư vẫn còn trên thiết bị của bạn cho đến khi bị xóa hoặc gỡ cài đặt.
+        Từ các chức năng của ứng dụng, bạn có thể tắt mở khóa sinh trắc học, xóa những cái gần đây,
+        xóa lịch sử mật khẩu đã sao chép và xóa bộ nhớ đệm từ xa. Xóa một
+        cơ sở dữ liệu thông thường từ gần đây không xóa tệp gốc hoặc bản sao từ xa; cái
+        thay vào đó, cơ sở dữ liệu demo riêng tư sẽ bị xóa khi xóa. Gỡ cài đặt sẽ xóa
+        Không gian riêng tư của Android, nhưng không phải các tệp hoặc bản sao bên ngoài trên máy chủ từ xa.
+      </p>
+<p>
+        Yêu cầu được gửi qua email tới <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>
+        chỉ được lưu giữ trong thời gian cần thiết để quản lý và đáp ứng yêu cầu, ngoại trừ
+        nghĩa vụ pháp lý hoặc yêu cầu hủy bỏ của bên liên quan. Báo cáo mở vào
+        GitHub vẫn hiển thị trên kho lưu trữ công khai cho đến khi bị xóa theo quy định
+        của nền tảng.
+      </p>
+<h2>6. Trẻ vị thành niên</h2>
+<p>
+        Ứng dụng này không nhằm vào trẻ em dưới 14 tuổi (hoặc độ tuổi tối thiểu theo yêu cầu của pháp luật
+        áp dụng) và nhà phát triển không cố ý thu thập dữ liệu cá nhân từ trẻ vị thành niên.
+      </p>
+<h2>7. Chủ sở hữu, cơ sở pháp lý, nhà cung cấp bên thứ ba và các quyền (GDPR)</h2>
+<p>
+        <strong>Người kiểm soát dữ liệu:</strong> Alex Mollica — email:
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> — kho lưu trữ:
+        <a href="https://github.com/Al3x1n0/KeePassMobile" target="_blank" rel="noopener noreferrer">https://github.com/Al3x1n0/KeePassMobile</a>.
+      </p>
+<p>
+        <strong>Cơ sở pháp lý và nhà cung cấp bên thứ ba:</strong> mọi dữ liệu được gửi
+        do người dùng tự nguyện qua email hoặc báo cáo trên GitHub chỉ được xử lý
+        mục đích cung cấp hỗ trợ kỹ thuật hoặc đáp ứng các yêu cầu về quyền riêng tư (điều 6, khoản 1,
+        thắp sáng. b và f của Quy định EU 2016/679). Truyền thông dựa vào
+        <strong>Google LLC (Gmail)</strong> và <strong>GitHub, Inc.</strong>, có thể xử lý
+        dữ liệu ngoài Khu vực Kinh tế Châu Âu theo thông tin tương ứng trên
+        quyền riêng tư và các đảm bảo hiện hành. Các vấn đề trên GitHub được công khai: không nhập mật khẩu,
+        cơ sở dữ liệu, bí mật TOTP hoặc dữ liệu nhạy cảm.
+      </p>
+<p>
+        <strong>Quyền của bên quan tâm:</strong> giới hạn ở dữ liệu được gửi qua các kênh
+        hỗ trợ, bạn có thể thực hiện các quyền được cung cấp bởi các bài viết. 15–22 GDPR (quyền truy cập,
+        đính chính, hủy bỏ, hạn chế, phản đối) bằng cách viết thư cho
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>, cũng như gửi khiếu nại
+        cho cơ quan giám sát có thẩm quyền (ở Ý, Người bảo đảm bảo vệ dữ liệu
+        cá nhân).
+      </p>
+<h2>8. Cập nhật thông tin</h2>
+<p>
+        Mọi thay đổi đối với thông tin này sẽ được công bố trên trang này và trong
+        kho lưu trữ công cộng, cập nhật ngày "Cập nhật lần cuối" trong tiêu đề.
+      </p>
+    </article>
+
+    <article data-lang="ru" lang="ru" dir="ltr">
+<p class="meta">
+        Последнее обновление: 27 ноября 2026 г. · Владелец и разработчик: <strong>Алекс Моллика</strong>.
+      </p>
+<h2>1. Данные, локальная архитектура и масштаб</h2>
+<p>
+        KeePassMobile — это офлайн-менеджер паролей с открытым исходным кодом для баз данных KeePass.
+        (<code>.kdbx</code>), в настоящее время распространяется для Android. Не требует учетной записи на
+        разработчик. Разработчик не управляет центральными серверами, не получает базы данных и данные.
+        паролем и не имеет доступа к их содержимому. Приложение не включает в себя телеметрию, аналитику,
+        услуги по рекламе, отслеживанию или удаленному сообщению о сбоях и не продает
+        персональные данные.
+      </p>
+<p>
+        Базы данных хранятся на диске в зашифрованном виде; содержимое расшифровывается только в памяти
+        во время использования. Ключевые файлы выбираются пользователем. Настройки, ссылки на файлы
+        Недавние и отпечатки пальцев с доверенных серверов остаются на устройстве. Если включено, кэш
+        Удаленное хранение зашифрованных копий баз данных для автономного использования и ожидающих изменений.
+        синхронизация.
+      </p>
+<p>
+        Учетные данные WebDAV/SFTP сохраняются в безопасном хранилище операционной системы.
+        (Хранилище ключей Android/Связка ключей iOS, локальная для устройства), только если пользователь решит
+        помните их; в противном случае они просто остаются в сессии. Производный ключ для разблокировки
+        биометрические данные защищены защищенным архивом системы. Если включено, история
+        Скопированные пароли сохраняют только до 15 идентификаторов (UUID) записей в архиве.
+        локальные безопасные пароли, никогда не использующие открытый текст; эти идентификаторы преобразуются в записи
+        только тогда, когда база данных разблокирована и ее можно удалить из приложения.
+      </p>
+<h2>2. Автоматическое резервное копирование системы</h2>
+<p>
+        На Android автоматическое резервное копирование в облако и автоматическая передача между устройствами.
+        личных данных приложения (предпочтения, зашифрованный кеш, недавние ссылки и архив
+        Safe) явно отключены (<code>allowBackup="false"</code> и правила
+        исключение для всех областей данных). Любые внешние копии, экспортированные файлы или базы данных на
+        Удаленные серверы остаются под исключительным контролем пользователя.
+      </p>
+<h2>3. Сеть, заметки и обмен информацией по требованию</h2>
+<ul>
+<li>
+          <strong>Сетевые подключения (<code>INTERNET</code>):</strong> используются исключительно
+          для операций на серверах <strong>WebDAV (только HTTPS)</strong> и <strong>SFTP</strong>
+          настраивается пользователем (просмотр, открытие, сохранение и синхронизация тоже)
+          автоматически при открытии и сохранении). Приложение не загружает значки, не запрашивает
+          скомпрометировали службы проверки паролей и не проводят автоматические проверки
+          обновление. Выбранный пользователем сервер получает данные о техническом подключении.
+          необходимо (например, IP-адрес и учетные данные аутентификации).
+        </li>
+<li>
+          <strong>Системный буфер обмена (Буфер обмена):</strong> копирование паролей или других полей
+          запускается вручную пользователем. На Android скопированные данные помечаются как конфиденциальные.
+          (<code>EXTRA_IS_SENSITIVE</code>), а на iOS ограничено локальным устройством.
+          (<code>localOnly</code>); автоматическая очистка запланирована системой позже
+          настроенный пользователем интервал и блокировка базы данных. Пока данные остаются
+          в буфере обмена, другие приложения или системная клавиатура по-прежнему могут получить к нему доступ в соответствии с
+          правила операционной системы.
+        </li>
+<li>
+          <strong>Экспорт вложений и копий:</strong> приложение не создает временные файлы.
+          расшифровывается в кеше, чтобы открывать вложения с внешними приложениями. Экспорт вложения
+          происходит только после явного действия пользователя в направлении пункта назначения, выбранного через
+          операционной системы и создает копию открытого текста из зашифрованной базы данных.
+        </li>
+<li>
+          <strong>Внешний браузер, поставщик файлов и автозаполнение:</strong> при нажатии пользователем приложение
+          может открыть URL-адреса записей, репозиторий GitHub и все это во внешнем браузере
+          информация. Выбранные файлы могут поступать от выбранных поставщиков хранилища.
+          пользователем. Автозаполнение Android (<code>BIND_AUTOFILL_SERVICE</code>), если
+          включен пользователем в настройках системы, доставляет выбранные учетные данные
+          в приложение или сайт получателя через операционную систему.
+        </li>
+</ul>
+<h2>4. Разрешения для камеры, биометрии, экрана и другие</h2>
+<ul>
+<li>
+          <code>CAMERA</code>: исключительно локальное сканирование в память секретных QR-кодов
+          ТОТП. Никакие фотографии или видеозаписи не сохраняются и не отправляются наружу. Микрофон
+          он не используется.
+        </li>
+<li>
+          <code>USE_BIOMETRIC</code> и системная биометрическая аутентификация: используется только для
+          защитите ключ разблокировки локально через хранилище ключей Android (или связку ключей iOS). я
+          Биометрические данные управляются операционной системой устройства и никогда не покидают пределы
+          устройстве и не собираются, не принимаются и не передаются разработчиком.
+        </li>
+<li>
+          <strong>Защита снимков экрана и предварительного просмотра:</strong> в стандартных сборках выпуска
+          приложение применяет системную блокировку (<code>FLAG_SECURE</code> на Android и покрытие
+          экране на iOS), чтобы предотвратить создание снимков экрана, запись и предварительный просмотр контента в
+          выбор последних приложений.
+        </li>
+<li>
+          <code>HIDE_OVERLAY_WINDOWS</code> на Android: защищает экраны от окон.
+          наложение (перехват) других приложений.
+        </li>
+<li>
+          <code>ACCESS_NETWORK_STATE</code> на Android: проверьте состояние подключения с помощью
+          часть сетевых компонентов.
+        </li>
+<li>
+          <code>POST_NOTIFICATIONS</code> на Android: уведомление и действия по открытию локальной базы данных
+          быстрая блокировка, без какого-либо содержания записей.
+        </li>
+</ul>
+<h2>5. Хранение, удаление и поддержка</h2>
+<p>
+        Данные частного приложения остаются на вашем устройстве до тех пор, пока не будут удалены или удалены.
+        Из функций приложения вы можете деактивировать биометрическую разблокировку, удалить недавние,
+        очистить историю скопированных паролей и очистить удаленный кеш. Удалить
+        обычная база данных из недавних не удаляет исходный файл или удаленные копии; тот
+        вместо этого частная демонстрационная база данных удаляется при удалении. Удаление удаляет
+        Личное пространство Android, но не внешние файлы или копии на удаленных серверах.
+      </p>
+<p>
+        Запросы отправляются по электронной почте на адрес <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>
+        хранятся только в течение времени, необходимого для управления запросом и ответа на него, за исключением
+        юридические обязательства или запрос на аннулирование заинтересованной стороны. Отчеты открываются
+        GitHub остается видимым в общедоступном репозитории до тех пор, пока не будет удален в соответствии с правилами.
+        платформы.
+      </p>
+<h2>6. Незначительное</h2>
+<p>
+        Приложение не предназначено для детей младше 14 лет (или минимального возраста, установленного законом).
+        применимо) и разработчик сознательно не собирает персональные данные от несовершеннолетних.
+      </p>
+<h2>7. Владелец, правовая основа, сторонние поставщики и права (GDPR)</h2>
+<p>
+        <strong>Контроллер данных:</strong> Алекс Моллика — адрес электронной почты:
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> — репозиторий:
+        <a href="https://github.com/Al3x1n0/KeePassMobile" target="_blank" rel="noopener noreferrer">https://github.com/Al3x1n0/KeePassMobile</a>.
+      </p>
+<p>
+        <strong>Правовое основание и сторонние поставщики:</strong> любые отправленные данные
+        добровольно пользователем по электронной почте или отчеты на GitHub обрабатываются только
+        целью предоставления технической помощи или ответа на запросы о конфиденциальности (ст. 6, п. 1,
+        горит. b и f Регламента ЕС 2016/679). Коммуникации полагаются на
+        <strong>Google LLC (Gmail)</strong> и <strong>GitHub, Inc.</strong>, которые могут обрабатывать
+        данные также за пределами Европейской экономической зоны согласно соответствующей информации на
+        конфиденциальность и применимые гарантии. Проблемы на GitHub общедоступны: не вводите пароли,
+        базы данных, секреты TOTP или конфиденциальные данные.
+      </p>
+<p>
+        <strong>Права заинтересованной стороны:</strong> ограничиваются данными, передаваемыми по каналам.
+        поддержку, вы можете воспользоваться правами, предусмотренными статьями. 15–22 GDPR (доступ,
+        исправление, аннулирование, ограничение, возражение) путем письменного обращения по адресу
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>, а также подать жалобу
+        компетентному надзорному органу (в Италии Гаранту защиты данных
+        личный).
+      </p>
+<h2>8. Обновления информации</h2>
+<p>
+        Любые изменения этой информации будут опубликованы на этой странице и в
+        публичный репозиторий, обновляя дату «Последнего обновления» в шапке.
+      </p>
+    </article>
+
+    <article data-lang="ur" lang="ur" dir="rtl">
+<p class="meta">
+        آخری اپ ڈیٹ: 27 نومبر 2026 · مالک اور ڈویلپر: <strong>Alex Mollica</strong>۔
+      </p>
+<h2>1۔ ڈیٹا، مقامی فن تعمیر اور دائرہ کار</h2>
+<p>
+        KeePassMobile KeePass ڈیٹا بیسز کے لیے ایک آف لائن پہلا، اوپن سورس پاس ورڈ مینیجر ہے۔
+        (<code>.kdbx</code>)، فی الحال Android کے لیے تقسیم کیا گیا ہے۔ پر اکاؤنٹ کی ضرورت نہیں ہے۔
+        ڈویلپر ڈویلپر مرکزی سرورز کا انتظام نہیں کرتا، ڈیٹا بیس یا ڈیٹا وصول نہیں کرتا ہے۔
+        پاس ورڈ اور ان کے مواد تک رسائی نہیں ہے۔ ایپ میں ٹیلی میٹری، تجزیات،
+        ایڈورٹائزنگ، ٹریکنگ، یا ریموٹ کریش رپورٹنگ سروسز اور فروخت نہیں ہوتی ہیں۔
+        ذاتی ڈیٹا.
+      </p>
+<p>
+        ڈیٹا بیس کو ڈسک پر خفیہ طور پر محفوظ کیا جاتا ہے۔ مواد کو صرف میموری میں ڈکرپٹ کیا جاتا ہے۔
+        استعمال کے دوران. کلیدی فائلیں صارف کے ذریعہ منتخب کی جاتی ہیں۔ ترجیحات، فائل حوالہ جات
+        بھروسہ مند سرورز کے حالیہ اور فنگر پرنٹس ڈیوائس پر باقی ہیں۔ اگر فعال ہو تو، کیش
+        ریموٹ آف لائن استعمال اور زیر التوا ترمیمات کے لیے ڈیٹا بیس کی انکرپٹ شدہ کاپیاں برقرار رکھتا ہے
+        ہم وقت سازی
+      </p>
+<p>
+        WebDAV/SFTP اسناد آپریٹنگ سسٹم کے محفوظ اسٹوریج میں محفوظ کی جاتی ہیں۔
+        (Android Keystore/ iOS Keychain لوکل ٹو ڈیوائس) صرف اس صورت میں جب صارف انتخاب کرے۔
+        انہیں یاد رکھیں؛ دوسری صورت میں وہ صرف سیشن میں رہتے ہیں. غیر مقفل کرنے کے لیے اخذ کردہ کلید
+        بائیو میٹرک سسٹم کے محفوظ آرکائیو سے محفوظ ہے۔ فعال ہونے پر، کی تاریخ
+        کاپی شدہ پاس ورڈ محفوظ شدہ دستاویزات میں صرف 15 شناخت کنندگان (UUIDs) تک کے اندراجات کو برقرار رکھتے ہیں
+        مقامی محفوظ، کبھی سادہ متن پاس ورڈ نہیں؛ ان شناخت کنندگان کو اندراجات میں حل کیا جاتا ہے۔
+        صرف اس صورت میں جب ڈیٹا بیس غیر مقفل ہو اور اسے ایپ سے حذف کیا جا سکے۔
+      </p>
+<h2>2۔ خودکار سسٹم بیک اپ</h2>
+<p>
+        اینڈرائیڈ پر، کلاؤڈ میں خودکار بیک اپ اور آلات کے درمیان خودکار ٹرانسفر
+        ایپ کے نجی ڈیٹا (ترجیحات، خفیہ کردہ کیشے، حالیہ حوالہ جات اور محفوظ شدہ دستاویزات)
+        محفوظ) واضح طور پر غیر فعال ہیں (<code>allowBackup="false"</code> اور قواعد
+        تمام ڈیٹا ایریاز پر اخراج)۔ کوئی بھی بیرونی کاپیاں، برآمد شدہ فائلیں یا ڈیٹا بیس آن
+        ریموٹ سرورز صارف کے خصوصی کنٹرول میں رہتے ہیں۔
+      </p>
+<h2>3۔ نیٹ ورک، نوٹس اور ڈیمانڈ پر شیئرنگ</h2>
+<ul>
+<li>
+          <strong>نیٹ ورک کنکشن (<code>INTERNET</code>):</strong> خصوصی طور پر استعمال کیا جاتا ہے
+          <strong>WebDAV (صرف HTTPS)</strong> اور <strong>SFTP</strong> سرورز پر کارروائیوں کے لیے
+          صارف کے ذریعہ ترتیب دیا گیا (براؤزنگ، کھولنا، محفوظ کرنا اور مطابقت پذیری بھی
+          کھولنے اور محفوظ کرنے پر خود بخود)۔ ایپ فیویکونز ڈاؤن لوڈ نہیں کرتی ہے، یہ استفسار نہیں کرتی ہے۔
+          پاس ورڈ کی توثیق کی خدمات سے سمجھوتہ کیا گیا ہے اور خودکار جانچ نہیں کرتا ہے۔
+          اپ ڈیٹ صارف کے ذریعہ منتخب کردہ سرور تکنیکی کنکشن ڈیٹا حاصل کرتا ہے۔
+          ضروری ہے (مثال کے طور پر آئی پی ایڈریس اور تصدیق کی اسناد)۔
+        </li>
+<li>
+          <strong>سسٹم کلپ بورڈ (کلپ بورڈ):</strong> پاس ورڈز یا دیگر فیلڈز کاپی کرنا ہے۔
+          صارف کے ذریعہ دستی طور پر شروع کیا گیا۔ Android پر، کاپی کردہ ڈیٹا کو حساس کے بطور نشان زد کیا جاتا ہے۔
+          (<code>EXTRA_IS_SENSITIVE</code>) اور iOS پر مقامی ڈیوائس تک محدود
+          (<code>localOnly</code>)؛ خودکار صفائی کا نظام بعد میں طے کرتا ہے۔
+          صارف کا ترتیب شدہ وقفہ اور ڈیٹا بیس لاک۔ جب تک ڈیٹا باقی ہے۔
+          کلپ بورڈ میں، دیگر ایپس یا سسٹم کی بورڈ اب بھی اس تک رسائی حاصل کر سکتے ہیں۔
+          آپریٹنگ سسٹم کے قوانین.
+        </li>
+<li>
+          <strong>منسلکات اور کاپیاں برآمد کریں:</strong> ایپ عارضی فائلیں نہیں بناتی ہے
+          بیرونی ایپس کے ساتھ منسلکات کو کھولنے کے لیے کیشے میں ڈکرپٹ کیا گیا۔ ایک منسلکہ برآمد کرنا
+          صارف کی طرف سے منتخب کردہ منزل کی طرف صرف واضح کارروائی پر ہوتا ہے۔
+          آپریٹنگ سسٹم اور انکرپٹڈ ڈیٹا بیس سے سادہ متن کی کاپی تیار کرتا ہے۔
+        </li>
+<li>
+          <strong>بیرونی براؤزر، فائل فراہم کنندہ اور آٹو فل:</strong> صارف کے تھپتھپانے پر، ایپ
+          اندراجات کے URLs، GitHub ذخیرہ اور اسے بیرونی براؤزر میں کھول سکتے ہیں۔
+          معلومات منتخب فائلیں منتخب کردہ اسٹوریج فراہم کنندگان سے آ سکتی ہیں۔
+          صارف کی طرف سے. Android آٹوفل (<code>BIND_AUTOFILL_SERVICE</code>)، اگر
+          سسٹم کی ترتیبات میں صارف کے ذریعہ فعال کردہ، منتخب کردہ اسناد فراہم کرتا ہے۔
+          آپریٹنگ سسٹم کے ذریعے وصول کنندہ ایپ یا سائٹ پر۔
+        </li>
+</ul>
+<h2>4۔ کیمرہ، بائیو میٹرکس، اسکرین اور دیگر اجازتیں</h2>
+<ul>
+<li>
+          <code>CAMERA</code>: راز کے QR کوڈز کی یاد میں خصوصی طور پر مقامی اسکین
+          ٹی او ٹی پی۔ کوئی تصویر یا ویڈیو ریکارڈنگ محفوظ نہیں کی جاتی ہے اور نہ ہی باہر بھیجی جاتی ہے۔ مائکروفون
+          یہ استعمال نہیں کیا جاتا ہے.
+        </li>
+<li>
+          <code>USE_BIOMETRIC</code> اور سسٹم بائیو میٹرک تصدیق: صرف اس کے لیے استعمال کیا جاتا ہے
+          انلاک کلید کو مقامی طور پر اینڈرائیڈ کیسٹور (یا iOS کیچین) کے ذریعے محفوظ کریں۔ میں
+          بائیو میٹرک ڈیٹا ڈیوائس پر آپریٹنگ سسٹم کے ذریعہ منظم کیا جاتا ہے، یہ کبھی نہیں چھوڑتا ہے۔
+          ڈیوائس اور ڈویلپر کے ذریعہ جمع، موصول یا منتقل نہیں کیا جاتا ہے۔
+        </li>
+<li>
+          <strong>اسکرین شاٹ اور پیش نظارہ تحفظ:</strong> معیاری ریلیز کی تعمیر میں
+          ایپ اینڈرائیڈ پر سسٹم لاک (<code>FLAG_SECURE</code> کا اطلاق کرتی ہے۔
+          اسکرین شاٹس، ریکارڈنگز اور مواد کا پیش نظارہ روکنے کے لیے)
+          حالیہ ایپس سلیکٹر۔
+        </li>
+<li>
+          Android پر <code>HIDE_OVERLAY_WINDOWS</code>: اسکرینوں کو ونڈوز سے بچاتا ہے
+          اوورلینگ (ٹیپ جیکنگ) دیگر ایپس۔
+        </li>
+<li>
+          Android پر <code>ACCESS_NETWORK_STATE</code>: کنکشن کی حیثیت چیک کریں۔
+          نیٹ ورک کے اجزاء کا حصہ۔
+        </li>
+<li>
+          Android پر <code>POST_NOTIFICATIONS</code>: مقامی اوپن ڈیٹا بیس کی اطلاع اور کارروائیاں
+          اندراجات کے کسی بھی مواد کے بغیر فوری تالا۔
+        </li>
+</ul>
+<h2>5۔ اسٹوریج، ڈیلیٹ اور سپورٹ</h2>
+<p>
+        پرائیویٹ ایپ کا ڈیٹا آپ کے آلے پر اس وقت تک رہتا ہے جب تک اسے ہٹا یا ان انسٹال نہیں کیا جاتا۔
+        ایپ کے فنکشنز سے آپ بائیو میٹرک ان لاکنگ کو غیر فعال کر سکتے ہیں، حالیہ کو ہٹا سکتے ہیں،
+        کاپی شدہ پاس ورڈ کی تاریخ کو صاف کریں اور ریموٹ کیش کو صاف کریں۔ ہٹانا a
+        حالیہ سے عام ڈیٹا بیس اصل فائل یا ریموٹ کاپیوں کو حذف نہیں کرتا ہے۔ دی
+        نجی ڈیمو ڈیٹا بیس کو ہٹانے کے بجائے حذف کر دیا جاتا ہے۔ ان انسٹال کرنا ہٹا دیتا ہے۔
+        Android نجی جگہ، لیکن ریموٹ سرورز پر بیرونی فائلیں یا کاپیاں نہیں۔
+      </p>
+<p>
+        درخواستیں بذریعہ ای میل <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> پر بھیجی گئیں
+        صرف اس وقت کے لیے رکھا جاتا ہے جس کا انتظام کرنے اور درخواست کا جواب دینے کے لیے ضروری ہے، سوائے اس کے
+        قانونی ذمہ داریاں یا دلچسپی رکھنے والی پارٹی کی منسوخی کی درخواست۔ رپورٹیں کھلتی ہیں۔
+        GitHub عوامی ذخیرے پر اس وقت تک نظر آتا ہے جب تک کہ قواعد کے مطابق اسے ہٹایا نہ جائے۔
+        پلیٹ فارم کے.
+      </p>
+<h2>6۔ معمولی</h2>
+<p>
+        ایپ کا مقصد 14 سال سے کم عمر کے بچوں کے لیے نہیں ہے (یا قانون کے ذریعہ مطلوبہ کم از کم عمر
+        قابل اطلاق) اور ڈویلپر جان بوجھ کر نابالغوں سے ذاتی ڈیٹا اکٹھا نہیں کرتا ہے۔
+      </p>
+<h2>7۔ مالک، قانونی بنیاد، فریق ثالث فراہم کنندگان اور حقوق (GDPR)</h2>
+<p>
+        <strong>ڈیٹا کنٹرولر:</strong> Alex Mollica — ای میل:
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> — ذخیرہ:
+        <a href="https://github.com/Al3x1n0/KeePassMobile" target="_blank" rel="noopener noreferrer">https://github.com/Al3x1n0/KeePassMobile</a>۔
+      </p>
+<p>
+        <strong>قانونی بنیاد اور فریق ثالث فراہم کنندگان:</strong> کوئی بھی ڈیٹا بھیجا گیا ہے۔
+        ای میل کے ذریعے صارف کی طرف سے رضاکارانہ طور پر یا GitHub پر رپورٹس پر کارروائی ہوتی ہے۔
+        تکنیکی مدد فراہم کرنے یا رازداری کی درخواستوں کا جواب دینے کا مقصد (آرٹ 6، پارہ 1،
+        روشن EU ریگولیشن 2016/679 کے b اور f)۔ مواصلات پر انحصار کرتے ہیں۔
+        <strong>Google LLC (Gmail)</strong> اور <strong>GitHub, Inc.</strong>، جو کارروائی کر سکتے ہیں
+        متعلقہ معلومات کے مطابق یورپی اکنامک ایریا سے باہر بھی ڈیٹا
+        رازداری اور قابل اطلاق ضمانتیں GitHub پر مسائل عوامی ہیں: پاس ورڈ درج نہ کریں،
+        ڈیٹا بیس، TOTP راز یا حساس ڈیٹا۔
+      </p>
+<p>
+        <strong>دلچسپ فریق کے حقوق:</strong> چینلز کے ذریعے بھیجے گئے ڈیٹا تک محدود
+        سپورٹ، آپ آرٹیکلز کے ذریعے فراہم کردہ حقوق استعمال کر سکتے ہیں۔ 15-22 جی ڈی پی آر (رسائی،
+        اصلاح، منسوخی، حد بندی، مخالفت) کو لکھ کر
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>، نیز شکایت درج کروائیں۔
+        قابل نگران اتھارٹی کو (اٹلی میں، ڈیٹا پروٹیکشن گارنٹر
+        ذاتی)۔
+      </p>
+<h2>8۔ معلومات کی تازہ کارییں</h2>
+<p>
+        اس معلومات میں کوئی بھی تبدیلی اس صفحہ اور اس میں شائع کی جائے گی۔
+        عوامی ذخیرہ، ہیڈر میں «آخری اپ ڈیٹ» تاریخ کو اپ ڈیٹ کرنا۔
+      </p>
+    </article>
+
+    <article data-lang="ar" lang="ar" dir="rtl">
+<p class="meta">
+        آخر تحديث: 27 نوفمبر 2026 · المالك والمطور: <strong>Alex Mollica</strong>.
+      </p>
+<h2>1. البيانات والبنية المحلية والنطاق</h2>
+<p>
+        KeePassMobile هو أول مدير كلمات مرور مفتوح المصدر لقواعد بيانات KeePass
+        (<code>.kdbx</code>)، يتم توزيعه حاليًا لنظام Android. لا يتطلب حساب في
+        المطور. المطور لا يدير الخوادم المركزية، ولا يتلقى قواعد البيانات أو البيانات
+        كلمة المرور وليس لديه حق الوصول إلى محتوياتها. لا يتضمن التطبيق القياس عن بعد، والتحليلات،
+        خدمات الإعلان أو التتبع أو الإبلاغ عن الأعطال عن بعد ولا يتم بيعها
+        البيانات الشخصية.
+      </p>
+<p>
+        يتم تخزين قواعد البيانات مشفرة على القرص. يتم فك تشفير المحتويات في الذاكرة فقط
+        أثناء الاستخدام. يتم تحديد الملفات الرئيسية من قبل المستخدم. التفضيلات، مراجع الملفات
+        تبقى بصمات الأصابع الحديثة من الخوادم الموثوقة على الجهاز. إذا تم تمكينه، ذاكرة التخزين المؤقت
+        يحتفظ جهاز التحكم عن بعد بنسخ مشفرة من قواعد البيانات للاستخدام دون اتصال والتعديلات المعلقة
+        المزامنة.
+      </p>
+<p>
+        يتم حفظ بيانات اعتماد WebDAV/SFTP في وحدة التخزين الآمنة لنظام التشغيل
+        (Android Keystore / iOS Keychain محليًا على الجهاز) فقط إذا اختار المستخدم ذلك
+        تذكرهم؛ وإلا فإنهم يبقون في الجلسة فقط. المفتاح المشتق لفتح القفل
+        القياسات الحيوية محمية بواسطة الأرشيف الآمن للنظام. إذا تم تمكينه، فإن تاريخ
+        تحتفظ كلمات المرور المنسوخة فقط بما يصل إلى 15 معرفًا (UUIDs) للإدخالات في الأرشيف
+        كلمات مرور محلية آمنة، لا تتضمن نصوصًا عادية أبدًا؛ يتم حل هذه المعرفات في الإدخالات
+        فقط عندما تكون قاعدة البيانات مقفلة ويمكن حذفها من التطبيق.
+      </p>
+<h2>2. النسخ الاحتياطية التلقائية للنظام</h2>
+<p>
+        على نظام Android، يتم إجراء نسخ احتياطي تلقائي إلى السحابة ونقل تلقائي بين الأجهزة
+        من البيانات الخاصة بالتطبيق (التفضيلات، وذاكرة التخزين المؤقت المشفرة، والمراجع الحديثة والأرشيف
+        آمن) معطلة بشكل صريح (<code>allowBackup="false"</code> والقواعد
+        الاستبعاد في جميع مجالات البيانات). أي نسخ خارجية أو ملفات مصدرة أو قواعد بيانات
+        تظل الخوادم البعيدة تحت السيطرة الحصرية للمستخدم.
+      </p>
+<h2>3. الشبكة والملاحظات والمشاركة عند الطلب</h2>
+<ul>
+<li>
+          <strong>اتصالات الشبكة (<code>INTERNET</code>):</strong> تُستخدم حصريًا
+          للعمليات على خوادم <strong>WebDAV (HTTPS فقط)</strong> وخوادم <strong>SFTP</strong>
+          تم تكوينه بواسطة المستخدم (التصفح والفتح والحفظ والمزامنة أيضًا
+          تلقائيًا عند الفتح والحفظ). التطبيق لا يقوم بتنزيل الأيقونات المفضلة، ولا يقوم بالاستعلام
+          خدمات التحقق من كلمة المرور المخترقة ولا تقوم بإجراء فحوصات تلقائية
+          تحديث. يتلقى الخادم الذي اختاره المستخدم بيانات الاتصال الفنية
+          ضرورية (مثل عنوان IP وبيانات اعتماد المصادقة).
+        </li>
+<li>
+          <strong>حافظة النظام (الحافظة):</strong> يتم نسخ كلمات المرور أو الحقول الأخرى
+          بدأت يدويا من قبل المستخدم. على نظام Android، يتم وضع علامة على البيانات المنسوخة على أنها حساسة
+          (<code>EXTRA_IS_SENSITIVE</code>) وعلى نظام iOS يقتصر على الجهاز المحلي
+          (<code>localOnly</code>); تتم جدولة التنظيف التلقائي بواسطة النظام بعد ذلك
+          الفاصل الزمني الذي قام المستخدم بتكوينه وقفل قاعدة البيانات. طالما بقيت البيانات
+          في الحافظة، قد يظل بإمكان التطبيقات الأخرى أو لوحة مفاتيح النظام الوصول إليها وفقًا لـ
+          قواعد نظام التشغيل.
+        </li>
+<li>
+          <strong>تصدير المرفقات والنسخ:</strong> لا يقوم التطبيق بإنشاء ملفات مؤقتة
+          تم فك تشفيرها في ذاكرة التخزين المؤقت لفتح المرفقات مع التطبيقات الخارجية. تصدير مرفق
+          يحدث فقط بناءً على إجراء صريح من قبل المستخدم تجاه الوجهة المختارة عبر
+          نظام التشغيل وينتج نسخة نص عادي من قاعدة البيانات المشفرة.
+        </li>
+<li>
+          <strong>المتصفح الخارجي وموفر الملفات والملء التلقائي:</strong> عند نقر المستخدم على التطبيق
+          يمكنه فتح عناوين URL للإدخالات ومستودع GitHub وهذا في المتصفح الخارجي
+          معلومات. يمكن أن تأتي الملفات المحددة من موفري التخزين المختارين
+          من قبل المستخدم. الملء التلقائي لنظام Android (<code>BIND_AUTOFILL_SERVICE</code>)، إذا
+          تم تمكينه من قبل المستخدم في إعدادات النظام، ويقدم بيانات الاعتماد المحددة
+          إلى التطبيق أو الموقع المستلم عبر نظام التشغيل.
+        </li>
+</ul>
+<h2>4. الكاميرا والقياسات الحيوية والشاشة والأذونات الأخرى</h2>
+<ul>
+<li>
+          <code>CAMERA</code>: مسح محلي حصريًا لرموز QR الخاصة بالأسرار في الذاكرة
+          TOTP. لا يتم حفظ أو إرسال أي صور أو تسجيلات فيديو خارجيًا. الميكروفون
+          لم يتم استخدامه.
+        </li>
+<li>
+          <code>USE_BIOMETRIC</code> والمصادقة البيومترية للنظام: تستخدم فقط من أجل
+          قم بحماية مفتاح إلغاء القفل محليًا عبر Android Keystore (أو iOS Keychain). أنا
+          تتم إدارة البيانات البيومترية من خلال نظام التشغيل الموجود على الجهاز، ولا تتركها أبدًا
+          الجهاز ولا يتم جمعها أو استلامها أو نقلها بواسطة المطور.
+        </li>
+<li>
+          <strong>حماية لقطة الشاشة والمعاينة:</strong> في إصدارات الإصدار القياسي
+          يطبق التطبيق قفل النظام (<code>FLAG_SECURE</code> على Android ويغطي
+          شاشة نظام التشغيل iOS) لمنع لقطات الشاشة والتسجيلات ومعاينة المحتوى في
+          محدد التطبيقات الأخيرة.
+        </li>
+<li>
+          <code>HIDE_OVERLAY_WINDOWS</code> على Android: يحمي الشاشات من النوافذ
+          تراكب (Tapjacking) تطبيقات أخرى.
+        </li>
+<li>
+          <code>ACCESS_NETWORK_STATE</code> على Android: تحقق من حالة الاتصال من
+          جزء من مكونات الشبكة.
+        </li>
+<li>
+          <code>POST_NOTIFICATIONS</code> على Android: إشعارات وإجراءات قاعدة البيانات المفتوحة المحلية
+          قفل سريع، دون أي محتوى للإدخالات.
+        </li>
+</ul>
+<h2>5. التخزين والحذف والدعم</h2>
+<p>
+        تظل بيانات التطبيق الخاصة على جهازك حتى تتم إزالتها أو إلغاء تثبيتها.
+        من خلال وظائف التطبيق، يمكنك إلغاء تنشيط فتح القفل البيومتري، وإزالة الوظائف الحديثة،
+        امسح محفوظات كلمات المرور المنسوخة وامسح ذاكرة التخزين المؤقت البعيدة. إزالة أ
+        قاعدة البيانات العادية من الأخيرة لا تحذف الملف الأصلي أو النسخ البعيدة؛ ال
+        يتم بدلاً من ذلك حذف قاعدة البيانات التجريبية الخاصة عند الإزالة. إزالة التثبيت
+        مساحة Android الخاصة، ولكن ليس الملفات الخارجية أو النسخ الموجودة على الخوادم البعيدة.
+      </p>
+<p>
+        يتم إرسال الطلبات عبر البريد الإلكتروني إلى <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>
+        يتم الاحتفاظ بها فقط للوقت اللازم لإدارة الطلب والرد عليه، باستثناء
+        الالتزامات القانونية أو طلب إلغاء الطرف المعني. التقارير مفتوحة على
+        يظل GitHub مرئيًا في المستودع العام حتى تتم إزالته وفقًا للقواعد
+        من المنصة.
+      </p>
+<h2>6. قاصر</h2>
+<p>
+        لا يستهدف التطبيق الأطفال الذين تقل أعمارهم عن 14 عامًا (أو الحد الأدنى للسن الذي يفرضه القانون).
+        ينطبق) ولا يقوم المطور عن قصد بجمع البيانات الشخصية من القاصرين.
+      </p>
+<h2>7. المالك والأساس القانوني وموردو الطرف الثالث وحقوقهم (GDPR)</h2>
+<p>
+        <strong>مراقب البيانات:</strong> أليكس موليكا - البريد الإلكتروني:
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> — المستودع:
+        <a href="https://github.com/Al3x1n0/KeePassMobile" target="_blank" rel="noopener noreferrer">https://github.com/Al3x1n0/KeePassMobile</a>.
+      </p>
+<p>
+        <strong>الأساس القانوني وموردو الطرف الثالث:</strong> أي بيانات يتم إرسالها
+        طوعًا من قبل المستخدم عبر البريد الإلكتروني أو تتم معالجة التقارير على GitHub فقط
+        غرض تقديم المساعدة التقنية أو الاستجابة للطلبات المتعلقة بالخصوصية (المادة 6، الفقرة 1،
+        مضاءة. ب و و من لائحة الاتحاد الأوروبي 2016/679). الاتصالات تعتمد على
+        <strong>Google LLC (Gmail)</strong> و<strong>GitHub, Inc.</strong>، والتي يجوز لها معالجة
+        البيانات أيضًا خارج المنطقة الاقتصادية الأوروبية وفقًا للمعلومات المعنية
+        الخصوصية والضمانات المعمول بها. المشكلات الموجودة على GitHub عامة: لا تدخل كلمات المرور،
+        قواعد البيانات أو أسرار TOTP أو البيانات الحساسة.
+      </p>
+<p>
+        <strong>حقوق الطرف المعني:</strong> تقتصر على البيانات المرسلة عبر القنوات
+        الدعم، يمكنك ممارسة الحقوق المنصوص عليها في المواد. 15-22 اللائحة العامة لحماية البيانات (الوصول،
+        التصحيح، الإلغاء، التقييد، المعارضة) عن طريق الكتابة إلى
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>، بالإضافة إلى تقديم شكوى
+        إلى السلطة الإشرافية المختصة (في إيطاليا، ضامن حماية البيانات
+        شخصي).
+      </p>
+<h2>8. تحديثات المعلومات</h2>
+<p>
+        سيتم نشر أي تغييرات على هذه المعلومات على هذه الصفحة وفي
+        المستودع العام، وتحديث تاريخ «آخر تحديث» في الرأس.
+      </p>
+    </article>
+
+    <article data-lang="fa" lang="fa" dir="rtl">
+<p class="meta">
+        آخرین به روز رسانی: 27 نوامبر 2026 · مالک و توسعه دهنده: <strong>Alex Mollica</strong>.
+      </p>
+<h2>1. داده ها، معماری محلی و دامنه</h2>
+<p>
+        KeePassMobile یک مدیر رمز عبور آفلاین و منبع باز برای پایگاه های داده KeePass است.
+        (<code>.kdbx</code>)، در حال حاضر برای Android توزیع شده است. نیازی به حساب کاربری در
+        توسعه دهنده توسعه دهنده سرورهای مرکزی را مدیریت نمی کند، پایگاه داده یا داده را دریافت نمی کند
+        رمز عبور دارد و به محتویات آنها دسترسی ندارد. این برنامه شامل تله متری، تجزیه و تحلیل،
+        خدمات تبلیغاتی، ردیابی یا گزارش خرابی از راه دور و فروش نمی‌رود
+        داده های شخصی
+      </p>
+<p>
+        پایگاه های داده به صورت رمزگذاری شده روی دیسک ذخیره می شوند. محتویات فقط در حافظه رمزگشایی می شوند
+        در طول استفاده فایل های کلیدی توسط کاربر انتخاب می شوند. ترجیحات، مراجع فایل
+        اثر انگشت‌های اخیر و سرورهای قابل اعتماد روی دستگاه باقی می‌ماند. اگر فعال باشد، حافظه پنهان
+        Remote کپی های رمزگذاری شده از پایگاه های داده را برای استفاده آفلاین و تغییرات در انتظار نگهداری می کند
+        همگام سازی
+      </p>
+<p>
+        اعتبار WebDAV/SFTP در حافظه امن سیستم عامل ذخیره می شود
+        (Android Keystore / iOS Keychain محلی به دستگاه) فقط در صورتی که کاربر بخواهد
+        آنها را به خاطر بسپار در غیر این صورت آنها فقط در جلسه می مانند. کلید مشتق شده برای باز کردن قفل
+        بیومتریک توسط آرشیو امن سیستم محافظت می شود. اگر فعال باشد، تاریخچه
+        رمزهای عبور کپی شده فقط تا 15 شناسه (UUID) ورودی‌های بایگانی را حفظ می‌کند.
+        رمزهای عبور محلی امن، هرگز متن ساده. این شناسه ها در ورودی ها حل می شوند
+        فقط زمانی که پایگاه داده باز است و می توان آن را از برنامه حذف کرد.
+      </p>
+<h2>2. پشتیبان گیری خودکار سیستم</h2>
+<p>
+        در اندروید، پشتیبان گیری خودکار در فضای ابری و انتقال خودکار بین دستگاه ها
+        از داده های خصوصی برنامه (تنظیمات، حافظه پنهان رمزگذاری شده، مراجع اخیر و آرشیو).
+        امن) به صراحت غیرفعال هستند (<code>allowBackup="false"</code> و قوانین
+        حذف در تمام حوزه های داده). هر گونه کپی خارجی، فایل های صادر شده یا پایگاه داده در
+        سرورهای راه دور تحت کنترل انحصاری کاربر باقی می مانند.
+      </p>
+<h2>3. شبکه، یادداشت ها و اشتراک گذاری در صورت تقاضا</h2>
+<ul>
+<li>
+          <strong>اتصالات شبکه (<code>INTERNET</code>):</strong> به طور انحصاری استفاده می شود
+          برای عملیات روی سرورهای <strong>WebDAV (فقط HTTPS)</strong> و <strong>SFTP</strong>
+          توسط کاربر پیکربندی شده است (مرور، باز کردن، ذخیره و همگام سازی نیز).
+          به طور خودکار هنگام باز کردن و ذخیره). برنامه فاویکون ها را دانلود نمی کند، پرس و جو نمی کند
+          خدمات تأیید رمز عبور را به خطر انداخته و بررسی های خودکار را انجام نمی دهد
+          به روز رسانی کنید. سرور انتخاب شده توسط کاربر داده های اتصال فنی را دریافت می کند
+          ضروری است (به عنوان مثال آدرس IP و اعتبارنامه های احراز هویت).
+        </li>
+<li>
+          <strong>بریده‌دان سیستم (بریده‌دان):</strong> کپی کردن گذرواژه‌ها یا فیلدهای دیگر است
+          به صورت دستی توسط کاربر شروع شده است. در Android، داده های کپی شده به عنوان حساس علامت گذاری می شوند
+          (<code>EXTRA_IS_SENSITIVE</code>) و در iOS محدود به دستگاه محلی
+          (<code>localOnly</code>)؛ تمیز کردن خودکار توسط سیستم پس از آن برنامه ریزی می شود
+          فاصله زمانی پیکربندی شده توسط کاربر و قفل پایگاه داده. تا زمانی که داده ها باقی می مانند
+          در کلیپ بورد، برنامه های دیگر یا صفحه کلید سیستم همچنان ممکن است مطابق با آن به آن دسترسی داشته باشند
+          قوانین سیستم عامل
+        </li>
+<li>
+          <strong>صادر کردن پیوست‌ها و کپی‌ها:</strong> برنامه فایل‌های موقت ایجاد نمی‌کند
+          رمزگشایی در حافظه پنهان برای باز کردن پیوست ها با برنامه های خارجی. صادر کردن یک پیوست
+          تنها پس از اقدام صریح کاربر به سمت مقصدی که از طریق
+          سیستم عامل و یک کپی متن ساده از پایگاه داده رمزگذاری شده تولید می کند.
+        </li>
+<li>
+          <strong>مرورگر خارجی، ارائه‌دهنده فایل و تکمیل خودکار:</strong> با ضربه زدن کاربر، برنامه
+          می تواند URL ورودی ها، مخزن GitHub و این موارد را در مرورگر خارجی باز کند
+          اطلاعات فایل های انتخاب شده می توانند از ارائه دهندگان ذخیره سازی انتخاب شده باشند
+          توسط کاربر تکمیل خودکار Android (<code>BIND_AUTOFILL_SERVICE</code>)، اگر
+          توسط کاربر در تنظیمات سیستم فعال شده است، اعتبار انتخاب شده را تحویل می دهد
+          به برنامه یا سایت گیرنده از طریق سیستم عامل.
+        </li>
+</ul>
+<h2>4. دوربین، بیومتریک، صفحه نمایش و سایر مجوزها</h2>
+<ul>
+<li>
+          <code>CAMERA</code>: اسکن منحصراً محلی در حافظه کدهای QR اسرار
+          TOTP. هیچ عکس یا فیلم ضبط شده ای ذخیره یا ارسال نمی شود. میکروفون
+          از آن استفاده نمی شود.
+        </li>
+<li>
+          <code>USE_BIOMETRIC</code> و احراز هویت بیومتریک سیستم: فقط برای
+          از کلید باز کردن قفل به صورت محلی از طریق Android Keystore (یا Keychain iOS) محافظت کنید. من
+          داده های بیومتریک توسط سیستم عامل روی دستگاه مدیریت می شود و هرگز از آن خارج نمی شود
+          دستگاه و توسط توسعه دهنده جمع آوری، دریافت یا ارسال نمی شود.
+        </li>
+<li>
+          <strong>محافظت از عکس صفحه و پیش‌نمایش:</strong> در نسخه‌های نسخه استاندارد
+          برنامه قفل سیستم (<code>FLAG_SECURE</code> را در Android و پوشش
+          صفحه نمایش در iOS) برای جلوگیری از اسکرین شات، ضبط و پیش نمایش محتوا در
+          انتخابگر برنامه های اخیر
+        </li>
+<li>
+          <code>HIDE_OVERLAY_WINDOWS</code> در Android: از صفحه نمایش در برابر ویندوز محافظت می کند
+          همپوشانی (tapjacking) برنامه های دیگر.
+        </li>
+<li>
+          <code>ACCESS_NETWORK_STATE</code> در Android: وضعیت اتصال را بررسی کنید
+          بخشی از اجزای شبکه
+        </li>
+<li>
+          <code>POST_NOTIFICATIONS</code> در Android: اعلان و اقدامات پایگاه داده باز محلی
+          قفل سریع، بدون هیچ گونه محتوای ورودی.
+        </li>
+</ul>
+<h2>5. ذخیره سازی، حذف و پشتیبانی</h2>
+<p>
+        داده‌های برنامه خصوصی تا زمانی که حذف یا حذف نصب نشود در دستگاه شما باقی می‌ماند.
+        از عملکردهای برنامه می توانید قفل بیومتریک را غیرفعال کنید، موارد اخیر را حذف کنید،
+        تاریخچه رمزهای عبور کپی شده را پاک کنید و کش راه دور را پاک کنید. حذف a
+        پایگاه داده معمولی اخیر فایل اصلی یا کپی های راه دور را حذف نمی کند. را
+        پایگاه داده دمو خصوصی در عوض پس از حذف حذف می شود. حذف نصب حذف می کند
+        فضای خصوصی اندروید، اما نه فایل‌های خارجی یا کپی در سرورهای راه دور.
+      </p>
+<p>
+        درخواست‌ها از طریق ایمیل به <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> ارسال شدند
+        فقط برای زمان لازم برای مدیریت و پاسخ به درخواست نگهداری می شوند، به جز
+        تعهدات قانونی یا درخواست فسخ طرف ذینفع. گزارش ها باز می شوند
+        GitHub تا زمانی که طبق قوانین حذف نشود در مخزن عمومی قابل مشاهده است
+        از پلت فرم
+      </p>
+<h2>6. جزئی</h2>
+<p>
+        این برنامه برای کودکان زیر 14 سال (یا حداقل سن لازم توسط قانون) هدف قرار نمی گیرد
+        قابل اجرا است) و توسعه دهنده آگاهانه داده های شخصی افراد زیر سن قانونی را جمع آوری نمی کند.
+      </p>
+<h2>7. مالک، مبنای قانونی، تامین کنندگان و حقوق شخص ثالث (GDPR)</h2>
+<p>
+        <strong>کنترل کننده داده:</strong> Alex Mollica — ایمیل:
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> — مخزن:
+        <a href="https://github.com/Al3x1n0/KeePassMobile" target="_blank" rel="noopener noreferrer">https://github.com/Al3x1n0/KeePassMobile</a>.
+      </p>
+<p>
+        <strong>مبنای قانونی و تامین کنندگان شخص ثالث:</strong> هر گونه داده ارسال شده
+        به طور داوطلبانه توسط کاربر از طریق ایمیل یا گزارشات در GitHub فقط پردازش می شود
+        هدف از ارائه کمک های فنی یا پاسخ به درخواست های مربوط به حفظ حریم خصوصی (ماده 6، بند 1،
+        روشن شد b و f از مقررات اتحادیه اروپا 2016/679). ارتباطات متکی است
+        <strong>Google LLC (Gmail)</strong> و <strong>GitHub, Inc.</strong>، که ممکن است پردازش شوند
+        داده ها نیز در خارج از منطقه اقتصادی اروپا با توجه به اطلاعات مربوطه در
+        حریم خصوصی و تضمین های قابل اجرا مشکلات GitHub عمومی هستند: رمز عبور را وارد نکنید،
+        پایگاه های داده، اسرار TOTP یا داده های حساس.
+      </p>
+<p>
+        <strong>حقوق شخص ذینفع:</strong> محدود به داده های ارسال شده از طریق کانال است
+        پشتیبانی، می توانید از حقوق ارائه شده توسط مقالات استفاده کنید. 15–22 GDPR (دسترسی،
+        اصلاح، لغو، محدودیت، مخالفت) با نوشتن به
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>، و همچنین طرح شکایت
+        به مقام نظارتی صالح (در ایتالیا، ضامن حفاظت از داده ها
+        شخصی).
+      </p>
+<h2> 8. به روز رسانی اطلاعات</h2>
+<p>
+        هر گونه تغییر در این اطلاعات در این صفحه و در منتشر خواهد شد
+        مخزن عمومی، به روز رسانی تاریخ «آخرین به روز رسانی» در هدر.
+      </p>
+    </article>
+
+    <article data-lang="mr" lang="mr" dir="ltr">
+<p class="meta">
+        शेवटचे अपडेट: नोव्हेंबर 27, 2026 · मालक आणि विकासक: <strong>Alex Mollica</strong>.
+      </p>
+<h2>1. डेटा, स्थानिक आर्किटेक्चर आणि स्कोप</h2>
+<p>
+        KeePassMobile हे KeePass डेटाबेससाठी ऑफलाइन-प्रथम, मुक्त-स्रोत संकेतशब्द व्यवस्थापक आहे
+        (<code>.kdbx</code>), सध्या Android साठी वितरीत केले जाते. येथे खाते आवश्यक नाही
+        विकसक विकसक केंद्रीय सर्व्हर व्यवस्थापित करत नाही, डेटाबेस किंवा डेटा प्राप्त करत नाही
+        पासवर्ड आणि त्यांच्या सामग्रीमध्ये प्रवेश नाही. ॲपमध्ये टेलीमेट्री, विश्लेषणे,
+        जाहिरात, ट्रॅकिंग किंवा रिमोट क्रॅश रिपोर्टिंग सेवा आणि विक्री होत नाही
+        वैयक्तिक डेटा.
+      </p>
+<p>
+        डेटाबेस डिस्कवर एनक्रिप्टेड संग्रहित केले जातात; सामग्री केवळ मेमरीमध्ये डिक्रिप्ट केली जाते
+        वापर दरम्यान. मुख्य फायली वापरकर्त्याद्वारे निवडल्या जातात. प्राधान्ये, फाइल संदर्भ
+        विश्वसनीय सर्व्हरवरील अलीकडील आणि फिंगरप्रिंट डिव्हाइसवर राहतात. सक्षम असल्यास, कॅशे
+        ऑफलाइन वापरासाठी आणि प्रलंबित सुधारणांसाठी रिमोट डेटाबेसच्या एनक्रिप्टेड प्रती ठेवते
+        सिंक्रोनाइझेशन
+      </p>
+<p>
+        WebDAV/SFTP क्रेडेन्शियल ऑपरेटिंग सिस्टमच्या सुरक्षित स्टोरेजमध्ये सेव्ह केले जातात
+        (अँड्रॉइड कीस्टोर / iOS कीचेन डिव्हाइससाठी स्थानिक) वापरकर्त्याने निवडल्यासच
+        त्यांना लक्षात ठेवा; अन्यथा ते फक्त सत्रातच राहतात. अनलॉक करण्यासाठी व्युत्पन्न की
+        बायोमेट्रिक सिस्टमच्या सुरक्षित संग्रहाद्वारे संरक्षित आहे. सक्षम असल्यास, चा इतिहास
+        कॉपी केलेले पासवर्ड फक्त 15 अभिज्ञापकांपर्यंत (UUID) नोंदी ठेवतात.
+        स्थानिक सुरक्षित, कधीही साधा मजकूर पासवर्ड नाही; हे अभिज्ञापक नोंदींमध्ये सोडवले जातात
+        जेव्हा डेटाबेस अनलॉक केला जातो आणि ॲपमधून हटविला जाऊ शकतो तेव्हाच.
+      </p>
+<h2>2. स्वयंचलित सिस्टम बॅकअप</h2>
+<p>
+        Android वर, क्लाउडवर स्वयंचलित बॅकअप आणि डिव्हाइस दरम्यान स्वयंचलित हस्तांतरण
+        ॲपच्या खाजगी डेटाचा (प्राधान्ये, एनक्रिप्टेड कॅशे, अलीकडील संदर्भ आणि संग्रहण
+        सुरक्षित) स्पष्टपणे अक्षम केले आहेत (<code>allowBackup="false"</code> आणि नियम
+        सर्व डेटा क्षेत्रांवर अपवर्जन). कोणत्याही बाह्य प्रती, निर्यात केलेल्या फाइल्स किंवा डेटाबेस चालू
+        रिमोट सर्व्हर वापरकर्त्याच्या विशेष नियंत्रणाखाली राहतात.
+      </p>
+<h2>3. नेटवर्क, नोट्स आणि मागणीनुसार शेअरिंग</h2>
+<ul>
+<li>
+          <strong>नेटवर्क कनेक्शन (<code>INTERNET</code>):</strong> फक्त वापरले
+          <strong>WebDAV (केवळ HTTPS)</strong> आणि <strong>SFTP</strong> सर्व्हरवरील ऑपरेशन्ससाठी
+          वापरकर्त्याद्वारे कॉन्फिगर केलेले (ब्राउझिंग, उघडणे, जतन करणे आणि समक्रमित करणे देखील
+          उघडताना आणि जतन करताना स्वयंचलितपणे). ॲप फेविकॉन डाउनलोड करत नाही, क्वेरी करत नाही
+          तडजोड पासवर्ड पडताळणी सेवा आणि स्वयंचलित तपासणी करत नाही
+          अद्यतन वापरकर्त्याने निवडलेल्या सर्व्हरला तांत्रिक कनेक्शन डेटा प्राप्त होतो
+          आवश्यक (उदा. IP पत्ता आणि प्रमाणीकरण क्रेडेन्शियल्स).
+        </li>
+<li>
+          <strong>सिस्टम क्लिपबोर्ड (क्लिपबोर्ड):</strong> पासवर्ड किंवा इतर फील्ड कॉपी करणे आहे
+          वापरकर्त्याद्वारे व्यक्तिचलितपणे सुरू केले. Android वर, कॉपी केलेला डेटा संवेदनशील म्हणून चिन्हांकित केला जातो
+          (<code>EXTRA_IS_SENSITIVE</code>) आणि iOS वर स्थानिक डिव्हाइसपुरते मर्यादित
+          (<code>localOnly</code>); स्वयंचलित साफसफाई नंतर सिस्टमद्वारे शेड्यूल केली जाते
+          वापरकर्ता-कॉन्फिगर केलेले अंतराल आणि डेटाबेस लॉक. जोपर्यंत डेटा राहील
+          क्लिपबोर्डमध्ये, इतर ॲप्स किंवा सिस्टम कीबोर्ड अद्याप त्यानुसार प्रवेश करू शकतात
+          ऑपरेटिंग सिस्टम नियम.
+        </li>
+<li>
+          <strong>संलग्नक आणि प्रतींची निर्यात:</strong> ॲप तात्पुरत्या फाइल्स तयार करत नाही
+          बाह्य ॲप्ससह संलग्नक उघडण्यासाठी कॅशेमध्ये डिक्रिप्ट केले. संलग्नक निर्यात करत आहे
+          द्वारे निवडलेल्या गंतव्यस्थानाकडे वापरकर्त्याद्वारे स्पष्ट कृती केल्यावरच उद्भवते
+          ऑपरेटिंग सिस्टम आणि एनक्रिप्टेड डेटाबेसमधून प्लेन टेक्स्ट कॉपी तयार करते.
+        </li>
+<li>
+          <strong>बाह्य ब्राउझर, फाइल प्रदाता आणि ऑटोफिल:</strong> वापरकर्ता टॅप केल्यावर, ॲप
+          नोंदींचे URL, GitHub रेपॉजिटरी आणि हे बाह्य ब्राउझरमध्ये उघडू शकते
+          माहिती निवडलेल्या फाइल्स निवडलेल्या स्टोरेज प्रदात्यांकडून येऊ शकतात
+          वापरकर्त्याद्वारे. Android ऑटोफिल (<code>BIND_AUTOFILL_SERVICE</code>), जर
+          सिस्टम सेटिंग्जमध्ये वापरकर्त्याद्वारे सक्षम केलेले, निवडलेले क्रेडेन्शियल वितरित करते
+          ऑपरेटिंग सिस्टमद्वारे प्राप्तकर्ता ॲप किंवा साइटवर.
+        </li>
+</ul>
+<h2>4. कॅमेरा, बायोमेट्रिक्स, स्क्रीन आणि इतर परवानग्या</h2>
+<ul>
+<li>
+          <code>CAMERA</code>: गुपितांच्या QR कोडच्या मेमरीमध्ये केवळ स्थानिक स्कॅन
+          TOTP. कोणतेही फोटो किंवा व्हिडिओ रेकॉर्डिंग जतन किंवा बाहेरून पाठवलेले नाहीत. मायक्रोफोन
+          ते वापरले जात नाही.
+        </li>
+<li>
+          <code>USE_BIOMETRIC</code> आणि सिस्टम बायोमेट्रिक प्रमाणीकरण: फक्त यासाठी वापरले
+          Android कीस्टोअर (किंवा iOS कीचेन) द्वारे अनलॉक की स्थानिकरित्या संरक्षित करा. आय
+          बायोमेट्रिक डेटा डिव्हाइसवरील ऑपरेटिंग सिस्टमद्वारे व्यवस्थापित केला जातो, तो कधीही सोडत नाही
+          डिव्हाइस आणि विकसकाद्वारे संकलित, प्राप्त किंवा प्रसारित केले जात नाही.
+        </li>
+<li>
+          <strong>स्क्रीनशॉट आणि पूर्वावलोकन संरक्षण:</strong> मानक प्रकाशन बिल्डमध्ये
+          अँड्रॉइडवर सिस्टम लॉक (<code>FLAG_SECURE</code> आणि कव्हरेज लागू करते
+          iOS वर स्क्रीन) मध्ये स्क्रीनशॉट, रेकॉर्डिंग आणि पूर्वावलोकन सामग्री प्रतिबंधित करण्यासाठी
+          अलीकडील ॲप्स निवडक.
+        </li>
+<li>
+          Android वर <code>HIDE_OVERLAY_WINDOWS</code>: विंडोजपासून स्क्रीनचे संरक्षण करते
+          इतर ॲप्स आच्छादित करणे (टॅपजॅक करणे).
+        </li>
+<li>
+          Android वर <code>ACCESS_NETWORK_STATE</code>: येथून कनेक्शन स्थिती तपासा
+          नेटवर्क घटकांचा भाग.
+        </li>
+<li>
+          Android वर <code>POST_NOTIFICATIONS</code>: स्थानिक खुले डेटाबेस सूचना आणि क्रिया
+          नोंदींच्या कोणत्याही सामग्रीशिवाय द्रुत लॉक.
+        </li>
+</ul>
+<h2>5. स्टोरेज, हटवणे आणि समर्थन</h2>
+<p>
+        खाजगी ॲप डेटा काढला किंवा अनइंस्टॉल करेपर्यंत तुमच्या डिव्हाइसवर राहील.
+        ॲप फंक्शन्समधून तुम्ही बायोमेट्रिक अनलॉकिंग निष्क्रिय करू शकता, अलीकडील काढून टाकू शकता,
+        कॉपी केलेल्या पासवर्डचा इतिहास साफ करा आणि रिमोट कॅशे साफ करा. ए काढा
+        अलीकडील सामान्य डेटाबेस मूळ फाइल किंवा दूरस्थ प्रती हटवत नाही; द
+        खाजगी डेमो डेटाबेस त्याऐवजी काढून टाकल्यावर हटविला जातो. विस्थापित करणे काढून टाकते
+        Android खाजगी जागा, परंतु रिमोट सर्व्हरवरील बाह्य फायली किंवा प्रती नाहीत.
+      </p>
+<p>
+        विनंत्या ईमेलद्वारे <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> वर पाठवल्या जातात
+        फक्त व्यवस्थापित करण्यासाठी आणि विनंतीला प्रतिसाद देण्यासाठी आवश्यक वेळेसाठी ठेवल्या जातात, वगळता
+        कायदेशीर दायित्वे किंवा इच्छुक पक्ष रद्द करण्याची विनंती. अहवाल उघडतात
+        नियमांनुसार काढून टाकेपर्यंत GitHub सार्वजनिक भांडारावर दृश्यमान राहते
+        प्लॅटफॉर्म च्या.
+      </p>
+<h2>6. किरकोळ</h2>
+<p>
+        ॲप 14 वर्षांपेक्षा कमी वयाच्या मुलांसाठी (किंवा कायद्यानुसार आवश्यक किमान वय) नाही
+        लागू) आणि विकासक जाणूनबुजून अल्पवयीन मुलांकडून वैयक्तिक डेटा गोळा करत नाही.
+      </p>
+<h2>7. मालक, कायदेशीर आधार, तृतीय पक्ष पुरवठादार आणि अधिकार (GDPR)</h2>
+<p>
+        <strong>डेटा कंट्रोलर:</strong> ॲलेक्स मोलिका — ईमेल:
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> — भांडार:
+        <a href="https://github.com/Al3x1n0/KeePassMobile" target="_blank" rel="noopener noreferrer">https://github.com/Al3x1n0/KeePassMobile</a>.
+      </p>
+<p>
+        <strong>कायदेशीर आधार आणि तृतीय पक्ष पुरवठादार:</strong> पाठवलेला कोणताही डेटा
+        वापरकर्त्याद्वारे स्वेच्छेने ईमेलद्वारे किंवा GitHub वरील अहवालांवर प्रक्रिया केली जाते
+        तांत्रिक सहाय्य प्रदान करणे किंवा गोपनीयतेवरील विनंत्यांना प्रतिसाद देणे (कला. 6, परि. 1,
+        प्रकाश ईयू नियमन 2016/679 चे b आणि f). कम्युनिकेशन्सवर अवलंबून असतात
+        <strong>Google LLC (Gmail)</strong> आणि <strong>GitHub, Inc.</strong>, जे प्रक्रिया करू शकतात.
+        संबंधित माहितीनुसार युरोपियन आर्थिक क्षेत्राबाहेरील डेटा देखील
+        गोपनीयता आणि लागू हमी. GitHub वरील समस्या सार्वजनिक आहेत: पासवर्ड टाकू नका,
+        डेटाबेस, TOTP रहस्ये किंवा संवेदनशील डेटा.
+      </p>
+<p>
+        <strong>स्वारस्य पक्षाचे अधिकार:</strong> चॅनेलद्वारे पाठवलेल्या डेटापुरते मर्यादित
+        समर्थन, तुम्ही लेखांद्वारे प्रदान केलेल्या अधिकारांचा वापर करू शकता. 15-22 GDPR (प्रवेश,
+        सुधारणे, रद्द करणे, मर्यादा, विरोध) यांना पत्र लिहून
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>, तसेच तक्रार नोंदवा
+        सक्षम पर्यवेक्षी प्राधिकरणाकडे (इटलीमध्ये, डेटा संरक्षण हमीदार
+        वैयक्तिक).
+      </p>
+<h2>8. माहिती अद्यतने</h2>
+<p>
+        या माहितीतील कोणतेही बदल या पृष्ठावर आणि मध्ये प्रकाशित केले जातील
+        सार्वजनिक भांडार, शीर्षलेखातील «अंतिम अद्यतनित» तारीख अद्यतनित करत आहे.
+      </p>
+    </article>
+
+    <article data-lang="hi" lang="hi" dir="ltr">
+<p class="meta">
+        अंतिम अपडेट: 27 नवंबर, 2026 · मालिक और डेवलपर: <strong>एलेक्स मोलिका</strong>।
+      </p>
+<h2>1. डेटा, स्थानीय वास्तुकला और दायरा</h2>
+<p>
+        KeePassMobile, KeePass डेटाबेस के लिए एक ऑफ़लाइन-प्रथम, ओपन-सोर्स पासवर्ड मैनेजर है
+        (<code>.kdbx</code>), वर्तमान में Android के लिए वितरित किया गया है। पर किसी खाते की आवश्यकता नहीं है
+        डेवलपर. डेवलपर केंद्रीय सर्वर का प्रबंधन नहीं करता है, डेटाबेस या डेटा प्राप्त नहीं करता है
+        पासवर्ड और उनकी सामग्री तक पहुंच नहीं है। ऐप में टेलीमेट्री, एनालिटिक्स, शामिल नहीं है
+        विज्ञापन, ट्रैकिंग, या रिमोट क्रैश रिपोर्टिंग सेवाएँ और बिक्री नहीं करता है
+        व्यक्तिगत डेटा.
+      </p>
+<p>
+        डेटाबेस को डिस्क पर एन्क्रिप्टेड रूप में संग्रहीत किया जाता है; सामग्री केवल मेमोरी में डिक्रिप्ट की जाती है
+        उपयोग के दौरान. मुख्य फ़ाइलें उपयोगकर्ता द्वारा चुनी जाती हैं। प्राथमिकताएँ, फ़ाइल संदर्भ
+        विश्वसनीय सर्वर के हालिया और फ़िंगरप्रिंट डिवाइस पर बने रहते हैं। यदि सक्षम है, तो कैश
+        रिमोट ऑफ़लाइन उपयोग और लंबित संशोधनों के लिए डेटाबेस की एन्क्रिप्टेड प्रतियां बनाए रखता है
+        तुल्यकालन.
+      </p>
+<p>
+        WebDAV/SFTP क्रेडेंशियल ऑपरेटिंग सिस्टम के सुरक्षित स्टोरेज में सहेजे जाते हैं
+        (एंड्रॉइड कीस्टोर/आईओएस किचेन लोकल टू डिवाइस) केवल तभी जब उपयोगकर्ता चाहे
+        उन्हें याद रखें; अन्यथा वे सिर्फ सत्र में ही बने रहते हैं। अनलॉक करने के लिए व्युत्पन्न कुंजी
+        बायोमेट्रिक सिस्टम के सुरक्षित संग्रह द्वारा संरक्षित है। यदि सक्षम किया गया है, तो इसका इतिहास
+        कॉपी किए गए पासवर्ड संग्रह में प्रविष्टियों के केवल 15 पहचानकर्ता (यूयूआईडी) तक ही बरकरार रहते हैं
+        स्थानीय सुरक्षित, कभी भी सादा टेक्स्ट पासवर्ड नहीं; इन पहचानकर्ताओं को प्रविष्टियों में हल किया जाता है
+        केवल तभी जब डेटाबेस अनलॉक हो और ऐप से हटाया जा सके।
+      </p>
+<h2>2. स्वचालित सिस्टम बैकअप</h2>
+<p>
+        एंड्रॉइड पर, क्लाउड पर स्वचालित बैकअप और उपकरणों के बीच स्वचालित स्थानांतरण
+        ऐप के निजी डेटा (प्राथमिकताएं, एन्क्रिप्टेड कैश, हालिया संदर्भ और संग्रह
+        सुरक्षित) स्पष्ट रूप से अक्षम हैं (<code>allowBackup="false"</code> और नियम
+        सभी डेटा क्षेत्रों पर बहिष्करण)। कोई भी बाहरी प्रतिलिपियाँ, निर्यात की गई फ़ाइलें या डेटाबेस
+        रिमोट सर्वर उपयोगकर्ता के विशेष नियंत्रण में रहते हैं।
+      </p>
+<h2>3. नेटवर्क, नोट्स और मांग पर साझा करना</h2>
+<ul>
+<li>
+          <strong>नेटवर्क कनेक्शन (<code>INTERNET</code>):</strong> विशेष रूप से उपयोग किया जाता है
+          <strong>WebDAV (केवल HTTPS)</strong> और <strong>SFTP</strong> सर्वर पर संचालन के लिए
+          उपयोगकर्ता द्वारा कॉन्फ़िगर किया गया (ब्राउज़ करना, खोलना, सहेजना और सिंक करना भी)।
+          खोलते और सहेजते समय स्वचालित रूप से)। ऐप फ़ेविकॉन डाउनलोड नहीं करता है, यह क्वेरी नहीं करता है
+          पासवर्ड सत्यापन सेवाओं से समझौता किया गया और स्वचालित जाँच नहीं की गई
+          अद्यतन. उपयोगकर्ता द्वारा चुना गया सर्वर तकनीकी कनेक्शन डेटा प्राप्त करता है
+          आवश्यक (जैसे आईपी पता और प्रमाणीकरण क्रेडेंशियल)।
+        </li>
+<li>
+          <strong>सिस्टम क्लिपबोर्ड (क्लिपबोर्ड):</strong> पासवर्ड या अन्य फ़ील्ड की प्रतिलिपि बनाना है
+          उपयोगकर्ता द्वारा मैन्युअल रूप से प्रारंभ किया गया. एंड्रॉइड पर, कॉपी किया गया डेटा संवेदनशील के रूप में चिह्नित किया गया है
+          (<code>EXTRA_IS_SENSITIVE</code>) और iOS पर स्थानीय डिवाइस तक सीमित है
+          (<code>localOnly</code>); बाद में सिस्टम द्वारा स्वचालित सफाई निर्धारित की जाती है
+          उपयोगकर्ता द्वारा कॉन्फ़िगर किया गया अंतराल और डेटाबेस लॉक। जब तक डेटा रहेगा
+          क्लिपबोर्ड में, अन्य ऐप्स या सिस्टम कीबोर्ड अभी भी इसके अनुसार इसे एक्सेस कर सकते हैं
+          ऑपरेटिंग सिस्टम नियम.
+        </li>
+<li>
+          <strong>अटैचमेंट और प्रतियों का निर्यात:</strong> ऐप अस्थायी फ़ाइलें नहीं बनाता है
+          बाहरी ऐप्स के साथ अटैचमेंट खोलने के लिए कैश में डिक्रिप्ट किया गया। अनुलग्नक निर्यात करना
+          के माध्यम से चुने गए गंतव्य के प्रति उपयोगकर्ता द्वारा स्पष्ट कार्रवाई पर ही होता है
+          ऑपरेटिंग सिस्टम और एन्क्रिप्टेड डेटाबेस से एक प्लेनटेक्स्ट कॉपी तैयार करता है।
+        </li>
+<li>
+          <strong>बाहरी ब्राउज़र, फ़ाइल प्रदाता और ऑटोफ़िल:</strong> उपयोगकर्ता टैप पर, ऐप
+          प्रविष्टियों के URL, GitHub रिपॉजिटरी और इसे बाहरी ब्राउज़र में खोल सकते हैं
+          जानकारी. चयनित फ़ाइलें चयनित संग्रहण प्रदाताओं से आ सकती हैं
+          उपयोगकर्ता द्वारा. एंड्रॉइड ऑटोफिल (<code>BIND_AUTOFILL_SERVICE</code>), यदि
+          सिस्टम सेटिंग्स में उपयोगकर्ता द्वारा सक्षम किया गया, चयनित क्रेडेंशियल वितरित करता है
+          ऑपरेटिंग सिस्टम के माध्यम से प्राप्तकर्ता ऐप या साइट पर।
+        </li>
+</ul>
+<h2>4. कैमरा, बायोमेट्रिक्स, स्क्रीन और अन्य अनुमतियाँ</h2>
+<ul>
+<li>
+          <code>CAMERA</code>: रहस्यों के क्यूआर कोड की स्मृति में विशेष रूप से स्थानीय स्कैन
+          टीओटीपी. कोई भी फ़ोटो या वीडियो रिकॉर्डिंग सहेजी या बाहरी रूप से नहीं भेजी जाती है। माइक्रोफोन
+          इसका उपयोग नहीं किया जाता है.
+        </li>
+<li>
+          <code>USE_BIOMETRIC</code> और सिस्टम बायोमेट्रिक प्रमाणीकरण: के लिए ही उपयोग किया जाता है
+          एंड्रॉइड कीस्टोर (या आईओएस किचेन) के माध्यम से अनलॉक कुंजी को स्थानीय रूप से सुरक्षित रखें। मैं
+          बायोमेट्रिक डेटा को डिवाइस पर ऑपरेटिंग सिस्टम द्वारा प्रबंधित किया जाता है, यह इसे कभी नहीं छोड़ता है
+          डिवाइस और डेवलपर द्वारा एकत्र, प्राप्त या प्रसारित नहीं किया जाता है।
+        </li>
+<li>
+          <strong>स्क्रीनशॉट और पूर्वावलोकन सुरक्षा:</strong> मानक रिलीज़ बिल्ड में
+          ऐप एंड्रॉइड पर सिस्टम लॉक (<code>FLAG_SECURE</code>) लागू करता है और इसका कवरेज करता है
+          आईओएस पर स्क्रीन) में स्क्रीनशॉट, रिकॉर्डिंग और पूर्वावलोकन सामग्री को रोकने के लिए
+          हाल के ऐप्स चयनकर्ता।
+        </li>
+<li>
+          एंड्रॉइड पर <code>HIDE_OVERLAY_WINDOWS</code>: स्क्रीन को विंडोज़ से बचाता है
+          अन्य ऐप्स को ओवरले करना (टैपजैकिंग)।
+        </li>
+<li>
+          एंड्रॉइड पर <code>ACCESS_NETWORK_STATE</code>: से कनेक्शन स्थिति जांचें
+          नेटवर्क घटकों का हिस्सा.
+        </li>
+<li>
+          एंड्रॉइड पर <code>POST_NOTIFICATIONS</code>: स्थानीय ओपन डेटाबेस अधिसूचना और क्रियाएं
+          प्रविष्टियों की किसी भी सामग्री के बिना त्वरित लॉक।
+        </li>
+</ul>
+<h2>5. भंडारण, विलोपन और समर्थन</h2>
+<p>
+        निजी ऐप डेटा हटाए जाने या अनइंस्टॉल होने तक आपके डिवाइस पर रहता है।
+        ऐप फ़ंक्शंस से आप बायोमेट्रिक अनलॉकिंग को निष्क्रिय कर सकते हैं, हाल के अनलॉकिंग को हटा सकते हैं,
+        कॉपी किए गए पासवर्ड का इतिहास साफ़ करें और रिमोट कैश साफ़ करें। ए हटाओ
+        हाल का सामान्य डेटाबेस मूल फ़ाइल या दूरस्थ प्रतियों को नहीं हटाता है; द
+        हटाए जाने पर निजी डेमो डेटाबेस हटा दिया जाता है। अनइंस्टॉल करने से हटा दिया जाता है
+        Android निजी स्थान, लेकिन दूरस्थ सर्वर पर बाहरी फ़ाइलें या प्रतिलिपियाँ नहीं।
+      </p>
+<p>
+        अनुरोध ईमेल के माध्यम से <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> पर भेजे गए
+        केवल अनुरोध को प्रबंधित करने और उसका जवाब देने के लिए आवश्यक समय के लिए ही रखा जाता है, सिवाय इसके
+        कानूनी दायित्व या इच्छुक पार्टी को रद्द करने का अनुरोध। रिपोर्टें खुलती हैं
+        नियमों के अनुसार हटाए जाने तक GitHub सार्वजनिक रिपॉजिटरी पर दृश्यमान रहता है
+        मंच का.
+      </p>
+<h2>6. लघु</h2>
+<p>
+        ऐप का उद्देश्य 14 वर्ष से कम उम्र (या कानून द्वारा आवश्यक न्यूनतम आयु) से कम उम्र के बच्चों के लिए नहीं है
+        लागू) और डेवलपर जानबूझकर नाबालिगों से व्यक्तिगत डेटा एकत्र नहीं करता है।
+      </p>
+<h2>7. मालिक, कानूनी आधार, तीसरे पक्ष के आपूर्तिकर्ता और अधिकार (जीडीपीआर)</h2>
+<p>
+        <strong>डेटा नियंत्रक:</strong> एलेक्स मोलिका - ईमेल:
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> — रिपॉजिटरी:
+        <a href="https://github.com/Al3x1n0/KeePassMobile" target="_blank" rel="noopener noreferrer">https://github.com/Al3x1n0/KeePassMobile</a>।
+      </p>
+<p>
+        <strong>कानूनी आधार और तृतीय पक्ष आपूर्तिकर्ता:</strong> भेजा गया कोई भी डेटा
+        उपयोगकर्ता द्वारा ईमेल के माध्यम से स्वेच्छा से या GitHub पर रिपोर्ट पर ही कार्रवाई की जाती है
+        तकनीकी सहायता प्रदान करने या गोपनीयता पर अनुरोधों का जवाब देने का उद्देश्य (अनुच्छेद 6, पैरा 1,
+        लिट. ईयू विनियमन 2016/679 के बी और एफ)। संचार पर भरोसा करते हैं
+        <strong>Google LLC (Gmail)</strong> और <strong>GitHub, Inc.</strong>, जो प्रक्रिया कर सकते हैं
+        संबंधित जानकारी के अनुसार डेटा यूरोपीय आर्थिक क्षेत्र के बाहर भी है
+        गोपनीयता और लागू गारंटी। GitHub पर मुद्दे सार्वजनिक हैं: पासवर्ड दर्ज न करें,
+        डेटाबेस, टीओटीपी रहस्य या संवेदनशील डेटा।
+      </p>
+<p>
+        <strong>इच्छुक पक्ष के अधिकार:</strong> चैनलों के माध्यम से भेजे गए डेटा तक सीमित हैं
+        समर्थन, आप लेखों द्वारा प्रदत्त अधिकारों का प्रयोग कर सकते हैं। 15-22 जीडीपीआर (एक्सेस,
+        सुधार, रद्दीकरण, परिसीमन, विरोध) को लिखकर
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>, साथ ही शिकायत दर्ज करें
+        सक्षम पर्यवेक्षी प्राधिकारी (इटली में, डेटा सुरक्षा गारंटर) को
+        व्यक्तिगत)।
+      </p>
+<h2>8. सूचना अद्यतन</h2>
+<p>
+        इस जानकारी में कोई भी बदलाव इस पेज और पर प्रकाशित किया जाएगा
+        सार्वजनिक रिपॉजिटरी, हेडर में "अंतिम अद्यतन" तिथि को अपडेट कर रही है।
+      </p>
+    </article>
+
+    <article data-lang="bn" lang="bn" dir="ltr">
+<p class="meta">
+        শেষ আপডেট: নভেম্বর 27, 2026 · মালিক এবং বিকাশকারী: <strong>Alex Mollica</strong>।
+      </p>
+<h2>1. ডেটা, স্থানীয় আর্কিটেকচার এবং সুযোগ</h2>
+<p>
+        KeePassMobile হল একটি অফলাইন-প্রথম, KeePass ডাটাবেসের জন্য ওপেন সোর্স পাসওয়ার্ড ম্যানেজার
+        (<code>.kdbx</code>), বর্তমানে Android এর জন্য বিতরণ করা হয়েছে। এ একটি অ্যাকাউন্ট প্রয়োজন হয় না
+        বিকাশকারী বিকাশকারী কেন্দ্রীয় সার্ভারগুলি পরিচালনা করে না, ডেটাবেস বা ডেটা গ্রহণ করে না
+        পাসওয়ার্ড এবং তাদের বিষয়বস্তু অ্যাক্সেস নেই. অ্যাপটিতে টেলিমেট্রি, বিশ্লেষণ,
+        বিজ্ঞাপন, ট্র্যাকিং, বা দূরবর্তী ক্র্যাশ রিপোর্টিং পরিষেবা এবং বিক্রি করে না
+        ব্যক্তিগত তথ্য।
+      </p>
+<p>
+        ডাটাবেস ডিস্কে এনক্রিপ্ট করা হয়; বিষয়বস্তু শুধুমাত্র মেমরি ডিক্রিপ্ট করা হয়
+        ব্যবহারের সময়। মূল ফাইল ব্যবহারকারী দ্বারা নির্বাচিত হয়. পছন্দ, ফাইল রেফারেন্স
+        বিশ্বস্ত সার্ভার থেকে সাম্প্রতিক এবং আঙ্গুলের ছাপ ডিভাইসে থেকে যায়। সক্ষম হলে, ক্যাশে
+        রিমোট অফলাইন ব্যবহার এবং মুলতুবি পরিবর্তনের জন্য ডাটাবেসের এনক্রিপ্ট করা কপিগুলি বজায় রাখে
+        সিঙ্ক্রোনাইজেশন
+      </p>
+<p>
+        WebDAV/SFTP শংসাপত্রগুলি অপারেটিং সিস্টেমের সুরক্ষিত সঞ্চয়স্থানে সংরক্ষিত হয়৷
+        (অ্যান্ড্রয়েড কীস্টোর / আইওএস কীচেন ডিভাইসে স্থানীয়) শুধুমাত্র ব্যবহারকারী পছন্দ করলে
+        তাদের মনে রাখবেন; অন্যথায় তারা শুধু অধিবেশনে থাকে। আনলক করার জন্য প্রাপ্ত কী
+        বায়োমেট্রিক সিস্টেমের সুরক্ষিত সংরক্ষণাগার দ্বারা সুরক্ষিত। সক্ষম হলে, এর ইতিহাস
+        কপি করা পাসওয়ার্ড শুধুমাত্র সংরক্ষণাগারে 15টি শনাক্তকারী (UUID) পর্যন্ত এন্ট্রি রাখে
+        স্থানীয় সুরক্ষিত, কখনও প্লেইন টেক্সট পাসওয়ার্ড নয়; এই শনাক্তকারী এন্ট্রি মধ্যে সমাধান করা হয়
+        শুধুমাত্র যখন ডাটাবেস আনলক করা হয় এবং অ্যাপ থেকে মুছে ফেলা যায়।
+      </p>
+<h2>2. স্বয়ংক্রিয় সিস্টেম ব্যাকআপ</h2>
+<p>
+        অ্যান্ড্রয়েডে, ক্লাউডে স্বয়ংক্রিয় ব্যাকআপ এবং ডিভাইসগুলির মধ্যে স্বয়ংক্রিয় স্থানান্তর
+        অ্যাপের ব্যক্তিগত ডেটার (পছন্দ, এনক্রিপ্ট করা ক্যাশে, সাম্প্রতিক রেফারেন্স এবং সংরক্ষণাগার
+        নিরাপদ) স্পষ্টভাবে অক্ষম (<code>allowBackup="false"</code> এবং নিয়ম
+        সমস্ত ডেটা এলাকায় বর্জন)। যেকোন বাহ্যিক কপি, রপ্তানিকৃত ফাইল বা ডাটাবেস অন
+        রিমোট সার্ভারগুলি ব্যবহারকারীর একচেটিয়া নিয়ন্ত্রণে থাকে।
+      </p>
+<h2>3. চাহিদা অনুযায়ী নেটওয়ার্ক, নোট এবং শেয়ারিং</h2>
+<ul>
+<li>
+          <strong>নেটওয়ার্ক সংযোগ (<code>INTERNET</code>):</strong> একচেটিয়াভাবে ব্যবহৃত
+          <strong>WebDAV (শুধুমাত্র HTTPS)</strong> এবং <strong>SFTP</strong> সার্ভারে অপারেশনের জন্য
+          ব্যবহারকারীর দ্বারা কনফিগার করা (ব্রাউজিং, খোলা, সংরক্ষণ এবং সিঙ্ক করাও
+          খোলা এবং সংরক্ষণ করার সময় স্বয়ংক্রিয়ভাবে)। অ্যাপটি ফেভিকন ডাউনলোড করে না, এটি কোয়েরি করে না
+          আপস করা পাসওয়ার্ড যাচাইকরণ পরিষেবা এবং স্বয়ংক্রিয় চেক করা হয় না
+          আপডেট ব্যবহারকারীর দ্বারা নির্বাচিত সার্ভার প্রযুক্তিগত সংযোগ ডেটা গ্রহণ করে
+          প্রয়োজনীয় (যেমন আইপি ঠিকানা এবং প্রমাণীকরণ শংসাপত্র)।
+        </li>
+<li>
+          <strong>সিস্টেম ক্লিপবোর্ড (ক্লিপবোর্ড):</strong> পাসওয়ার্ড বা অন্যান্য ক্ষেত্র কপি করা
+          ব্যবহারকারী দ্বারা ম্যানুয়ালি শুরু. অ্যান্ড্রয়েডে, কপি করা ডেটা সংবেদনশীল হিসেবে চিহ্নিত করা হয়
+          (<code>EXTRA_IS_SENSITIVE</code>) এবং iOS-এ স্থানীয় ডিভাইসে সীমাবদ্ধ
+          (<code>localOnly</code>); স্বয়ংক্রিয় পরিচ্ছন্নতার পরে সিস্টেম দ্বারা নির্ধারিত হয়
+          ব্যবহারকারী-কনফিগার করা ব্যবধান এবং ডাটাবেস লক। যতক্ষণ ডেটা থাকবে
+          ক্লিপবোর্ডে, অন্যান্য অ্যাপস বা সিস্টেম কীবোর্ড এখনও এটি অ্যাক্সেস করতে পারে
+          অপারেটিং সিস্টেমের নিয়ম।
+        </li>
+<li>
+          <strong>সংযুক্তি এবং অনুলিপি রপ্তানি:</strong> অ্যাপটি অস্থায়ী ফাইল তৈরি করে না
+          বাহ্যিক অ্যাপ্লিকেশনগুলির সাথে সংযুক্তিগুলি খুলতে ক্যাশে ডিক্রিপ্ট করা হয়েছে৷ একটি সংযুক্তি রপ্তানি করা হচ্ছে
+          এর মাধ্যমে নির্বাচিত গন্তব্যের দিকে ব্যবহারকারীর দ্বারা সুস্পষ্ট পদক্ষেপের পরেই ঘটে
+          অপারেটিং সিস্টেম এবং এনক্রিপ্ট করা ডাটাবেস থেকে একটি প্লেইনটেক্সট কপি তৈরি করে।
+        </li>
+<li>
+          <strong>বাহ্যিক ব্রাউজার, ফাইল প্রদানকারী এবং অটোফিল:</strong> ব্যবহারকারী ট্যাপ করার সময়, অ্যাপ
+          এন্ট্রিগুলির URL, GitHub সংগ্রহস্থল এবং এটি বহিরাগত ব্রাউজারে খুলতে পারে
+          তথ্য নির্বাচিত ফাইলগুলি নির্বাচিত স্টোরেজ প্রদানকারীদের থেকে আসতে পারে
+          ব্যবহারকারী দ্বারা। অ্যান্ড্রয়েড অটোফিল (<code>BIND_AUTOFILL_SERVICE</code>), যদি
+          সিস্টেম সেটিংসে ব্যবহারকারী দ্বারা সক্ষম করা হয়েছে, নির্বাচিত শংসাপত্রগুলি সরবরাহ করে
+          অপারেটিং সিস্টেমের মাধ্যমে প্রাপকের অ্যাপ বা সাইটে।
+        </li>
+</ul>
+<h2>4. ক্যামেরা, বায়োমেট্রিক্স, স্ক্রিন এবং অন্যান্য অনুমতি</h2>
+<ul>
+<li>
+          <code>CAMERA</code>: গোপনীয়তার QR কোডের স্মৃতিতে একচেটিয়াভাবে স্থানীয় স্ক্যান
+          TOTP কোন ছবি বা ভিডিও রেকর্ডিং সংরক্ষিত বা বহিরাগত পাঠানো হয়. মাইক্রোফোন
+          এটা ব্যবহার করা হয় না.
+        </li>
+<li>
+          <code>USE_BIOMETRIC</code> এবং সিস্টেম বায়োমেট্রিক প্রমাণীকরণ: শুধুমাত্র এর জন্য ব্যবহৃত
+          অ্যান্ড্রয়েড কীস্টোর (বা iOS কীচেন) এর মাধ্যমে স্থানীয়ভাবে আনলক কী রক্ষা করুন। আমি
+          বায়োমেট্রিক ডেটা ডিভাইসে অপারেটিং সিস্টেম দ্বারা পরিচালিত হয়, এটি কখনই ছেড়ে যায় না
+          ডিভাইস এবং ডেভেলপার দ্বারা সংগৃহীত, প্রাপ্ত বা প্রেরণ করা হয় না।
+        </li>
+<li>
+          <strong>স্ক্রিনশট এবং পূর্বরূপ সুরক্ষা:</strong> স্ট্যান্ডার্ড রিলিজ বিল্ডে
+          অ্যাপটি সিস্টেম লক প্রয়োগ করে (<code>FLAG_SECURE</code> Android-এ এবং এর কভারেজ
+          আইওএস-এ স্ক্রীন) স্ক্রিনশট, রেকর্ডিং এবং প্রিভিউ কন্টেন্ট প্রতিরোধ করতে
+          সাম্প্রতিক অ্যাপ্লিকেশন নির্বাচক।
+        </li>
+<li>
+          Android এ <code>HIDE_OVERLAY_WINDOWS</code>: উইন্ডোজ থেকে স্ক্রীন রক্ষা করে
+          ওভারলেইং (ট্যাপজ্যাকিং) অন্যান্য অ্যাপ।
+        </li>
+<li>
+          Android-এ <code>ACCESS_NETWORK_STATE</code>: থেকে সংযোগের স্থিতি পরীক্ষা করুন
+          নেটওয়ার্ক উপাদানের অংশ।
+        </li>
+<li>
+          Android এ <code>POST_NOTIFICATIONS</code>: স্থানীয় ওপেন ডাটাবেস বিজ্ঞপ্তি এবং কর্ম
+          এন্ট্রির কোনো বিষয়বস্তু ছাড়াই দ্রুত লক।
+        </li>
+</ul>
+<h2>5. সঞ্চয়স্থান, মুছে ফেলা এবং সমর্থন</h2>
+<p>
+        সরানো বা আনইনস্টল না হওয়া পর্যন্ত ব্যক্তিগত অ্যাপ ডেটা আপনার ডিভাইসে থেকে যায়।
+        অ্যাপ ফাংশনগুলি থেকে আপনি বায়োমেট্রিক আনলকিং নিষ্ক্রিয় করতে পারেন, সাম্প্রতিকগুলি সরাতে পারেন,
+        কপি করা পাসওয়ার্ডের ইতিহাস সাফ করুন এবং দূরবর্তী ক্যাশে সাফ করুন। অপসারণ a
+        সাম্প্রতিক থেকে সাধারণ ডাটাবেস মূল ফাইল বা দূরবর্তী অনুলিপি মুছে দেয় না; দ
+        ব্যক্তিগত ডেমো ডাটাবেস পরিবর্তে অপসারণের পরে মুছে ফেলা হয়। আনইনস্টল অপসারণ
+        অ্যান্ড্রয়েড ব্যক্তিগত স্থান, কিন্তু দূরবর্তী সার্ভারে বহিরাগত ফাইল বা অনুলিপি নয়।
+      </p>
+<p>
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>-এ ইমেলের মাধ্যমে অনুরোধ পাঠানো হয়েছে
+        ব্যতীত শুধুমাত্র অনুরোধের ব্যবস্থাপনা এবং প্রতিক্রিয়া জানাতে প্রয়োজনীয় সময়ের জন্য রাখা হয়
+        আইনি বাধ্যবাধকতা বা আগ্রহী পক্ষ বাতিল করার জন্য অনুরোধ। রিপোর্ট খোলা
+        নিয়ম অনুযায়ী সরানো না হওয়া পর্যন্ত গিটহাব পাবলিক রিপোজিটরিতে দৃশ্যমান থাকে
+        প্ল্যাটফর্মের।
+      </p>
+<h2>6. অপ্রাপ্তবয়স্ক</h2>
+<p>
+        অ্যাপটি 14 বছরের কম বয়সী শিশুদের জন্য নয় (অথবা আইন দ্বারা প্রয়োজনীয় ন্যূনতম বয়স
+        প্রযোজ্য) এবং বিকাশকারী জেনেশুনে অপ্রাপ্তবয়স্কদের কাছ থেকে ব্যক্তিগত তথ্য সংগ্রহ করেন না।
+      </p>
+<h2>7. মালিক, আইনি ভিত্তি, তৃতীয় পক্ষের সরবরাহকারী এবং অধিকার (GDPR)</h2>
+<p>
+        <strong>ডেটা কন্ট্রোলার:</strong> অ্যালেক্স মোলিকা — ইমেল:
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> — সংগ্রহস্থল:
+        <a href="https://github.com/Al3x1n0/KeePassMobile" target="_blank" rel="noopener noreferrer">https://github.com/Al3x1n0/KeePassMobile</a>।
+      </p>
+<p>
+        <strong>আইনি ভিত্তি এবং তৃতীয় পক্ষের সরবরাহকারী:</strong> যে কোনো ডেটা পাঠানো হয়েছে
+        স্বেচ্ছায় ব্যবহারকারীর দ্বারা ইমেলের মাধ্যমে বা GitHub-এ রিপোর্ট শুধুমাত্র প্রক্রিয়া করা হয়
+        প্রযুক্তিগত সহায়তা প্রদান বা গোপনীয়তার অনুরোধে সাড়া দেওয়ার উদ্দেশ্য (আর্ট। 6, প্যার। 1,
+        আলো ইইউ রেগুলেশন 2016/679 এর b এবং f)। যোগাযোগ নির্ভর করে
+        <strong>Google LLC (Gmail)</strong> এবং <strong>GitHub, Inc.</strong>, যা প্রক্রিয়া করতে পারে
+        সম্পর্কিত তথ্য অনুযায়ী ইউরোপীয় অর্থনৈতিক এলাকার বাইরেও ডেটা
+        গোপনীয়তা এবং প্রযোজ্য গ্যারান্টি। গিটহাবের সমস্যাগুলি সর্বজনীন: পাসওয়ার্ড লিখবেন না,
+        ডাটাবেস, TOTP গোপনীয়তা বা সংবেদনশীল তথ্য।
+      </p>
+<p>
+        <strong>আগ্রহী পক্ষের অধিকার:</strong> চ্যানেলের মাধ্যমে পাঠানো ডেটাতে সীমাবদ্ধ
+        সমর্থন, আপনি নিবন্ধ দ্বারা প্রদত্ত অধিকার ব্যবহার করতে পারেন. 15-22 জিডিপিআর (অ্যাক্সেস,
+        সংশোধন, বাতিল, সীমাবদ্ধতা, বিরোধিতা) লিখে
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>, সেইসাথে একটি অভিযোগ দায়ের করুন
+        উপযুক্ত তত্ত্বাবধায়ক কর্তৃপক্ষের কাছে (ইতালিতে, ডেটা সুরক্ষা গ্যারান্টার
+        ব্যক্তিগত)।
+      </p>
+<h2>8. তথ্য আপডেট</h2>
+<p>
+        এই তথ্যের যেকোনো পরিবর্তন এই পৃষ্ঠায় এবং ইন প্রকাশিত হবে
+        পাবলিক রিপোজিটরি, হেডারে «শেষ আপডেট করা» তারিখ আপডেট করা হচ্ছে।
+      </p>
+    </article>
+
+    <article data-lang="zh" lang="zh" dir="ltr">
+<p class="meta">
+        最后更新：2026 年 11 月 27 日 · 所有者和开发商：<strong>Alex Mollica</strong>。
+      </p>
+<h2>1。数据、本地架构和范围</h2>
+<p>
+        KeePassMobile 是一款适用于 KeePass 数据库的离线优先、开源密码管理器
+        (<code>.kdbx</code>)，目前针对 Android 进行分发。不需要帐户
+        开发商。开发者不管理中央服务器，不接收数据库或数据
+        密码，并且无权访问其内容。该应用程序不包括遥测、分析、
+        广告、跟踪或远程崩溃报告服务，并且不出售
+        个人数据。
+      </p>
+<p>
+        数据库加密存储在磁盘上；内容仅在内存中解密
+        使用过程中。关键文件由用户选择。首选项、文件参考
+        最近的指纹和来自受信任服务器的指纹仍保留在设备上。如果启用，则缓存
+        远程维护数据库的加密副本以供离线使用和待修改
+        同步。
+      </p>
+<p>
+        WebDAV/SFTP 凭据保存在操作系统的安全存储中
+        （Android 密钥库/iOS 密钥链位于设备本地）仅当用户选择时
+        记住他们；否则他们只会继续开会。用于解锁的派生密钥
+        生物识别受到系统安全档案的保护。如果启用，则历史记录
+        复制的密码最多仅保留存档中条目的 15 个标识符 (UUID)
+        本地安全、绝不明文的密码；这些标识符被解析为条目
+        仅当数据库解锁并可以从应用程序中删除时。
+      </p>
+<h2>2。自动系统备份</h2>
+<p>
+        在Android上，自动备份到云端并在设备之间自动传输
+        应用程序的私有数据（首选项、加密缓存、最近的引用和存档）
+        safe）被明确禁用（<code>allowBackup="false"</code> 和规则
+        排除所有数据区域）。任何外部副本、导出的文件或数据库
+        远程服务器仍处于用户的独家控制之下。
+      </p>
+<h2>3。按需网络、笔记和分享</h2>
+<ul>
+<li>
+          <strong>网络连接 (<code>INTERNET</code>)：</strong> 专用
+          用于<strong>WebDAV（仅限 HTTPS）</strong> 和 <strong>SFTP</strong> 服务器上的操作
+          由用户配置（浏览、打开、保存和同步）
+          打开和保存时自动）。该应用程序不下载网站图标，也不查询
+          密码验证服务受到损害并且不执行自动检查
+          更新。用户选择的服务器接收技术连接数据
+          必要的（例如 IP 地址和身份验证凭据）。
+        </li>
+<li>
+          <strong>系统剪贴板（Clipboard）：</strong>复制密码或其他字段
+          由用户手动启动。在 Android 上，复制的数据被标记为敏感
+          (<code>EXTRA_IS_SENSITIVE</code>) 且在 iOS 上仅限于本地设备
+          (<code>localOnly</code>);之后由系统安排自动清洁
+          用户配置的间隔和数据库锁定。只要数据还存在
+          在剪贴板中，其他应用程序或系统键盘仍然可以根据
+          操作系统规则。
+        </li>
+<li>
+          <strong>导出附件和副本</strong>：应用程序不会创建临时文件
+          在缓存中解密以使用外部应用程序打开附件。导出附件
+          仅当用户对通过
+          操作系统并从加密数据库中生成明文副本。
+        </li>
+<li>
+          <strong>外部浏览器、文件提供程序和自动填充：</strong>用户点击后，应用程序
+          可以在外部浏览器中打开条目的 URL、GitHub 存储库和 this
+          信息。选定的文件可以来自选定的存储提供商
+          由用户。 Android 自动填充 (<code>BIND_AUTOFILL_SERVICE</code>)，如果
+          由用户在系统设置中启用，提供选定的凭据
+          通过操作系统发送到接收方应用程序或站点。
+        </li>
+</ul>
+<h2>4。摄像头、生物识别、屏幕等权限</h2>
+<ul>
+<li>
+          <code>CAMERA</code>：专门在内存中扫描秘密的二维码
+          托普。不会保存或向外发送任何照片或视频记录。麦克风
+          它没有被使用。
+        </li>
+<li>
+          <code>USE_BIOMETRIC</code> 和系统生物识别身份验证：仅用于
+          通过 Android Keystore（或 iOS Keychain）在本地保护解锁密钥。我
+          生物识别数据由设备上的操作系统管理，永远不会离开设备
+          设备，且不由开发者收集、接收或传输。
+        </li>
+<li>
+          <strong>屏幕截图和预览保护：</strong>在标准发布版本中
+          该应用程序应用系统锁定（Android 上的<code>FLAG_SECURE</code>）并覆盖
+          iOS 上的屏幕），以防止屏幕截图、录制和预览内容
+          最近的应用程序选择器。
+        </li>
+<li>
+          Android 上的 <code>HIDE_OVERLAY_WINDOWS</code>：保护屏幕免受 Windows 影响
+          覆盖（窃听）其他应用程序。
+        </li>
+<li>
+          Android 上的 <code>ACCESS_NETWORK_STATE</code>：检查连接状态
+          网络组件的一部分。
+        </li>
+<li>
+          Android 上的 <code>POST_NOTIFICATIONS</code>：本地打开数据库通知和操作
+          快速锁定，无任何条目内容。
+        </li>
+</ul>
+<h2>5。存储、删除和支持</h2>
+<p>
+        私人应用程序数据将保留在您的设备上，直到被删除或卸载。
+        从应用程序功能中，您可以停用生物识别解锁、删除最近的生物识别解锁、
+        清除复制密码的历史记录并清除远程缓存。删除一个
+        普通数据库从最近开始不会删除原始文件或远程副本；的
+        私有演示数据库在删除时会被删除。卸载删除
+        Android 私有空间，但不是远程服务器上的外部文件或副本。
+      </p>
+<p>
+        通过电子邮件发送请求至 <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>
+        仅在管理和响应请求所需的时间内保留，但
+        法律义务或要求取消相关方。报告开放日期
+        GitHub 在公共存储库上保持可见，直到根据规则删除为止
+        平台的。
+      </p>
+<h2>6。次要</h2>
+<p>
+        该应用程序不针对 14 岁以下（或法律规定的最低年龄）的儿童
+        适用）并且开发者不会故意收集未成年人的个人数据。
+      </p>
+<h2>7。所有者、法律依据、第三方供应商和权利 (GDPR)</h2>
+<p>
+        <strong>数据控制者：</strong> Alex Mollica — 电子邮件：
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> — 存储库：
+        <a href="https://github.com/Al3x1n0/KeePassMobile" target="_blank" rel="noopener noreferrer">https://github.com/Al3x1n0/KeePassMobile</a>。
+      </p>
+<p>
+        <strong>法律依据和第三方供应商</strong>：发送的任何数据
+        仅由用户通过电子邮件自愿或 GitHub 上的报告进行处理
+        提供技术援助或回应隐私请求的目的（第 6 条第 1 款，
+        点燃。欧盟法规 2016/679 的 b 和 f）。通讯依赖
+        <strong>Google LLC (Gmail)</strong> 和 <strong>GitHub, Inc.</strong>，可能会处理
+        根据相关信息，数据也在欧洲经济区之外
+        隐私和适用的保证。 GitHub 上的问题是公开的：不要输入密码，
+        数据库、TOTP 机密或敏感数据。
+      </p>
+<p>
+        <strong>相关方的权利：</strong>仅限于通过渠道发送的数据
+        支持，您可以行使文章所提供的权利。 GDPR 15–22（访问、
+        纠正、取消、限制、反对）通过写信给
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>，以及提出投诉
+        向主管监管机构（在意大利，数据保护担保人
+        个人）。
+      </p>
+<h2>8。信息更新</h2>
+<p>
+        对此信息的任何更改都将发布在此页面和
+        公共存储库，更新标题中的“上次更新”日期。
+      </p>
+    </article>
+
+    <article data-lang="zh-Hant" lang="zh-Hant" dir="ltr">
+<p class="meta">
+        最後更新：2026 年 11 月 27 日 · 所有者和開發人員：<strong>Alex Mollica</strong>。
+      </p>
+<h2>1。資料、本地架構和範圍</h2>
+<p>
+        KeePassMobile 是一款適用於 KeePass 資料庫的離線優先、開源密碼管理器
+        (<code>.kdbx</code>)，目前針對 Android 進行分發。不需要帳戶
+        開發商。開發者不管理中央伺服器，不接收資料庫或數據
+        密碼，並且無權存取其內容。該應用程式不包括遙測、分析、
+        廣告、追蹤或遠端崩潰報告服務，並且不出售
+        個人資料。
+      </p>
+<p>
+        資料庫加密儲存在磁碟上；內容僅在記憶體中解密
+        使用過程中。關鍵文件由使用者選擇。首選項、檔案參考
+        最近的指紋和來自受信任伺服器的指紋仍保留在裝置上。如果啟用，則快取
+        遠端維護資料庫的加密副本以供離線使用和待修改
+        同步。
+      </p>
+<p>
+        WebDAV/SFTP 憑證保存在作業系統的安全儲存中
+        （Android 金鑰庫/iOS 金鑰鏈位於裝置本機）僅當使用者選擇時
+        記住他們；否則他們只會繼續開會。用於解鎖的派生金鑰
+        生物辨識受到系統安全檔案的保護。如果啟用，則歷史記錄
+        複製的密碼最多僅保留存檔中條目的 15 個識別碼 (UUID)
+        本機安全性、絕不明文的密碼；這些識別碼被解析為條目
+        僅當資料庫解鎖並可以從應用程式中刪除時。
+      </p>
+<h2>2。自動系統備份</h2>
+<p>
+        在Android上，自動備份到雲端並在裝置之間自動傳輸
+        應用程式的私有資料（首選項、加密快取、最近的引用和存檔）
+        safe）被明確停用（<code>allowBackup="false"</code> 和規則
+        排除所有數據區域）。任何外部副本、匯出的文件或資料庫
+        遠端伺服器仍處於用戶的獨家控制之下。
+      </p>
+<h2>3。按需網路、筆記和分享</h2>
+<ul>
+<li>
+          <strong>網路連線 (<code>INTERNET</code>)：</strong> 專用
+          用於<strong>WebDAV（僅限 HTTPS）</strong> 和 <strong>SFTP</strong> 伺服器上的操作
+          由使用者配置（瀏覽、開啟、儲存和同步）
+          打開和儲存時自動）。該應用程式不下載網站圖標，也不查詢
+          密碼驗證服務受到損害且不執行自動檢查
+          更新。用戶選擇的伺服器接收技術連接數據
+          必要的（例如 IP 位址和驗證憑證）。
+        </li>
+<li>
+          <strong>系統剪貼簿（Clipboard）：</strong>複製密碼或其他字段
+          由使用者手動啟動。在 Android 上，複製的資料被標記為敏感
+          (<code>EXTRA_IS_SENSITIVE</code>) 且在 iOS 上僅限於本機設備
+          (<code>localOnly</code>);之後由系統安排自動清潔
+          使用者配置的間隔和資料庫鎖定。只要數據還存在
+          在剪貼簿中，其他應用程式或系統鍵盤仍然可以根據
+          作業系統規則。
+        </li>
+<li>
+          <strong>匯出附件和副本</strong>：應用程式不會建立臨時文件
+          在快取中解密以使用外部應用程式開啟附件。導出附件
+          僅當用戶對通過
+          作業系統並從加密資料庫產生明文副本。
+        </li>
+<li>
+          <strong>外部瀏覽器、文件提供者和自動填充：</strong>用戶點擊後，應用程式
+          可以在外部瀏覽器中開啟條目的 URL、GitHub 儲存庫和 this
+          資訊。選定的文件可以來自選定的儲存供應商
+          由用戶。 Android 自動填入 (<code>BIND_AUTOFILL_SERVICE</code>)，如果
+          由使用者在系統設定中啟用，提供選定的憑證
+          透過作業系統傳送到接收方應用程式或網站。
+        </li>
+</ul>
+<h2>4。攝影機、生物辨識、螢幕等權限</h2>
+<ul>
+<li>
+          <code>CAMERA</code>：專門在記憶體中掃描秘密的二維碼
+          托普。不會儲存或向外發送任何照片或影片記錄。麥克風
+          它沒有被使用。
+        </li>
+<li>
+          <code>USE_BIOMETRIC</code> 和系統生物辨識驗證：僅用於
+          透過 Android Keystore（或 iOS Keychain）在本地保護解鎖密鑰。我
+          生物辨識資料由設備上的作業系統管理，永遠不會離開設備
+          設備，且不由開發者收集、接收或傳輸。
+        </li>
+<li>
+          <strong>螢幕截圖與預覽保護：</strong>在標準發布版本中
+          該應用程式應用系統鎖定（Android 上的<code>FLAG_SECURE</code>）並覆蓋
+          iOS 上的螢幕），以防止螢幕截圖、錄製和預覽內容
+          最近的應用程式選擇器。
+        </li>
+<li>
+          Android 上的 <code>HIDE_OVERLAY_WINDOWS</code>：保護畫面免受 Windows 影響
+          覆蓋（竊聽）其他應用程式。
+        </li>
+<li>
+          Android 上的 <code>ACCESS_NETWORK_STATE</code>：檢查連線狀態
+          網路元件的一部分。
+        </li>
+<li>
+          Android 上的 <code>POST_NOTIFICATIONS</code>：本地開啟資料庫通知和操作
+          快速鎖定，無任何條目內容。
+        </li>
+</ul>
+<h2>5。儲存、刪除和支援</h2>
+<p>
+        私人應用程式資料將保留在您的裝置上，直到被刪除或卸載。
+        從應用程式功能中，您可以停用生物辨識解鎖、刪除最近的生物辨識解鎖、
+        清除複製密碼的歷史記錄並清除遠端快取。刪除一個
+        普通資料庫從最近開始不會刪除原始文件或遠端副本；的
+        私有演示資料庫在刪除時會被刪除。解除安裝刪除
+        Android 私有空間，但不是遠端伺服器上的外部檔案或副本。
+      </p>
+<p>
+        透過電子郵件發送請求至 <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>
+        僅在管理和回應請求所需的時間內保留，但
+        法律義務或要求取消相關方。報告開放日期
+        GitHub 在公共儲存庫上保持可見，直到根據規則刪除為止
+        平台的。
+      </p>
+<h2>6。次要</h2>
+<p>
+        該應用程式不針對 14 歲以下（或法律規定的最低年齡）的兒童
+        適用）且開發者不會故意收集未成年人的個人資料。
+      </p>
+<h2>7。所有者、法律依據、第三方供應商和權利 (GDPR)</h2>
+<p>
+        <strong>資料控制者：</strong> Alex Mollica — 電子郵件：
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> — 儲存庫：
+        <a href="https://github.com/Al3x1n0/KeePassMobile" target="_blank" rel="noopener noreferrer">https://github.com/Al3x1n0/KeePassMobile</a>。
+      </p>
+<p>
+        <strong>法律依據和第三方供應商</strong>：發送的任何數據
+        僅由使用者透過電子郵件自願或 GitHub 上的報告進行處理
+        提供技術援助或回應隱私請求的目的（第 6 條第 1 款，
+        點燃。歐盟法規 2016/679 的 b 和 f）。通訊依賴
+        <strong>Google LLC (Gmail)</strong> 和 <strong>GitHub, Inc.</strong>，可能會處理
+        根據相關消息，數據也在歐洲經濟區之外
+        隱私和適用的保證。 GitHub 上的問題是公開的：不要輸入密碼，
+        資料庫、TOTP 機密或敏感資料。
+      </p>
+<p>
+        <strong>相關方的權利：</strong>僅限於透過管道發送的數據
+        支持，您可以行使文章所提供的權利。 GDPR 15–22（訪問、
+        糾正、取消、限制、反對）透過寫信給
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>，並提出申訴
+        向主管監管機構（在義大利，資料保護擔保人
+        個人）。
+      </p>
+<h2>8。資訊更新</h2>
+<p>
+        對此資訊的任何變更都將發佈在此頁面和
+        公共儲存庫，更新標題中的「上次更新」日期。
+      </p>
+    </article>
+
+    <article data-lang="ja" lang="ja" dir="ltr">
+<p class="meta">
+        最終更新日: 2026 年 11 月 27 日 · オーナー兼開発者:<strong>アレックス・ モリカ</strong>。
+      </p>
+<h2>1.データ、ローカル アーキテクチャ、およびスコープ</h2>
+<p>
+        KeePassMobile は、KeePass データベース用のオフラインファーストのオープンソース パスワード マネージャーです
+        (<code>.kdbx</code>)、現在 Android 向けに配布されています。アカウントは必要ありません
+        開発者。開発者は中央サーバーを管理せず、データベースやデータを受け取りません
+        パスワードが設定されており、コンテンツにはアクセスできません。このアプリにはテレメトリ、分析、
+        広告、追跡、またはリモートクラッシュレポートサービスを提供し、販売はしません。
+        個人データ。
+      </p>
+<p>
+        データベースは暗号化されてディスクに保存されます。内容はメモリ内でのみ復号化されます
+        使用中。キーファイルはユーザーによって選択されます。環境設定、ファイル参照
+        信頼されたサーバーからの最近のフィンガープリントがデバイスに残ります。有効にすると、キャッシュ
+        リモートでは、オフライン使用および保留中の変更のためにデータベースの暗号化されたコピーを維持します
+        同期。
+      </p>
+<p>
+        WebDAV/SFTP 認証情報はオペレーティング システムの安全なストレージに保存されます
+        (Android キーストア / iOS キーチェーンはデバイスにローカル) ユーザーが選択した場合のみ
+        それらを思い出してください。それ以外の場合は、セッションのままになります。ロックを解除するための派生キー
+        生体認証はシステムの安全なアーカイブによって保護されています。有効にすると、履歴
+        コピーされたパスワードは、アーカイブ内のエントリの最大 15 個の識別子 (UUID) のみを保持します。
+        ローカルで安全な、決して平文のパスワードではありません。これらの識別子はエントリに解決されます。
+        データベースのロックが解除され、アプリから削除できる場合のみ。
+      </p>
+<h2>2.自動システムバックアップ</h2>
+<p>
+        Androidではクラウドへの自動バックアップとデバイス間の自動転送
+        アプリのプライベートデータ (設定、暗号化されたキャッシュ、最近の参照、アーカイブ)
+        安全）は明示的に無効になっています（<code>allowBackup="false"</code> とルール）
+        すべてのデータ領域で除外されます）。外部コピー、エクスポートされたファイル、またはデータベース
+        リモート サーバーはユーザーの排他的制御下に残ります。
+      </p>
+<h2>3.ネットワーク、メモ、オンデマンド共有</h2>
+<ul>
+<li>
+          <strong>ネットワーク接続 (<code>INTERNET</code>):</strong> 排他的に使用されます
+          <strong>WebDAV (HTTPS のみ)</strong> および <strong>SFTP</strong> サーバーでの操作用
+          ユーザーが設定 (閲覧、開く、保存、同期も)
+          開いて保存するときに自動的に行われます)。アプリはファビコンをダウンロードせず、クエリも行いません
+          侵害されたパスワード検証サービスを提供し、自動チェックを実行しません
+          更新します。ユーザーが選択したサーバーが技術接続データを受信します
+          必要です (例: IP アドレスと認証資格情報)。
+        </li>
+<li>
+          <strong>システム クリップボード (クリップボード):</strong> パスワードやその他のフィールドをコピーすることはできません。
+          ユーザーによって手動で開始されました。 Android では、コピーされたデータは機密データとしてマークされます
+          (<code>EXTRA_IS_SENSITIVE</code>)、iOS ではローカル デバイスに限定されます
+          (<code>localOnly</code>);その後、システムによって自動クリーニングがスケジュールされます
+          ユーザーが構成した間隔とデータベースのロック。データが残る限り
+          クリップボード内では、他のアプリまたはシステム キーボードがアクセスできる可能性があります。
+          オペレーティング システムのルール。
+        </li>
+<li>
+          <strong>添付ファイルとコピーのエクスポート:</strong> アプリは一時ファイルを作成しません
+          外部アプリで添付ファイルを開くためにキャッシュ内で復号化されます。添付ファイルのエクスポート
+          ユーザーが、
+          オペレーティング システムにアクセスし、暗号化されたデータベースから平文のコピーを作成します。
+        </li>
+<li>
+          <strong>外部ブラウザ、ファイル プロバイダー、自動入力:</strong> ユーザーがタップすると、アプリが
+          エントリの URL、GitHub リポジトリ、およびこれを外部ブラウザで開くことができます
+          情報。選択したファイルは、選択したストレージ プロバイダーから取得できます。
+          ユーザーによる。 Android 自動入力 (<code>BIND_AUTOFILL_SERVICE</code>) (場合)
+          システム設定でユーザーによって有効にされ、選択された認証情報が配信されます
+          オペレーティング システム経由で受信者のアプリまたはサイトに送信されます。
+        </li>
+</ul>
+<h2>4.カメラ、生体認証、画面、その他の権限</h2>
+<ul>
+<li>
+          <code>CAMERA</code>: シークレットの QR コードをメモリ内で独占的にローカル スキャンします。
+          トット。写真やビデオ録画は保存されたり、外部に送信されたりすることはありません。マイク
+          使用されていません。
+        </li>
+<li>
+          <code>USE_BIOMETRIC</code> とシステム生体認証: のみに使用されます。
+          Android キーストア (または iOS キーチェーン) を介してローカルでロック解除キーを保護します。私は
+          生体認証データはデバイス上のオペレーティング システムによって管理され、外部に流出することはありません。
+          デバイスに準拠しており、開発者によって収集、受信、送信されることはありません。
+        </li>
+<li>
+          <strong>スクリーンショットとプレビューの保護:</strong> 標準リリース ビルドの場合
+          アプリはシステム ロック (Android では <code>FLAG_SECURE</code>) を適用し、
+          iOS の画面) でスクリーンショット、録画、コンテンツのプレビューを防止します。
+          最近のアプリセレクター。
+        </li>
+<li>
+          Android の <code>HIDE_OVERLAY_WINDOWS</code>: 画面を Windows から保護します
+          他のアプリをオーバーレイ（タップジャック）します。
+        </li>
+<li>
+          Android の <code>ACCESS_NETWORK_STATE</code>: から接続ステータスを確認します。
+          ネットワークコンポーネントの一部。
+        </li>
+<li>
+          Android の <code>POST_NOTIFICATIONS</code>: ローカルで開いているデータベースの通知とアクション
+          エントリの内容を含まないクイック ロック。
+        </li>
+</ul>
+<h2>5.保存、削除、サポート</h2>
+<p>
+        アプリのプライベート データは、削除またはアンインストールされるまでデバイス上に残ります。
+        アプリの機能から、生体認証ロック解除を無効にしたり、最近のものを削除したり、
+        コピーされたパスワードの履歴をクリアし、リモート キャッシュをクリアします。を削除します
+        最近の通常のデータベースは、元のファイルやリモート コピーを削除しません。の
+        プライベート デモ データベースは、削除時に代わりに削除されます。アンインストールすると削除されます
+        Android のプライベート スペースですが、リモート サーバー上の外部ファイルやコピーは対象外です。
+      </p>
+<p>
+        リクエストは電子メールで <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> に送信されます。
+        ただし、リクエストの管理と応答に必要な時間のみ保持されます。
+        法的義務または利害関係人の取消しの要求。レポートは次の日にオープンされます
+        GitHub は、ルールに従って削除されるまでパブリック リポジトリに表示されたままになります
+        プラットフォームの。
+      </p>
+<h2>6.マイナー</h2>
+<p>
+        このアプリは、14 歳（または法律で要求される最低年齢）未満の子供を対象としていません。
+        該当する場合）、開発者は故意に未成年者から個人データを収集しません。
+      </p>
+<h2>7.所有者、法的根拠、サードパーティのサプライヤーおよび権利 (GDPR)</h2>
+<p>
+        <strong>データ管理者:</strong> Alex Mollica — 電子メール:
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> — リポジトリ:
+        <a href="https://github.com/Al3x1n0/KeePassMobile" target="_blank" rel="noopener noreferrer">https://github.com/Al3x1n0/KeePassMobile</a>。
+      </p>
+<p>
+        <strong>法的根拠およびサードパーティのサプライヤー:</strong> 送信されるすべてのデータ
+        ユーザーが電子メールを介して自発的に送信するか、GitHub 上のレポートのみが処理されます
+        技術支援を提供する、またはプライバシーに関する要求に対応する目的 (第 6 条第 1 項)
+        点灯した。 EU 規則 2016/679 の b および f)。コミュニケーションに依存するもの
+        <strong>Google LLC (Gmail)</strong> および <strong>GitHub, Inc.</strong>: 処理を行う場合があります。
+        欧州経済領域外のデータも、それぞれの情報に従って
+        プライバシーと適用される保証。 GitHub の問題は公開されています: パスワードを入力しないでください。
+        データベース、TOTP シークレット、または機密データ。
+      </p>
+<p>
+        <strong>利害関係者の権利:</strong> チャネル経由で送信されるデータに限定されます
+        サポートを利用すると、記事に記載されている権利を行使できます。 15 ～ 22 GDPR (アクセス、
+        修正、キャンセル、制限、異議申し立て）
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> に連絡するとともに、苦情を申し立ててください。
+        管轄監督当局（イタリアではデータ保護保証人）
+        個人的）。
+      </p>
+<h2>8.情報更新</h2>
+<p>
+        この情報に変更があった場合は、このページおよび
+        パブリック リポジトリ。ヘッダーの「最終更新日」を更新します。
+      </p>
+    </article>
+
+    <article data-lang="ko" lang="ko" dir="ltr">
+<p class="meta">
+        최종 업데이트: 2026년 11월 27일 · 소유자 및 개발자: <strong>Alex Mollica</strong>.
+      </p>
+<h2>1. 데이터, 로컬 아키텍처 및 범위</h2>
+<p>
+        KeePassMobile은 KeePass 데이터베이스를 위한 오프라인 우선 오픈 소스 비밀번호 관리자입니다.
+        (<code>.kdbx</code>), 현재 Android용으로 배포됩니다. 계정이 필요하지 않습니다
+        개발자. 개발자는 중앙 서버를 관리하지 않으며 데이터베이스나 데이터를 수신하지 않습니다.
+        비밀번호가 없으며 해당 콘텐츠에 접근할 수 없습니다. 앱에는 원격 측정, 분석,
+        광고, 추적 또는 원격 충돌 보고 서비스를 제공하며 판매하지 않습니다.
+        개인 데이터.
+      </p>
+<p>
+        데이터베이스는 디스크에 암호화되어 저장됩니다. 내용은 메모리에서만 해독됩니다.
+        사용 중. 키 파일은 사용자가 선택합니다. 환경설정, 파일 참조
+        신뢰할 수 있는 서버의 최근 지문과 지문이 기기에 남아 있습니다. 활성화된 경우 캐시는
+        원격은 오프라인 사용 및 보류 중인 수정을 위해 데이터베이스의 암호화된 복사본을 유지 관리합니다.
+        동기화.
+      </p>
+<p>
+        WebDAV/SFTP 자격 증명은 운영 체제의 보안 저장소에 저장됩니다.
+        (Android 키 저장소/기기에 로컬인 iOS 키체인) 사용자가 선택한 경우에만 해당
+        그들을 기억하십시오; 그렇지 않으면 그냥 세션에 머물게 됩니다. 잠금 해제를 위한 파생 키
+        생체 인식은 시스템의 보안 아카이브로 보호됩니다. 활성화된 경우 기록은 다음과 같습니다.
+        복사된 비밀번호는 아카이브 항목의 최대 15개 식별자(UUID)만 유지합니다.
+        로컬 보안, 절대 일반 텍스트 비밀번호가 아닙니다. 이러한 식별자는 항목으로 확인됩니다.
+        데이터베이스가 잠금 해제된 경우에만 앱에서 삭제할 수 있습니다.
+      </p>
+<h2>2. 자동 시스템 백업</h2>
+<p>
+        Android에서는 클라우드에 자동 백업 및 기기 간 자동 전송
+        앱의 개인 데이터(기본 설정, 암호화된 캐시, 최근 참조 및 아카이브)
+        안전)은 명시적으로 비활성화되고(<code>allowBackup="false"</code>) 규칙은
+        모든 데이터 영역에서 제외). 외부 복사본, 내보낸 파일 또는 데이터베이스
+        원격 서버는 사용자의 독점적인 통제하에 있습니다.
+      </p>
+<h2>3. 네트워크, 메모 및 주문형 공유</h2>
+<ul>
+<li>
+          <strong>네트워크 연결(<code>INTERNET</code>):</strong> 독점적으로 사용됨
+          <strong>WebDAV(HTTPS만 해당)</strong> 및 <strong>SFTP</strong> 서버 작업용
+          사용자가 구성한 것(탐색, 열기, 저장 및 동기화도 포함)
+          열고 저장할 때 자동으로). 앱은 파비콘을 다운로드하지 않으며 쿼리도 하지 않습니다.
+          손상된 비밀번호 확인 서비스를 제공하며 자동 확인을 수행하지 않습니다.
+          업데이트. 사용자가 선택한 서버는 기술적 연결 데이터를 수신합니다.
+          필요합니다(예: IP 주소 및 인증 자격 증명).
+        </li>
+<li>
+          <strong>시스템 클립보드(Clipboard):</strong> 비밀번호나 기타 필드를 복사하는 것은
+          사용자가 수동으로 시작했습니다. Android에서는 복사된 데이터가 민감한 데이터로 표시됩니다.
+          (<code>EXTRA_IS_SENSITIVE</code>) 및 iOS에서는 로컬 장치로 제한됩니다.
+          (<code>localOnly</code>); 나중에 시스템에 의해 자동 청소가 예약됩니다.
+          사용자 구성 간격 및 데이터베이스 잠금. 데이터가 남아 있는 한
+          클립보드에서는 다음 정책에 따라 다른 앱이나 시스템 키보드가 계속 액세스할 수 있습니다.
+          운영 체제 규칙.
+        </li>
+<li>
+          <strong>첨부파일 및 사본 내보내기:</strong> 앱이 임시 파일을 생성하지 않습니다.
+          외부 앱으로 첨부 파일을 열려면 캐시에서 암호를 해독해야 합니다. 첨부 파일 내보내기
+          다음을 통해 선택한 목적지를 향한 사용자의 명시적인 행동이 있을 때만 발생합니다.
+          운영 체제를 사용하고 암호화된 데이터베이스에서 일반 텍스트 복사본을 생성합니다.
+        </li>
+<li>
+          <strong>외부 브라우저, 파일 제공자 및 자동 완성:</strong> 사용자가 탭하면 앱이
+          항목의 URL, GitHub 저장소 및 이를 외부 브라우저에서 열 수 있습니다.
+          정보. 선택한 파일은 선택한 저장소 제공업체에서 가져올 수 있습니다.
+          사용자에 의해. Android 자동 완성(<code>BIND_AUTOFILL_SERVICE</code>), 다음과 같은 경우
+          시스템 설정에서 사용자가 활성화하면 선택한 자격 증명이 전달됩니다.
+          운영 체제를 통해 수신자 앱이나 사이트에.
+        </li>
+</ul>
+<h2>4. 카메라, 생체 인식, 화면 및 기타 권한</h2>
+<ul>
+<li>
+          <code>CAMERA</code>: 비밀의 QR 코드를 메모리에서 독점적으로 로컬 스캔
+          TOTP. 사진이나 비디오 녹화물은 저장되거나 외부로 전송되지 않습니다. 마이크
+          그것은 사용되지 않습니다.
+        </li>
+<li>
+          <code>USE_BIOMETRIC</code> 및 시스템 생체 인증: 다음 용도로만 사용됩니다.
+          Android Keystore(또는 iOS Keychain)를 통해 잠금 해제 키를 로컬로 보호합니다. 나는
+          생체 인식 데이터는 장치의 운영 체제에 의해 관리되며 절대 외부로 유출되지 않습니다.
+          장치이며 개발자가 수집, 수신 또는 전송하지 않습니다.
+        </li>
+<li>
+          <strong>스크린샷 및 미리보기 보호:</strong> 표준 릴리스 빌드
+          앱이 Android의 경우 시스템 잠금(<code>FLAG_SECURE</code>)을 적용하고
+          iOS의 화면)에서 스크린샷, 녹화 및 콘텐츠 미리보기를 방지합니다.
+          최근 앱 선택기.
+        </li>
+<li>
+          Android의 <code>HIDE_OVERLAY_WINDOWS</code>: 창으로부터 화면을 보호합니다.
+          다른 앱을 오버레이(탭재킹)합니다.
+        </li>
+<li>
+          Android의 <code>ACCESS_NETWORK_STATE</code>: 다음에서 연결 상태를 확인하세요.
+          네트워크 구성 요소의 일부입니다.
+        </li>
+<li>
+          Android의 <code>POST_NOTIFICATIONS</code>: 로컬 공개 데이터베이스 알림 및 작업
+          항목 내용 없이 빠른 잠금이 가능합니다.
+        </li>
+</ul>
+<h2>5. 저장, 삭제 및 지원</h2>
+<p>
+        비공개 앱 데이터는 제거되거나 제거될 때까지 기기에 남아 있습니다.
+        앱 기능에서 생체 인식 잠금 해제를 비활성화하고, 최근 잠금 해제를 제거하고,
+        복사된 비밀번호 기록을 지우고 원격 캐시를 지웁니다. 제거
+        최근의 일반 데이터베이스는 원본 파일이나 원격 복사본을 삭제하지 않습니다. 는
+        대신 개인 데모 데이터베이스는 제거 시 삭제됩니다. 제거하면 제거됩니다.
+        Android 개인 공간(외부 파일이나 원격 서버의 복사본은 제외)
+      </p>
+<p>
+        요청은 이메일을 통해 <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a>으로 전송됩니다.
+        요청을 관리하고 응답하는데 필요한 시간 동안만 보관합니다.
+        법적 의무 또는 이해관계자의 취소 요청. 보고서 공개 날짜
+        GitHub는 규칙에 따라 제거될 때까지 공개 저장소에 계속 표시됩니다.
+        플랫폼의.
+      </p>
+<h2>6. 미성년자</h2>
+<p>
+        이 앱은 14세(또는 법적으로 요구되는 최소 연령) 미만의 어린이를 대상으로 하지 않습니다.
+        해당) 개발자는 고의로 미성년자로부터 개인 데이터를 수집하지 않습니다.
+      </p>
+<h2>7. 소유자, 법적 근거, 제3자 공급업체 및 권리(GDPR)</h2>
+<p>
+        <strong>데이터 관리자:</strong> Alex Mollica — 이메일:
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> — 저장소:
+        <a href="https://github.com/Al3x1n0/KeePassMobile" target="_blank" rel="noopener noreferrer">https://github.com/Al3x1n0/KeePassMobile</a>.
+      </p>
+<p>
+        <strong>법적 근거 및 제3자 공급업체:</strong> 전송된 모든 데이터
+        이메일을 통해 사용자가 자발적으로 제출한 내용이나 GitHub의 보고서만 처리됩니다.
+        기술 지원을 제공하거나 개인 정보 보호에 대한 요청에 응답하기 위한 목적(6조 1항,
+        조명. EU 규정 2016/679의 b 및 f). 커뮤니케이션이 의존하는 것
+        처리할 수 있는 <strong>Google LLC(Gmail)</strong> 및 <strong>GitHub, Inc.</strong>
+        해당 정보에 따라 유럽 경제 지역 외부의 데이터도
+        개인 정보 보호 및 적용 가능한 보증. GitHub의 문제는 공개되어 있습니다. 비밀번호를 입력하지 마세요.
+        데이터베이스, TOTP 비밀 또는 민감한 데이터.
+      </p>
+<p>
+        <strong>이해관계자의 권리:</strong> 채널을 통해 전송된 데이터에 한함
+        지원하시면 본 조항에 따른 권리를 행사할 수 있습니다. 15–22 GDPR(액세스,
+        정정, 취소, 제한, 반대)에 서면으로
+        <a href="mailto:alexdev479@gmail.com">alexdev479@gmail.com</a> 및 불만사항 접수
+        관할 감독 기관(이탈리아에서는 데이터 보호 보증인)
+        개인).
+      </p>
+<h2>8. 정보 업데이트</h2>
+<p>
+        이 정보에 대한 모든 변경 사항은 이 페이지와 다음 위치에 게시됩니다.
+        공개 저장소, 헤더의 «마지막 업데이트» 날짜를 업데이트합니다.
+      </p>
+    </article>
   </main>
 
   <script>
     (function () {
-      var initial = navigator.language && navigator.language.toLowerCase().startsWith("it") ? "it" : "en";
+      var supported = ["id", "de", "en", "es", "fr", "it", "pl", "pt", "tr", "vi", "ru", "ur", "ar", "fa", "mr", "hi", "bn", "zh", "zh-Hant", "ja", "ko"];
       function setLang(lang) {
+        if (supported.indexOf(lang) === -1) lang = "en";
         document.body.setAttribute("data-current-lang", lang);
         document.documentElement.lang = lang;
-        document.title = lang === "it"
-          ? "KeePassMobile — Informativa sulla privacy"
-          : "KeePassMobile — Privacy Policy";
+        document.documentElement.dir = ["ar", "fa", "ur"].indexOf(lang) !== -1 ? "rtl" : "ltr";
+        document.title = document.querySelector('h1[data-lang="' + lang + '"]').textContent;
         document.querySelectorAll("[data-set-lang]").forEach(function (btn) {
-          btn.classList.toggle("active", btn.getAttribute("data-set-lang") === lang);
+          var active = btn.getAttribute("data-set-lang") === lang;
+          btn.classList.toggle("active", active);
+          btn.setAttribute("aria-pressed", active ? "true" : "false");
         });
       }
       document.querySelectorAll("[data-set-lang]").forEach(function (btn) {
@@ -467,7 +3500,7 @@
           setLang(btn.getAttribute("data-set-lang"));
         });
       });
-      setLang(initial);
+      setLang("en");
     })();
   </script>
 </body>
