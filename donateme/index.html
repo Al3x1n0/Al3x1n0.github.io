@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dona per i token AI — Al3x1n0</title>
-  <meta name="description" content="Supporta lo sviluppo open source di KeePassMobile contribuendo ai token AI." />
+  <title>Donate for AI tokens — Al3x1n0</title>
+  <meta name="description" content="Support the open-source development of KeePassMobile by contributing to AI tokens." />
   <style>
     :root {
       --bg: #f5f7fa;
@@ -65,9 +65,11 @@
     }
 
     .top-bar {
+      flex-direction: column;
+      gap: 12px;
       display: flex;
       justify-content: space-between;
-      align-items: center;
+      align-items: flex-start;
       margin-bottom: 24px;
     }
 
@@ -83,6 +85,8 @@
 
     .lang-switch {
       display: inline-flex;
+      flex-wrap: wrap;
+      max-width: 100%;
       border: 1px solid var(--border);
       border-radius: 8px;
       overflow: hidden;
@@ -125,6 +129,28 @@
       color: var(--muted);
       font-size: 0.98rem;
       margin-bottom: 14px;
+    }
+
+    .ios-note {
+      margin: 20px 0 18px;
+      padding: 16px;
+      border: 1px solid var(--border);
+      border-inline-start: 3px solid var(--accent);
+      border-radius: 10px;
+      background: var(--accent-soft);
+    }
+
+    .ios-note h2 {
+      margin: 0 0 8px;
+      color: var(--accent);
+      font-size: 1rem;
+      line-height: 1.4;
+    }
+
+    .ios-note p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--text);
     }
 
     .note {
@@ -181,19 +207,57 @@
       display: none;
     }
 
+    body[data-current-lang="id"] [data-lang="id"],
+    body[data-current-lang="de"] [data-lang="de"],
+    body[data-current-lang="en"] [data-lang="en"],
+    body[data-current-lang="es"] [data-lang="es"],
+    body[data-current-lang="fr"] [data-lang="fr"],
     body[data-current-lang="it"] [data-lang="it"],
-    body[data-current-lang="en"] [data-lang="en"] {
+    body[data-current-lang="pl"] [data-lang="pl"],
+    body[data-current-lang="pt"] [data-lang="pt"],
+    body[data-current-lang="tr"] [data-lang="tr"],
+    body[data-current-lang="vi"] [data-lang="vi"],
+    body[data-current-lang="ru"] [data-lang="ru"],
+    body[data-current-lang="ur"] [data-lang="ur"],
+    body[data-current-lang="ar"] [data-lang="ar"],
+    body[data-current-lang="fa"] [data-lang="fa"],
+    body[data-current-lang="mr"] [data-lang="mr"],
+    body[data-current-lang="hi"] [data-lang="hi"],
+    body[data-current-lang="bn"] [data-lang="bn"],
+    body[data-current-lang="zh"] [data-lang="zh"],
+    body[data-current-lang="zh-Hant"] [data-lang="zh-Hant"],
+    body[data-current-lang="ja"] [data-lang="ja"],
+    body[data-current-lang="ko"] [data-lang="ko"] {
       display: block;
     }
   </style>
 </head>
-<body data-current-lang="it">
+<body data-current-lang="en">
   <main class="card">
     <div class="top-bar">
       <span class="badge">Open Source · AI-assisted</span>
-      <div class="lang-switch" aria-label="Language">
-        <button type="button" data-set-lang="it" class="active">IT</button>
-        <button type="button" data-set-lang="en">EN</button>
+      <div class="lang-switch" aria-label="Language" dir="ltr">
+        <button type="button" data-set-lang="id" lang="id" dir="auto" aria-pressed="false">Bahasa Indonesia</button>
+        <button type="button" data-set-lang="de" lang="de" dir="auto" aria-pressed="false">Deutsch</button>
+        <button type="button" data-set-lang="en" lang="en" dir="auto" aria-pressed="true" class="active">English</button>
+        <button type="button" data-set-lang="es" lang="es" dir="auto" aria-pressed="false">Español</button>
+        <button type="button" data-set-lang="fr" lang="fr" dir="auto" aria-pressed="false">Français</button>
+        <button type="button" data-set-lang="it" lang="it" dir="auto" aria-pressed="false">Italiano</button>
+        <button type="button" data-set-lang="pl" lang="pl" dir="auto" aria-pressed="false">Polski</button>
+        <button type="button" data-set-lang="pt" lang="pt" dir="auto" aria-pressed="false">Português</button>
+        <button type="button" data-set-lang="tr" lang="tr" dir="auto" aria-pressed="false">Türkçe</button>
+        <button type="button" data-set-lang="vi" lang="vi" dir="auto" aria-pressed="false">Tiếng Việt</button>
+        <button type="button" data-set-lang="ru" lang="ru" dir="auto" aria-pressed="false">Русский</button>
+        <button type="button" data-set-lang="ur" lang="ur" dir="auto" aria-pressed="false">اردو</button>
+        <button type="button" data-set-lang="ar" lang="ar" dir="auto" aria-pressed="false">العربية</button>
+        <button type="button" data-set-lang="fa" lang="fa" dir="auto" aria-pressed="false">فارسی</button>
+        <button type="button" data-set-lang="mr" lang="mr" dir="auto" aria-pressed="false">मराठी</button>
+        <button type="button" data-set-lang="hi" lang="hi" dir="auto" aria-pressed="false">हिन्दी</button>
+        <button type="button" data-set-lang="bn" lang="bn" dir="auto" aria-pressed="false">বাংলা</button>
+        <button type="button" data-set-lang="zh" lang="zh" dir="auto" aria-pressed="false">简体中文</button>
+        <button type="button" data-set-lang="zh-Hant" lang="zh-Hant" dir="auto" aria-pressed="false">繁體中文</button>
+        <button type="button" data-set-lang="ja" lang="ja" dir="auto" aria-pressed="false">日本語</button>
+        <button type="button" data-set-lang="ko" lang="ko" dir="auto" aria-pressed="false">한국어</button>
       </div>
     </div>
 
@@ -217,6 +281,10 @@
         Se l'app ti torna utile e vuoi dare una mano con il costo delle API, puoi offrire 
         un po' di token AI tramite PayPal :)
       </p>
+      <aside class="ios-note" aria-labelledby="ios-note-title">
+        <h2 id="ios-note-title">Il prossimo passo: iOS</h2>
+        <p>KeePassMobile è quasi pronta anche per iOS! Per pubblicarla sull’App Store serve un’iscrizione annuale da <strong>99 $</strong>. Mi piacerebbe che questo passo fosse sostenuto da chi trova utile l’app: se le donazioni raggiungeranno questa cifra, saranno usate anche per coprire l’iscrizione e rendere disponibile la versione iOS.</p>
+      </aside>
       <div class="note">
         Il contributo è del tutto facoltativo, tutte le funzionalità dell'app sono
         e resteranno gratuite e open source per tutti.
@@ -242,6 +310,10 @@
         If you find the app useful and want to help cover the API bills, you can sponsor a few AI
         tokens via PayPal.
       </p>
+      <aside class="ios-note" aria-labelledby="ios-note-title-en">
+        <h2 id="ios-note-title-en">The next step: iOS</h2>
+        <p>KeePassMobile is almost ready for iOS too! Publishing it on the App Store requires an annual membership costing <strong>99 $</strong>. I’d like this step to be supported by those who find the app useful: if donations reach this amount, they will also be used to cover the membership and make the iOS version available.</p>
+      </aside>
       <div class="note">
         Contributions are completely optional, every feature in the app is and
         will remain free and open source for everyone.
@@ -256,6 +328,329 @@
       </a>
     </section>
 
+    <section data-lang="id" lang="id" dir="ltr">
+      <h1>Isi ulang token AI</h1>
+      <p>Halo! Saya mengembangkan dan memelihara <strong>KeePassMobile</strong> di waktu luang! Untuk melakukannya, saya menggunakan model AI yang cukup rakus token. Semua ini untuk menjamin tidak ada iklan, pelacak, atau fitur yang dikunci.</p>
+      <p>Jika aplikasi ini bermanfaat bagi Anda dan Anda ingin membantu menanggung biaya API, Anda dapat menyumbangkan sejumlah token AI melalui PayPal :)</p>
+      <aside class="ios-note" aria-labelledby="ios-note-title-id">
+        <h2 id="ios-note-title-id">Langkah berikutnya: iOS</h2>
+        <p>KeePassMobile juga hampir siap untuk iOS! Untuk menerbitkannya di App Store, diperlukan keanggotaan tahunan seharga <strong>99 $</strong>. Saya ingin langkah ini didukung oleh mereka yang merasa aplikasi ini bermanfaat: jika donasi mencapai jumlah tersebut, dana itu juga akan digunakan untuk membayar keanggotaan dan menyediakan versi iOS.</p>
+      </aside>
+      <div class="note">Kontribusi sepenuhnya bersifat sukarela; semua fitur aplikasi ini gratis dan bersumber terbuka bagi semua orang, dan akan tetap demikian.</div>
+      <a
+        class="btn-paypal"
+        href="https://paypal.me/alexdev479"
+        target="_blank"
+        rel="noopener noreferrer"
+      >Sumbangkan token AI melalui PayPal</a>
+    </section>
+
+    <section data-lang="de" lang="de" dir="ltr">
+      <h1>Lade die KI-Token auf</h1>
+      <p>Hallo! Ich entwickle und pflege <strong>KeePassMobile</strong> in meiner Freizeit! Dafür nutze ich KI-Modelle, die ziemlich viele Token verbrauchen. All das, um dir keine Werbung, keine Tracker und keine gesperrten Funktionen zu bieten.</p>
+      <p>Wenn dir die App hilft und du dich an den API-Kosten beteiligen möchtest, kannst du über PayPal ein paar KI-Token spendieren :)</p>
+      <aside class="ios-note" aria-labelledby="ios-note-title-de">
+        <h2 id="ios-note-title-de">Der nächste Schritt: iOS</h2>
+        <p>KeePassMobile ist auch für iOS fast fertig! Für die Veröffentlichung im App Store ist eine jährliche Mitgliedschaft für <strong>99 $</strong> erforderlich. Ich würde mir wünschen, dass dieser Schritt von denjenigen unterstützt wird, die die App nützlich finden: Wenn die Spenden diesen Betrag erreichen, werden sie auch dafür verwendet, die Mitgliedschaft zu finanzieren und die iOS-Version verfügbar zu machen.</p>
+      </aside>
+      <div class="note">Der Beitrag ist völlig freiwillig. Alle Funktionen der App sind und bleiben für alle kostenlos und quelloffen.</div>
+      <a
+        class="btn-paypal"
+        href="https://paypal.me/alexdev479"
+        target="_blank"
+        rel="noopener noreferrer"
+      >KI-Token über PayPal spendieren</a>
+    </section>
+
+    <section data-lang="es" lang="es" dir="ltr">
+      <h1>Recarga los tokens de IA</h1>
+      <p>¡Hola! ¡Desarrollo y mantengo <strong>KeePassMobile</strong> en mi tiempo libre! Para ello utilizo modelos de IA que consumen bastantes tokens. Todo esto para garantizarte que no haya publicidad, rastreadores ni funciones bloqueadas.</p>
+      <p>Si la aplicación te resulta útil y quieres ayudar con el coste de las API, puedes aportar unos cuantos tokens de IA a través de PayPal :)</p>
+      <aside class="ios-note" aria-labelledby="ios-note-title-es">
+        <h2 id="ios-note-title-es">El próximo paso: iOS</h2>
+        <p>¡KeePassMobile está casi lista también para iOS! Para publicarla en la App Store se necesita una suscripción anual de <strong>99 $</strong>. Me gustaría que este paso contara con el apoyo de quienes encuentran útil la aplicación: si las donaciones alcanzan esa cifra, también se utilizarán para cubrir la suscripción y poner a disposición la versión para iOS.</p>
+      </aside>
+      <div class="note">La contribución es totalmente opcional; todas las funciones de la aplicación son y seguirán siendo gratuitas y de código abierto para todos.</div>
+      <a
+        class="btn-paypal"
+        href="https://paypal.me/alexdev479"
+        target="_blank"
+        rel="noopener noreferrer"
+      >Aporta tokens de IA con PayPal</a>
+    </section>
+
+    <section data-lang="fr" lang="fr" dir="ltr">
+      <h1>Recharge les jetons d’IA</h1>
+      <p>Salut ! Je développe et maintiens <strong>KeePassMobile</strong> pendant mon temps libre ! Pour cela, j’utilise des modèles d’IA plutôt gourmands en jetons. Tout cela pour te garantir aucune publicité, aucun traqueur et aucune fonctionnalité bloquée.</p>
+      <p>Si l’application t’est utile et que tu souhaites participer au coût des API, tu peux offrir quelques jetons d’IA via PayPal :)</p>
+      <aside class="ios-note" aria-labelledby="ios-note-title-fr">
+        <h2 id="ios-note-title-fr">La prochaine étape : iOS</h2>
+        <p>KeePassMobile est presque prête aussi pour iOS ! Pour la publier sur l’App Store, une adhésion annuelle de <strong>99 $</strong> est nécessaire. J’aimerais que cette étape soit soutenue par les personnes qui trouvent l’application utile : si les dons atteignent cette somme, ils serviront aussi à couvrir l’adhésion et à rendre la version iOS disponible.</p>
+      </aside>
+      <div class="note">La contribution est entièrement facultative ; toutes les fonctionnalités de l’application sont et resteront gratuites et open source pour tout le monde.</div>
+      <a
+        class="btn-paypal"
+        href="https://paypal.me/alexdev479"
+        target="_blank"
+        rel="noopener noreferrer"
+      >Offrir des jetons d’IA avec PayPal</a>
+    </section>
+
+    <section data-lang="pl" lang="pl" dir="ltr">
+      <h1>Doładuj tokeny AI</h1>
+      <p>Cześć! Rozwijam i utrzymuję <strong>KeePassMobile</strong> w wolnym czasie! Używam do tego modeli AI, które zużywają całkiem sporo tokenów. Wszystko po to, aby zapewnić Ci brak reklam, trackerów i zablokowanych funkcji.</p>
+      <p>Jeśli aplikacja Ci się przydaje i chcesz pomóc pokryć koszty API, możesz podarować trochę tokenów AI przez PayPal :)</p>
+      <aside class="ios-note" aria-labelledby="ios-note-title-pl">
+        <h2 id="ios-note-title-pl">Następny krok: iOS</h2>
+        <p>KeePassMobile jest już prawie gotowa również na iOS! Publikacja w App Store wymaga rocznego członkostwa w cenie <strong>99 $</strong>. Chciałbym, aby ten krok wsparły osoby, którym aplikacja się przydaje: jeśli darowizny osiągną tę kwotę, zostaną wykorzystane także na opłacenie członkostwa i udostępnienie wersji na iOS.</p>
+      </aside>
+      <div class="note">Wsparcie jest całkowicie dobrowolne; wszystkie funkcje aplikacji są i pozostaną bezpłatne i otwartoźródłowe dla każdego.</div>
+      <a
+        class="btn-paypal"
+        href="https://paypal.me/alexdev479"
+        target="_blank"
+        rel="noopener noreferrer"
+      >Podaruj tokeny AI przez PayPal</a>
+    </section>
+
+    <section data-lang="pt" lang="pt" dir="ltr">
+      <h1>Recarrega os tokens de IA</h1>
+      <p>Olá! Desenvolvo e mantenho o <strong>KeePassMobile</strong> no meu tempo livre! Para isso, uso modelos de IA que consomem bastantes tokens. Tudo isto para te garantir que não há publicidade, rastreadores nem funcionalidades bloqueadas.</p>
+      <p>Se a aplicação te é útil e queres ajudar com o custo das API, podes oferecer alguns tokens de IA através do PayPal :)</p>
+      <aside class="ios-note" aria-labelledby="ios-note-title-pt">
+        <h2 id="ios-note-title-pt">O próximo passo: iOS</h2>
+        <p>O KeePassMobile está quase pronto também para iOS! Para o publicar na App Store é necessária uma inscrição anual de <strong>99 $</strong>. Gostava que este passo fosse apoiado por quem considera a aplicação útil: se os donativos atingirem esse valor, serão também usados para cobrir a inscrição e disponibilizar a versão para iOS.</p>
+      </aside>
+      <div class="note">A contribuição é totalmente facultativa; todas as funcionalidades da aplicação são e continuarão a ser gratuitas e de código aberto para todos.</div>
+      <a
+        class="btn-paypal"
+        href="https://paypal.me/alexdev479"
+        target="_blank"
+        rel="noopener noreferrer"
+      >Oferece tokens de IA com o PayPal</a>
+    </section>
+
+    <section data-lang="tr" lang="tr" dir="ltr">
+      <h1>Yapay zekâ tokenlerini doldur</h1>
+      <p>Merhaba! <strong>KeePassMobile</strong> uygulamasını boş zamanlarımda geliştiriyor ve bakımını yapıyorum! Bunun için oldukça fazla token tüketen yapay zekâ modelleri kullanıyorum. Tüm bunlar size reklamsız, takipçisiz ve hiçbir özelliği kilitlenmemiş bir uygulama sunmak için.</p>
+      <p>Uygulama işinize yarıyorsa ve API maliyetlerine yardımcı olmak istiyorsanız PayPal üzerinden biraz yapay zekâ tokeni hediye edebilirsiniz :)</p>
+      <aside class="ios-note" aria-labelledby="ios-note-title-tr">
+        <h2 id="ios-note-title-tr">Sıradaki adım: iOS</h2>
+        <p>KeePassMobile, iOS için de neredeyse hazır! App Store’da yayımlamak için yıllık <strong>99 $</strong> tutarında bir üyelik gerekiyor. Bu adımın uygulamayı yararlı bulan kişiler tarafından desteklenmesini isterim: bağışlar bu tutara ulaşırsa üyelik ücretini karşılamak ve iOS sürümünü kullanıma sunmak için de kullanılacak.</p>
+      </aside>
+      <div class="note">Katkıda bulunmak tamamen isteğe bağlıdır; uygulamanın tüm özellikleri herkes için ücretsiz ve açık kaynaklıdır ve öyle kalacaktır.</div>
+      <a
+        class="btn-paypal"
+        href="https://paypal.me/alexdev479"
+        target="_blank"
+        rel="noopener noreferrer"
+      >PayPal ile yapay zekâ tokeni hediye et</a>
+    </section>
+
+    <section data-lang="vi" lang="vi" dir="ltr">
+      <h1>Nạp thêm token AI</h1>
+      <p>Chào bạn! Tôi phát triển và duy trì <strong>KeePassMobile</strong> trong thời gian rảnh! Để làm việc này, tôi sử dụng các mô hình AI khá tốn token. Tất cả nhằm bảo đảm ứng dụng không có quảng cáo, không có trình theo dõi và không có tính năng bị khóa.</p>
+      <p>Nếu ứng dụng hữu ích với bạn và bạn muốn hỗ trợ chi phí API, bạn có thể tặng một ít token AI qua PayPal :)</p>
+      <aside class="ios-note" aria-labelledby="ios-note-title-vi">
+        <h2 id="ios-note-title-vi">Bước tiếp theo: iOS</h2>
+        <p>KeePassMobile cũng gần sẵn sàng cho iOS! Để phát hành trên App Store, cần đăng ký thành viên hằng năm với mức phí <strong>99 $</strong>. Tôi mong bước này nhận được sự ủng hộ từ những người thấy ứng dụng hữu ích: nếu số tiền quyên góp đạt mức đó, khoản đóng góp cũng sẽ được dùng để trả phí thành viên và đưa phiên bản iOS đến với mọi người.</p>
+      </aside>
+      <div class="note">Việc đóng góp hoàn toàn tự nguyện; mọi tính năng của ứng dụng đều đang và sẽ luôn miễn phí và có mã nguồn mở cho tất cả mọi người.</div>
+      <a
+        class="btn-paypal"
+        href="https://paypal.me/alexdev479"
+        target="_blank"
+        rel="noopener noreferrer"
+      >Tặng token AI qua PayPal</a>
+    </section>
+
+    <section data-lang="ru" lang="ru" dir="ltr">
+      <h1>Пополни запас токенов ИИ</h1>
+      <p>Привет! Я разрабатываю и поддерживаю <strong>KeePassMobile</strong> в свободное время! Для этого я использую модели ИИ, которые потребляют довольно много токенов. Всё это — чтобы в приложении не было рекламы, трекеров и заблокированных функций.</p>
+      <p>Если приложение тебе полезно и ты хочешь помочь с расходами на API, можешь подарить немного токенов ИИ через PayPal :)</p>
+      <aside class="ios-note" aria-labelledby="ios-note-title-ru">
+        <h2 id="ios-note-title-ru">Следующий шаг: iOS</h2>
+        <p>KeePassMobile почти готова и для iOS! Чтобы опубликовать её в App Store, требуется ежегодное участие в программе стоимостью <strong>99 $</strong>. Мне хотелось бы, чтобы этот шаг поддержали те, кому приложение полезно: если пожертвования достигнут этой суммы, они будут использованы в том числе для оплаты участия в программе и выпуска версии для iOS.</p>
+      </aside>
+      <div class="note">Поддержка полностью добровольна: все функции приложения бесплатны и имеют открытый исходный код для всех, и так будет и впредь.</div>
+      <a
+        class="btn-paypal"
+        href="https://paypal.me/alexdev479"
+        target="_blank"
+        rel="noopener noreferrer"
+      >Подарить токены ИИ через PayPal</a>
+    </section>
+
+    <section data-lang="ur" lang="ur" dir="rtl">
+      <h1>AI ٹوکن دوبارہ بھریں</h1>
+      <p>سلام! میں اپنے فارغ وقت میں <strong>KeePassMobile</strong> تیار کرتا ہوں اور اس کی دیکھ بھال کرتا ہوں! اس کے لیے میں ایسے AI ماڈل استعمال کرتا ہوں جو خاصے زیادہ ٹوکن استعمال کرتے ہیں۔ یہ سب اس لیے ہے کہ آپ کو کوئی اشتہار، کوئی ٹریکر اور کوئی بند خصوصیت نہ ملے۔</p>
+      <p>اگر ایپ آپ کے کام آتی ہے اور آپ API کے اخراجات میں مدد کرنا چاہتے ہیں تو آپ PayPal کے ذریعے کچھ AI ٹوکن کا تحفہ دے سکتے ہیں :)</p>
+      <aside class="ios-note" aria-labelledby="ios-note-title-ur">
+        <h2 id="ios-note-title-ur">اگلا قدم: iOS</h2>
+        <p>KeePassMobile، iOS کے لیے بھی تقریباً تیار ہے! اسے App Store پر شائع کرنے کے لیے <strong>99 $</strong> کی سالانہ رکنیت درکار ہے۔ میری خواہش ہے کہ اس قدم میں وہ لوگ تعاون کریں جن کے لیے ایپ مفید ہے: اگر عطیات اس رقم تک پہنچ گئے، تو انہیں رکنیت کی فیس ادا کرنے اور iOS ورژن دستیاب کرنے کے لیے بھی استعمال کیا جائے گا۔</p>
+      </aside>
+      <div class="note">تعاون مکمل طور پر اختیاری ہے؛ ایپ کی تمام خصوصیات سب کے لیے مفت اور اوپن سورس ہیں اور رہیں گی۔</div>
+      <a
+        class="btn-paypal"
+        href="https://paypal.me/alexdev479"
+        target="_blank"
+        rel="noopener noreferrer"
+      >PayPal کے ذریعے AI ٹوکن کا تحفہ دیں</a>
+    </section>
+
+    <section data-lang="ar" lang="ar" dir="rtl">
+      <h1>أعِد شحن رموز الذكاء الاصطناعي</h1>
+      <p>مرحبًا! أطوّر <strong>KeePassMobile</strong> وأتولى صيانته في وقت فراغي! وللقيام بذلك أستخدم نماذج ذكاء اصطناعي تستهلك قدرًا كبيرًا من الرموز. كل ذلك لأضمن لك عدم وجود إعلانات أو أدوات تتبع أو ميزات مقفلة.</p>
+      <p>إذا كان التطبيق مفيدًا لك وأردت المساعدة في تغطية تكلفة واجهات API، فيمكنك إهداء بعض رموز الذكاء الاصطناعي عبر PayPal :)</p>
+      <aside class="ios-note" aria-labelledby="ios-note-title-ar">
+        <h2 id="ios-note-title-ar">الخطوة التالية: iOS</h2>
+        <p>أوشك KeePassMobile على الجاهزية لنظام iOS أيضًا! يتطلب نشره على App Store عضوية سنوية بتكلفة <strong>99 $</strong>. أود أن تحظى هذه الخطوة بدعم من يجدون التطبيق مفيدًا: إذا بلغت التبرعات هذا المبلغ، فستُستخدم أيضًا لتغطية العضوية وإتاحة إصدار iOS.</p>
+      </aside>
+      <div class="note">المساهمة اختيارية تمامًا؛ جميع ميزات التطبيق مجانية ومفتوحة المصدر للجميع، وستظل كذلك.</div>
+      <a
+        class="btn-paypal"
+        href="https://paypal.me/alexdev479"
+        target="_blank"
+        rel="noopener noreferrer"
+      >أهدِ رموز ذكاء اصطناعي عبر PayPal</a>
+    </section>
+
+    <section data-lang="fa" lang="fa" dir="rtl">
+      <h1>توکن‌های هوش مصنوعی را شارژ کنید</h1>
+      <p>سلام! من در وقت آزادم <strong>KeePassMobile</strong> را توسعه می‌دهم و نگهداری می‌کنم! برای این کار از مدل‌های هوش مصنوعی استفاده می‌کنم که توکن زیادی مصرف می‌کنند. همهٔ این‌ها برای تضمین نبود تبلیغات، ردیاب‌ها و قابلیت‌های قفل‌شده است.</p>
+      <p>اگر برنامه برایتان مفید است و می‌خواهید در هزینهٔ APIها کمک کنید، می‌توانید از طریق PayPal مقداری توکن هوش مصنوعی هدیه بدهید :)</p>
+      <aside class="ios-note" aria-labelledby="ios-note-title-fa">
+        <h2 id="ios-note-title-fa">گام بعدی: iOS</h2>
+        <p>KeePassMobile برای iOS هم تقریباً آماده است! انتشار آن در App Store به عضویت سالانه با هزینهٔ <strong>99 $</strong> نیاز دارد. دوست دارم کسانی که برنامه برایشان مفید است از این گام حمایت کنند: اگر کمک‌های مالی به این مبلغ برسند، برای پرداخت هزینهٔ عضویت و در دسترس قرار دادن نسخهٔ iOS نیز استفاده خواهند شد.</p>
+      </aside>
+      <div class="note">مشارکت کاملاً اختیاری است؛ همهٔ قابلیت‌های برنامه برای همه رایگان و متن‌باز هستند و خواهند ماند.</div>
+      <a
+        class="btn-paypal"
+        href="https://paypal.me/alexdev479"
+        target="_blank"
+        rel="noopener noreferrer"
+      >با PayPal توکن هوش مصنوعی هدیه بدهید</a>
+    </section>
+
+    <section data-lang="mr" lang="mr" dir="ltr">
+      <h1>AI टोकन पुन्हा भरा</h1>
+      <p>नमस्कार! मी माझ्या मोकळ्या वेळेत <strong>KeePassMobile</strong> विकसित करतो आणि त्याची देखभाल करतो! यासाठी मी बरेच टोकन वापरणारी AI मॉडेल वापरतो. हे सर्व तुम्हाला जाहिराती नाहीत, ट्रॅकर नाहीत आणि कोणतेही बंद केलेले वैशिष्ट्य नाही याची हमी देण्यासाठी.</p>
+      <p>ॲप तुमच्या उपयोगी पडत असेल आणि तुम्हाला API च्या खर्चात हातभार लावायचा असेल, तर तुम्ही PayPal द्वारे थोडे AI टोकन भेट देऊ शकता :)</p>
+      <aside class="ios-note" aria-labelledby="ios-note-title-mr">
+        <h2 id="ios-note-title-mr">पुढचे पाऊल: iOS</h2>
+        <p>KeePassMobile आता iOS साठीही जवळजवळ तयार आहे! App Store वर प्रकाशित करण्यासाठी <strong>99 $</strong> वार्षिक शुल्काचे सदस्यत्व आवश्यक आहे. ज्यांना हे ॲप उपयोगी वाटते त्यांनी या पावलाला पाठिंबा द्यावा अशी माझी इच्छा आहे: देणग्या या रकमेपर्यंत पोहोचल्यास, त्यांचा वापर सदस्यत्वाचे शुल्क भरण्यासाठी आणि iOS आवृत्ती उपलब्ध करून देण्यासाठीही केला जाईल.</p>
+      </aside>
+      <div class="note">योगदान पूर्णपणे ऐच्छिक आहे; ॲपची सर्व वैशिष्ट्ये सर्वांसाठी मोफत आणि मुक्त स्रोत आहेत आणि तशीच राहतील.</div>
+      <a
+        class="btn-paypal"
+        href="https://paypal.me/alexdev479"
+        target="_blank"
+        rel="noopener noreferrer"
+      >PayPal द्वारे AI टोकन भेट द्या</a>
+    </section>
+
+    <section data-lang="hi" lang="hi" dir="ltr">
+      <h1>AI टोकन फिर से भरें</h1>
+      <p>नमस्ते! मैं अपने खाली समय में <strong>KeePassMobile</strong> विकसित करता हूँ और उसका रखरखाव करता हूँ! इसके लिए मैं ऐसे AI मॉडल इस्तेमाल करता हूँ जो काफ़ी टोकन खर्च करते हैं। यह सब आपको बिना विज्ञापनों, बिना ट्रैकर और बिना किसी बंद सुविधा वाला ऐप देने के लिए है।</p>
+      <p>अगर ऐप आपके काम आता है और आप API के खर्च में मदद करना चाहते हैं, तो आप PayPal के ज़रिए कुछ AI टोकन उपहार में दे सकते हैं :)</p>
+      <aside class="ios-note" aria-labelledby="ios-note-title-hi">
+        <h2 id="ios-note-title-hi">अगला कदम: iOS</h2>
+        <p>KeePassMobile iOS के लिए भी लगभग तैयार है! इसे App Store पर प्रकाशित करने के लिए <strong>99 $</strong> की वार्षिक सदस्यता चाहिए। मैं चाहूँगा कि जिन्हें ऐप उपयोगी लगता है वे इस कदम में सहयोग दें: अगर दान इस राशि तक पहुँचता है, तो उसका इस्तेमाल सदस्यता का खर्च उठाने और iOS संस्करण उपलब्ध कराने के लिए भी किया जाएगा।</p>
+      </aside>
+      <div class="note">योगदान पूरी तरह वैकल्पिक है; ऐप की सभी सुविधाएँ सभी के लिए मुफ़्त और ओपन सोर्स हैं और रहेंगी।</div>
+      <a
+        class="btn-paypal"
+        href="https://paypal.me/alexdev479"
+        target="_blank"
+        rel="noopener noreferrer"
+      >PayPal से AI टोकन उपहार में दें</a>
+    </section>
+
+    <section data-lang="bn" lang="bn" dir="ltr">
+      <h1>AI টোকেন আবার ভরুন</h1>
+      <p>হ্যালো! আমি অবসর সময়ে <strong>KeePassMobile</strong> তৈরি করি এবং রক্ষণাবেক্ষণ করি! এই কাজে আমি এমন AI মডেল ব্যবহার করি যেগুলো বেশ অনেক টোকেন খরচ করে। এসবই আপনাকে কোনো বিজ্ঞাপন, কোনো ট্র্যাকার এবং কোনো বন্ধ করে রাখা ফিচার ছাড়া অ্যাপ দেওয়ার জন্য।</p>
+      <p>অ্যাপটি আপনার কাজে লাগলে এবং API-এর খরচে সাহায্য করতে চাইলে, আপনি PayPal-এর মাধ্যমে কিছু AI টোকেন উপহার দিতে পারেন :)</p>
+      <aside class="ios-note" aria-labelledby="ios-note-title-bn">
+        <h2 id="ios-note-title-bn">পরবর্তী পদক্ষেপ: iOS</h2>
+        <p>KeePassMobile iOS-এর জন্যও প্রায় প্রস্তুত! App Store-এ প্রকাশ করতে <strong>99 $</strong> খরচের বার্ষিক সদস্যপদ প্রয়োজন। যাঁরা অ্যাপটিকে উপযোগী মনে করেন, তাঁদের সহায়তায় এই পদক্ষেপটি নিতে চাই: অনুদান এই অঙ্কে পৌঁছালে, তা সদস্যপদের খরচ মেটাতে এবং iOS সংস্করণ উপলব্ধ করতেও ব্যবহার করা হবে।</p>
+      </aside>
+      <div class="note">অবদান সম্পূর্ণ ঐচ্ছিক; অ্যাপের সব ফিচার সবার জন্য বিনামূল্যে ও ওপেন সোর্স আছে এবং থাকবে।</div>
+      <a
+        class="btn-paypal"
+        href="https://paypal.me/alexdev479"
+        target="_blank"
+        rel="noopener noreferrer"
+      >PayPal দিয়ে AI টোকেন উপহার দিন</a>
+    </section>
+
+    <section data-lang="zh" lang="zh" dir="ltr">
+      <h1>为 AI 令牌充值</h1>
+      <p>你好！我利用业余时间开发和维护 <strong>KeePassMobile</strong>！为此，我使用的 AI 模型相当消耗令牌。这一切都是为了保证应用没有广告、没有跟踪器，也没有被锁定的功能。</p>
+      <p>如果这款应用对你有用，而你也想帮忙分担 API 费用，可以通过 PayPal 赠送一些 AI 令牌 :)</p>
+      <aside class="ios-note" aria-labelledby="ios-note-title-zh">
+        <h2 id="ios-note-title-zh">下一步：iOS</h2>
+        <p>KeePassMobile 的 iOS 版本也快准备好了！在 App Store 上发布需要每年缴纳 <strong>99 $</strong> 的会员费。我希望这一步能得到觉得应用有用的用户的支持：如果捐款达到这个金额，也会用于支付会员费，让 iOS 版本得以上线。</p>
+      </aside>
+      <div class="note">捐助完全自愿；应用的所有功能对所有人现在都是、今后也仍将是免费且开源的。</div>
+      <a
+        class="btn-paypal"
+        href="https://paypal.me/alexdev479"
+        target="_blank"
+        rel="noopener noreferrer"
+      >通过 PayPal 赠送 AI 令牌</a>
+    </section>
+
+    <section data-lang="zh-Hant" lang="zh-Hant" dir="ltr">
+      <h1>為 AI 權杖儲值</h1>
+      <p>你好！我利用空閒時間開發和維護 <strong>KeePassMobile</strong>！為此，我使用的 AI 模型相當消耗權杖。這一切都是為了保證應用程式沒有廣告、沒有追蹤器，也沒有被鎖定的功能。</p>
+      <p>如果這款應用程式對你有幫助，而你也想幫忙分擔 API 費用，可以透過 PayPal 贈送一些 AI 權杖 :)</p>
+      <aside class="ios-note" aria-labelledby="ios-note-title-zh-Hant">
+        <h2 id="ios-note-title-zh-Hant">下一步：iOS</h2>
+        <p>KeePassMobile 的 iOS 版本也快準備好了！在 App Store 上發布需要每年繳納 <strong>99 $</strong> 的會員費。我希望這一步能得到覺得應用程式有幫助的使用者的支持：如果捐款達到這個金額，也會用於支付會員費，讓 iOS 版本得以上線。</p>
+      </aside>
+      <div class="note">捐助完全自願；應用程式的所有功能對所有人現在都是、未來也仍將是免費且開放原始碼的。</div>
+      <a
+        class="btn-paypal"
+        href="https://paypal.me/alexdev479"
+        target="_blank"
+        rel="noopener noreferrer"
+      >透過 PayPal 贈送 AI 權杖</a>
+    </section>
+
+    <section data-lang="ja" lang="ja" dir="ltr">
+      <h1>AIトークンを補充しよう</h1>
+      <p>こんにちは！私は空き時間に <strong>KeePassMobile</strong> の開発と保守をしています！そのために、かなり多くのトークンを消費するAIモデルを使っています。すべては、広告もトラッカーも、ロックされた機能もないアプリをお届けするためです。</p>
+      <p>アプリが役に立ち、APIの費用を少し手伝いたいと思ったら、PayPalでAIトークンを少しプレゼントできます :)</p>
+      <aside class="ios-note" aria-labelledby="ios-note-title-ja">
+        <h2 id="ios-note-title-ja">次のステップ：iOS</h2>
+        <p>KeePassMobileはiOS版もほぼ準備ができています！App Storeで公開するには、年額<strong>99 $</strong>のメンバーシップが必要です。アプリが役立つと感じてくださる方々に、この一歩を支えていただければと思っています。寄付がこの金額に達したら、メンバーシップの費用を賄い、iOS版を公開するためにも使わせていただきます。</p>
+      </aside>
+      <div class="note">支援は完全に任意です。アプリのすべての機能は、誰にとっても無料かつオープンソースであり、今後も変わりません。</div>
+      <a
+        class="btn-paypal"
+        href="https://paypal.me/alexdev479"
+        target="_blank"
+        rel="noopener noreferrer"
+      >PayPalでAIトークンを贈る</a>
+    </section>
+
+    <section data-lang="ko" lang="ko" dir="ltr">
+      <h1>AI 토큰을 충전해 주세요</h1>
+      <p>안녕하세요! 저는 여가 시간에 <strong>KeePassMobile</strong>을 개발하고 유지 관리합니다! 이를 위해 토큰을 꽤 많이 사용하는 AI 모델을 활용합니다. 이 모든 것은 광고도, 추적기도, 잠긴 기능도 없는 앱을 제공하기 위해서입니다.</p>
+      <p>앱이 유용하고 API 비용을 조금 돕고 싶으시다면 PayPal을 통해 AI 토큰을 선물하실 수 있습니다 :)</p>
+      <aside class="ios-note" aria-labelledby="ios-note-title-ko">
+        <h2 id="ios-note-title-ko">다음 단계: iOS</h2>
+        <p>KeePassMobile은 iOS 버전도 거의 준비되었습니다! App Store에 출시하려면 연간 <strong>99 $</strong>의 멤버십이 필요합니다. 앱을 유용하게 쓰시는 분들이 이 단계를 함께 지원해 주시면 좋겠습니다. 후원금이 이 금액에 도달하면 멤버십 비용을 충당하고 iOS 버전을 출시하는 데에도 사용하겠습니다.</p>
+      </aside>
+      <div class="note">후원은 전적으로 선택 사항이며, 앱의 모든 기능은 누구에게나 무료이자 오픈 소스이고 앞으로도 그럴 것입니다.</div>
+      <a
+        class="btn-paypal"
+        href="https://paypal.me/alexdev479"
+        target="_blank"
+        rel="noopener noreferrer"
+      >PayPal로 AI 토큰 선물하기</a>
+    </section>
+
     <div class="links">
       <a href="https://github.com/Al3x1n0/KeePassMobile" target="_blank" rel="noopener noreferrer">
         GitHub — KeePassMobile
@@ -265,12 +660,18 @@
 
   <script>
     (function () {
-      var initial = navigator.language && navigator.language.toLowerCase().startsWith("it") ? "it" : "en";
+      var metadata = {"it": {"title": "Dona per i token AI — Al3x1n0", "description": "Supporta lo sviluppo open source di KeePassMobile contribuendo ai token AI."}, "en": {"title": "Donate for AI tokens — Al3x1n0", "description": "Support the open-source development of KeePassMobile by contributing to AI tokens."}, "id": {"title": "Donasi untuk token AI — Al3x1n0", "description": "Dukung pengembangan sumber terbuka KeePassMobile dengan berkontribusi untuk token AI."}, "de": {"title": "Für KI-Token spenden — Al3x1n0", "description": "Unterstütze die Open-Source-Entwicklung von KeePassMobile mit einem Beitrag für KI-Token."}, "es": {"title": "Dona para los tokens de IA — Al3x1n0", "description": "Apoya el desarrollo de código abierto de KeePassMobile contribuyendo a los tokens de IA."}, "fr": {"title": "Faire un don pour les jetons d’IA — Al3x1n0", "description": "Soutiens le développement open source de KeePassMobile en contribuant aux jetons d’IA."}, "pl": {"title": "Wesprzyj zakup tokenów AI — Al3x1n0", "description": "Wesprzyj rozwój otwartoźródłowego KeePassMobile, dokładając się do tokenów AI."}, "pt": {"title": "Doa para os tokens de IA — Al3x1n0", "description": "Apoia o desenvolvimento de código aberto do KeePassMobile contribuindo para os tokens de IA."}, "tr": {"title": "Yapay zekâ tokenleri için bağış yap — Al3x1n0", "description": "Yapay zekâ tokenlerine katkıda bulunarak KeePassMobile’ın açık kaynak geliştirme çalışmalarını destekleyin."}, "vi": {"title": "Quyên góp cho token AI — Al3x1n0", "description": "Hỗ trợ việc phát triển mã nguồn mở của KeePassMobile bằng cách đóng góp cho token AI."}, "ru": {"title": "Пожертвовать на токены ИИ — Al3x1n0", "description": "Поддержи разработку KeePassMobile с открытым исходным кодом, внеся вклад в оплату токенов ИИ."}, "ur": {"title": "AI ٹوکن کے لیے عطیہ دیں — Al3x1n0", "description": "AI ٹوکن کے لیے تعاون کر کے KeePassMobile کی اوپن سورس ترقی میں مدد کریں۔"}, "ar": {"title": "تبرّع لرموز الذكاء الاصطناعي — Al3x1n0", "description": "ادعم تطوير KeePassMobile مفتوح المصدر بالمساهمة في رموز الذكاء الاصطناعي."}, "fa": {"title": "برای توکن‌های هوش مصنوعی کمک مالی کنید — Al3x1n0", "description": "با مشارکت در تأمین توکن‌های هوش مصنوعی، از توسعهٔ متن‌باز KeePassMobile حمایت کنید."}, "mr": {"title": "AI टोकनसाठी देणगी द्या — Al3x1n0", "description": "AI टोकनसाठी योगदान देऊन KeePassMobile च्या मुक्त स्रोत विकासाला पाठिंबा द्या."}, "hi": {"title": "AI टोकन के लिए दान करें — Al3x1n0", "description": "AI टोकन के लिए योगदान देकर KeePassMobile के ओपन सोर्स विकास में सहायता करें।"}, "bn": {"title": "AI টোকেনের জন্য অনুদান দিন — Al3x1n0", "description": "AI টোকেনের জন্য অবদান রেখে KeePassMobile-এর ওপেন সোর্স উন্নয়নে সহায়তা করুন।"}, "zh": {"title": "为 AI 令牌捐款 — Al3x1n0", "description": "通过捐助 AI 令牌，支持 KeePassMobile 的开源开发。"}, "zh-Hant": {"title": "為 AI 權杖捐款 — Al3x1n0", "description": "透過捐助 AI 權杖，支持 KeePassMobile 的開放原始碼開發。"}, "ja": {"title": "AIトークンのために寄付する — Al3x1n0", "description": "AIトークンへの支援を通じて、KeePassMobileのオープンソース開発を応援してください。"}, "ko": {"title": "AI 토큰을 위해 기부하기 — Al3x1n0", "description": "AI 토큰 후원을 통해 KeePassMobile의 오픈 소스 개발을 지원해 주세요."}};
       function setLang(lang) {
+        if (!Object.prototype.hasOwnProperty.call(metadata, lang)) lang = "en";
         document.body.setAttribute("data-current-lang", lang);
         document.documentElement.lang = lang;
+        document.documentElement.dir = ["ar", "fa", "ur"].indexOf(lang) !== -1 ? "rtl" : "ltr";
+        document.title = metadata[lang].title;
+        document.querySelector('meta[name="description"]').setAttribute("content", metadata[lang].description);
         document.querySelectorAll("[data-set-lang]").forEach(function (btn) {
-          btn.classList.toggle("active", btn.getAttribute("data-set-lang") === lang);
+          var active = btn.getAttribute("data-set-lang") === lang;
+          btn.classList.toggle("active", active);
+          btn.setAttribute("aria-pressed", active ? "true" : "false");
         });
       }
       document.querySelectorAll("[data-set-lang]").forEach(function (btn) {
@@ -278,7 +679,7 @@
           setLang(btn.getAttribute("data-set-lang"));
         });
       });
-      setLang(initial);
+      setLang("en");
     })();
   </script>
 </body>
